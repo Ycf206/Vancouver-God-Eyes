@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-11-01T06:06:35.524Z",
+    "generated_at": "2026-12-01T13:05:17.571Z",
     "source": "https://bankee.ca/bc/vancouver/atm/",
     "count": 293
   },
   "total_count": 293,
-  "updated_at": "2026-11-01T06:06:35.524Z",
+  "updated_at": "2026-12-01T13:05:17.571Z",
   "features": [
     {
       "type": "Feature",
@@ -4215,7 +4215,7 @@
           "friday": "05:30 - 21:30",
           "saturday": "07:00 - 19:00"
         },
-        "status_text": "休息中",
+        "status_text": "營業中",
         "transit_number": null,
         "institution_number": null,
         "routing_number": null,
@@ -9809,7 +9809,7 @@
           "friday": "06:00 - 22:00",
           "saturday": "06:00 - 22:00"
         },
-        "status_text": "休息中",
+        "status_text": "營業中",
         "transit_number": null,
         "institution_number": null,
         "routing_number": null,
