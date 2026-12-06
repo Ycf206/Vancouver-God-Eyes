@@ -66,6 +66,48 @@ MAJOR_VIA_STATION_CODES = {
     "NFLS", "KNGS", "OSHW", "ALDR", "MCTN", "HLFX", "CAMP", "SENN",
 }
 
+# Supplementary active VIA Rail diversion/bypass corridors omitted from VIA's static GTFS shapes.txt
+# (e.g., CN Halton Subdivision between Burlington West Jct & Georgetown used by Toronto-London/Windsor
+# trains #70-#79 / #82-#83 whenever Metrolinx GO Lakeshore West / Oakville Sub undergoes construction).
+SUPPLEMENTARY_VIA_CORRIDORS: list[dict[str, Any]] = [
+    {
+        "id": "via_route_halton_detour",
+        "route_id": "halton-detour",
+        "shape_id": "osm-cn-halton-sub",
+        "name": "Toronto - Windsor / London (Halton Subdivision)",
+        "color": "#FFCB06",
+        "coordinates": [
+            [-79.82034, 43.3343],
+            [-79.81567, 43.3382],
+            [-79.81268, 43.34815],
+            [-79.79331, 43.36758],
+            [-79.79141, 43.37561],
+            [-79.79265, 43.38827],
+            [-79.81426, 43.4247],
+            [-79.81699, 43.44054],
+            [-79.83124, 43.45764],
+            [-79.84017, 43.46441],
+            [-79.8894, 43.5082],
+            [-79.89904, 43.51557],
+            [-79.90018, 43.51786],
+            [-79.89989, 43.52001],
+            [-79.89387, 43.52708],
+            [-79.89521, 43.53118],
+            [-79.92419, 43.55303],
+            [-79.93933, 43.56194],
+            [-79.94137, 43.56446],
+            [-79.94278, 43.57236],
+            [-79.94182, 43.58485],
+            [-79.93207, 43.61681],
+            [-79.93181, 43.63159],
+            [-79.93546, 43.64382],
+            [-79.93602, 43.64901],
+            [-79.93287, 43.65231],
+            [-79.92201, 43.65486],
+        ],
+    },
+]
+
 
 def _parse_train_sort_key(train_key: str) -> tuple[int, str]:
     m = re.match(r"^\s*(\d+)", str(train_key or ""))
@@ -432,22 +474,43 @@ def update_via_rail_network() -> dict[str, int]:
         if shid and lat is not None and lon is not None and seq is not None:
             shape_pts[shid].append((seq, lon, lat))
 
-    def _shapes_diverge(coords_a: list[list[float]], coords_b: list[list[float]], threshold_deg: float = 0.0025) -> bool:
-        """Return True if coords_b deviates from coords_a by > ~275m (e.g. directional running on CN vs CP tracks)."""
-        if not coords_a or not coords_b:
+    def _shape_has_uncovered_segment(
+        existing_polylines: list[list[list[float]]],
+        candidate: list[list[float]],
+        threshold_deg: float = 0.0025,
+    ) -> bool:
+        """Return True if candidate deviates from ALL existing polylines by > ~275m (point-to-segment distance)."""
+        if not candidate:
             return False
+        if not existing_polylines:
+            return True
         thresh_sq = threshold_deg * threshold_deg
-        step_b = max(1, len(coords_b) // 160)
-        for bx, by in coords_b[::step_b]:
-            min_d_sq = min((bx - ax) ** 2 + (by - ay) ** 2 for ax, ay in coords_a)
-            if min_d_sq > thresh_sq:
+        step_b = max(1, len(candidate) // 160)
+        for bx, by in candidate[::step_b]:
+            pt = (bx, by)
+            covered = False
+            for poly in existing_polylines:
+                for i in range(len(poly) - 1):
+                    a = (poly[i][0], poly[i][1])
+                    b = (poly[i + 1][0], poly[i + 1][1])
+                    # Fast bbox check
+                    if bx < min(a[0], b[0]) - threshold_deg or bx > max(a[0], b[0]) + threshold_deg:
+                        continue
+                    if by < min(a[1], b[1]) - threshold_deg or by > max(a[1], b[1]) + threshold_deg:
+                        continue
+                    if _point_line_dist_sq(pt, a, b) <= thresh_sq:
+                        covered = True
+                        break
+                if covered:
+                    break
+            if not covered:
                 return True
         return False
 
-    # Build route features (include both directions when directional running uses separate physical tracks,
-    # e.g., Fraser Canyon CN south bank via Hope/Chilliwack/Abbotsford vs CPKC north bank via Katz/Agassiz)
+    # Build route features (inspect ALL shapes per route/direction so directional running and
+    # alternate/branch tracks — e.g. Fraser Canyon CN south bank vs CPKC north bank — are never dropped)
     route_features: list[dict[str, Any]] = []
-    seen_route_keys: set[str] = set()
+    all_emitted_polylines: list[list[list[float]]] = []
     for rid, rmeta in route_info.items():
         rname = rmeta["name"]
         is_maple_leaf = "new york" in rname.lower()
@@ -455,37 +518,40 @@ def update_via_rail_network() -> dict[str, int]:
         if not dir_map:
             continue
 
-        # Sort directions so longest shape comes first
-        dir_candidates: list[tuple[str, str, list[list[float]]]] = []
+        # Collect all candidate shapes across all directions, longest first
+        shape_candidates: list[tuple[str, str, list[list[float]]]] = []
+        seen_shids: set[str] = set()
         for dir_id, cand_shapes in sorted(dir_map.items()):
-            if not cand_shapes:
-                continue
-            best_shid = max(cand_shapes, key=lambda s: len(shape_pts.get(s) or []))
-            pts_sorted = sorted(shape_pts.get(best_shid) or [], key=lambda x: x[0])
-            if len(pts_sorted) < 2:
-                continue
-            raw_coords = [(lon, lat) for _, lon, lat in pts_sorted]
-            if is_maple_leaf:
-                # Keep only the Canadian portion (Toronto -> Grimsby -> St. Catharines -> Niagara Falls ON)
-                raw_coords = [(lon, lat) for lon, lat in raw_coords if lon <= -79.055 and lat >= 43.09]
-                if len(raw_coords) < 2:
+            for shid in sorted(cand_shapes, key=lambda s: len(shape_pts.get(s) or []), reverse=True):
+                if shid in seen_shids:
                     continue
-            simplified = _simplify_rdp(raw_coords, eps=0.0006)
-            if len(simplified) >= 2:
-                dir_candidates.append((dir_id, best_shid, simplified))
+                seen_shids.add(shid)
+                pts_sorted = sorted(shape_pts.get(shid) or [], key=lambda x: x[0])
+                if len(pts_sorted) < 2:
+                    continue
+                raw_coords = [(lon, lat) for _, lon, lat in pts_sorted]
+                if is_maple_leaf:
+                    # Keep only the Canadian portion (Toronto -> Grimsby -> St. Catharines -> Niagara Falls ON)
+                    raw_coords = [(lon, lat) for lon, lat in raw_coords if lon <= -79.055 and lat >= 43.09]
+                    if len(raw_coords) < 2:
+                        continue
+                simplified = _simplify_rdp(raw_coords, eps=0.0006)
+                if len(simplified) >= 2:
+                    shape_candidates.append((dir_id, shid, simplified))
 
-        dir_candidates.sort(key=lambda x: len(x[2]), reverse=True)
+        shape_candidates.sort(key=lambda x: len(x[2]), reverse=True)
         emitted_coords: list[list[list[float]]] = []
-        for dir_id, shid, simplified in dir_candidates:
-            if emitted_coords and not any(_shapes_diverge(existing, simplified) for existing in emitted_coords):
+        for dir_id, shid, simplified in shape_candidates:
+            if emitted_coords and not _shape_has_uncovered_segment(emitted_coords, simplified):
                 continue
             display_rname = "Toronto - Niagara Falls" if is_maple_leaf else rname
-            dedup_key = f"{display_rname}::d{dir_id}"
-            if dedup_key in seen_route_keys:
-                continue
-            seen_route_keys.add(dedup_key)
             emitted_coords.append(simplified)
-            feat_id = f"via_route_{rid}" if len(emitted_coords) == 1 else f"via_route_{rid}_d{dir_id}"
+            all_emitted_polylines.append(simplified)
+            feat_id = (
+                f"via_route_{rid}"
+                if len(emitted_coords) == 1
+                else f"via_route_{rid}_d{dir_id}_{shid}" if len(emitted_coords) > 2 else f"via_route_{rid}_d{dir_id}"
+            )
             route_features.append(
                 {
                     "type": "Feature",
@@ -499,6 +565,28 @@ def update_via_rail_network() -> dict[str, int]:
                         "name": display_rname,
                         "operator": "VIA Rail Canada",
                         "color": rmeta["color"],
+                    },
+                }
+            )
+
+    # Append supplementary active VIA Rail diversion/bypass corridors if not already present in GTFS shapes
+    for sup in SUPPLEMENTARY_VIA_CORRIDORS:
+        sup_coords = sup.get("coordinates") or []
+        if len(sup_coords) >= 2 and _shape_has_uncovered_segment(all_emitted_polylines, sup_coords):
+            all_emitted_polylines.append(sup_coords)
+            route_features.append(
+                {
+                    "type": "Feature",
+                    "id": sup["id"],
+                    "geometry": {"type": "LineString", "coordinates": sup_coords},
+                    "properties": {
+                        "id": sup["id"],
+                        "route_id": sup["route_id"],
+                        "direction_id": "0",
+                        "shape_id": sup["shape_id"],
+                        "name": sup["name"],
+                        "operator": "VIA Rail Canada",
+                        "color": sup.get("color", "#FFCB06"),
                     },
                 }
             )

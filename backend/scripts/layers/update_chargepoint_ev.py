@@ -26,7 +26,6 @@ from typing import Any
 
 import requests
 from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 if CURRENT_DIR not in sys.path:
@@ -82,11 +81,12 @@ _thread_local = threading.local()
 
 
 class _RateLimitGate:
-    """Shared cross-thread cooldown gate when ChargePoint API2 throttles requests."""
+    """Shared cross-thread cooldown gate when ChargePoint API2 throttles or stalls requests."""
 
     def __init__(self) -> None:
         self._lock = threading.Lock()
         self._pause_until = 0.0
+        self._consecutive_timeouts = 0
 
     def wait_if_paused(self) -> None:
         while True:
@@ -96,12 +96,33 @@ class _RateLimitGate:
                 return
             time.sleep(min(remaining + 0.2, 5.0))
 
+    def record_success(self) -> None:
+        with self._lock:
+            self._consecutive_timeouts = 0
+
     def backoff(self, retry_after_sec: float) -> float:
         with self._lock:
             target = time.time() + max(1.0, retry_after_sec)
             if target > self._pause_until:
                 self._pause_until = target
-            return round(self._pause_until - time.time(), 1)
+            return round(max(0.0, self._pause_until - time.time()), 1)
+
+    def record_timeout(self) -> float:
+        with self._lock:
+            self._consecutive_timeouts += 1
+            wait_s = min(25.0, 2.5 * (2 ** min(self._consecutive_timeouts - 1, 3)))
+            target = time.time() + wait_s
+            should_log = target > self._pause_until + 1.0
+            if target > self._pause_until:
+                self._pause_until = target
+            remaining = round(max(0.0, self._pause_until - time.time()), 1)
+            streak = self._consecutive_timeouts
+        if should_log and streak >= 2:
+            print(
+                f"  ⏸️ [ChargePoint API2] 偵測到連續連線逾時 ({streak} 次)，暫停所有執行緒 {remaining}s 避免觸發限流...",
+                flush=True,
+            )
+        return remaining
 
 
 def _get_session() -> requests.Session:
@@ -109,13 +130,9 @@ def _get_session() -> requests.Session:
     if sess is None:
         sess = requests.Session()
         sess.headers.update(CP_HEADERS)
-        retry = Retry(
-            total=2,
-            backoff_factor=0.6,
-            status_forcelist=(500, 502, 503, 504),
-            allowed_methods=("GET", "POST"),
-        )
-        adapter = HTTPAdapter(max_retries=retry, pool_connections=16, pool_maxsize=16)
+        # Retries are managed explicitly with cooperative backoff in _fetch_cp_info / _post_api1_cell
+        # so urllib3 never double-retries ReadTimeoutError or floods connectionpool WARNING logs.
+        adapter = HTTPAdapter(max_retries=0, pool_connections=16, pool_maxsize=16)
         sess.mount("https://", adapter)
         sess.mount("http://", adapter)
         _thread_local.session = sess
@@ -220,9 +237,22 @@ def _post_api1_cell(
         }
     }
     url = f"{API1_URL}?{json.dumps(query_obj, separators=(',', ':'))}"
-    resp = sess.post(url, timeout=18)
-    resp.raise_for_status()
-    return resp.json()
+    last_err: Exception | None = None
+    for attempt in range(3):
+        try:
+            resp = sess.post(url, timeout=(6, 18))
+            if resp.status_code in (429, 500, 502, 503, 504) and attempt < 2:
+                time.sleep(1.0 * (attempt + 1))
+                continue
+            resp.raise_for_status()
+            return resp.json()
+        except Exception as err:
+            last_err = err
+            if attempt < 2:
+                time.sleep(1.0 * (attempt + 1))
+    if last_err is not None:
+        raise last_err
+    return {}
 
 
 def crawl_chargepoint_api1(save_catalog: bool = True) -> dict[str, Any]:
@@ -324,10 +354,10 @@ def crawl_chargepoint_api1(save_catalog: bool = True) -> dict[str, Any]:
 def _fetch_cp_info(device_id: str, gate: _RateLimitGate) -> dict[str, Any] | None:
     sess = _get_session()
     url = f"{API2_URL}?deviceId={device_id}"
-    for attempt in range(4):
+    for attempt in range(3):
         gate.wait_if_paused()
         try:
-            resp = sess.get(url, timeout=15)
+            resp = sess.get(url, timeout=(6, 15))
             if resp.status_code == 429:
                 retry_hdr = resp.headers.get("Retry-After")
                 try:
@@ -336,14 +366,20 @@ def _fetch_cp_info(device_id: str, gate: _RateLimitGate) -> dict[str, Any] | Non
                     wait_s = 8.0 * (attempt + 1)
                 gate.backoff(wait_s)
                 continue
+            if resp.status_code in (500, 502, 503, 504):
+                gate.backoff(2.0 * (attempt + 1))
+                continue
             if resp.status_code != 200 or not resp.text.strip():
-                time.sleep(0.4 * (attempt + 1))
+                time.sleep(0.5 * (attempt + 1))
                 continue
             data = resp.json()
             if isinstance(data, dict) and (data.get("deviceId") or data.get("hostName") or data.get("portsInfo")):
+                gate.record_success()
                 return data
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+            gate.record_timeout()
         except Exception:
-            time.sleep(0.4 * (attempt + 1))
+            time.sleep(0.5 * (attempt + 1))
     return None
 
 
@@ -437,6 +473,7 @@ def _extract_details_entry(api1_item: dict[str, Any], detail: dict[str, Any]) ->
         "portCount": int(((detail.get("portsInfo") or {}).get("portCount")) or len(ports_norm) or 1),
         "ports": ports_norm,
         "stationPrice": sp,
+        "cached_at": time.time(),
     }
 
 
@@ -608,7 +645,19 @@ def _load_details_cache() -> dict[str, dict[str, Any]]:
         with open(DETAILS_CACHE_FILE, "r", encoding="utf-8") as f:
             raw = json.load(f)
         if isinstance(raw, dict):
-            return raw.get("devices") if isinstance(raw.get("devices"), dict) else {}
+            devices_map = raw.get("devices") if isinstance(raw.get("devices"), dict) else {}
+            fallback_ts = 0.0
+            upd_str = raw.get("updated_at")
+            if isinstance(upd_str, str) and upd_str:
+                try:
+                    fallback_ts = datetime.fromisoformat(upd_str.replace("Z", "+00:00")).timestamp()
+                except Exception:
+                    fallback_ts = 0.0
+            if fallback_ts > 0.0:
+                for entry in devices_map.values():
+                    if isinstance(entry, dict) and "cached_at" not in entry:
+                        entry["cached_at"] = fallback_ts
+            return devices_map
     except Exception:
         pass
     return {}
@@ -739,12 +788,15 @@ def fetch_single_chargepoint_live(device_id: str) -> dict[str, Any] | None:
 
 
 def refresh_chargepoint_api2(
-    max_workers: int = 6,
+    max_workers: int = 4,
     update_admin_meta: bool = True,
     limit_devices: int | None = None,
+    details_ttl_sec: float = 6 * 3600,
+    force_refresh: bool = False,
 ) -> list[dict[str, Any]]:
     """
-    Hourly API2 detail & pricing hydration across cataloged ChargePoint stations (`chargepoint_ev_details_cache.json`),
+    Periodic API2 detail & pricing hydration across cataloged ChargePoint stations (`chargepoint_ev_details_cache.json`),
+    refreshing only stations missing or older than `details_ttl_sec` (default 6h) to avoid ChargePoint WAF throttling,
     followed by a synchronized API1 live status pass writing `chargepoint_ev_live_cache.json`.
     """
     t0 = time.time()
@@ -766,39 +818,52 @@ def refresh_chargepoint_api2(
     devices_by_id: dict[str, dict[str, Any]] = {
         str(d["device_id"]).strip(): d for d in devices_raw if d.get("device_id")
     }
+
+    details_by_device = _load_details_cache()
+    now_ts = time.time()
+    if force_refresh or details_ttl_sec <= 0:
+        stale_ids = list(devices_by_id.keys())
+    else:
+        stale_ids = [
+            did for did in devices_by_id
+            if not isinstance(details_by_device.get(did), dict)
+            or (now_ts - float(details_by_device[did].get("cached_at") or 0.0)) >= details_ttl_sec
+        ]
+
     print(
-        f"⚡ [ChargePoint API2] 正在查詢 {len(devices_by_id)} 座 ChargePoint 充電站詳細費率與規格 (max_workers={max_workers})...",
+        f"⚡ [ChargePoint API2] 需更新 {len(stale_ids)}/{len(devices_by_id)} 座 ChargePoint 充電站詳細費率與規格 "
+        f"(快取重用 {len(devices_by_id) - len(stale_ids)} 座, max_workers={max_workers})...",
         flush=True,
     )
 
-    details_by_device = _load_details_cache()
     gate = _RateLimitGate()
     ok_count = 0
     err_count = 0
     done_count = 0
 
-    with ThreadPoolExecutor(max_workers=max_workers) as pool:
-        future_map = {pool.submit(_fetch_cp_info, did, gate): did for did in devices_by_id}
-        for fut in as_completed(future_map):
-            did = future_map[fut]
-            done_count += 1
-            res = fut.result()
-            if res:
-                ok_count += 1
-                details_by_device[did] = _extract_details_entry(devices_by_id[did], res)
-            else:
-                err_count += 1
+    if stale_ids:
+        with ThreadPoolExecutor(max_workers=max_workers) as pool:
+            future_map = {pool.submit(_fetch_cp_info, did, gate): did for did in stale_ids}
+            for fut in as_completed(future_map):
+                did = future_map[fut]
+                done_count += 1
+                res = fut.result()
+                if res:
+                    ok_count += 1
+                    details_by_device[did] = _extract_details_entry(devices_by_id[did], res)
+                else:
+                    err_count += 1
 
-            if done_count % 200 == 0 and done_count < len(devices_by_id):
-                _save_details_cache(details_by_device)
-                print(
-                    f"  ⏳ [ChargePoint API2] 進度 {done_count}/{len(devices_by_id)} 座 "
-                    f"(成功 {ok_count}, 失敗 {err_count}, {round(time.time() - t0, 1)}s)",
-                    flush=True,
-                )
+                if done_count % 200 == 0 and done_count < len(stale_ids):
+                    _save_details_cache(details_by_device)
+                    print(
+                        f"  ⏳ [ChargePoint API2] 進度 {done_count}/{len(stale_ids)} 座 "
+                        f"(成功 {ok_count}, 失敗 {err_count}, {round(time.time() - t0, 1)}s)",
+                        flush=True,
+                    )
 
-    if details_by_device:
-        _save_details_cache(details_by_device)
+        if details_by_device and ok_count > 0:
+            _save_details_cache(details_by_device)
 
     if limit_devices is None:
         try:

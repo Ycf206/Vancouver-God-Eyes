@@ -83,6 +83,7 @@ SOURCE_DATA_FILES = {
         "vancouver_night_lights_meta.json",
     ],
     "threads_posts": ["vancouver_threads_posts.json"],
+    "public_services": ["canada_public_services.json"],
 }
 
 

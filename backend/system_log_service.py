@@ -525,7 +525,11 @@ class SystemLogCaptureHandler(logging.Handler):
         try:
             msg = self.format(record) if self.formatter else record.getMessage()
             # 過濾特定無害的暫態連線重試雜訊
-            if "connection closed before handshake completed" in msg or "ConnectionResetError" in msg:
+            if (
+                "connection closed before handshake completed" in msg or
+                "ConnectionResetError" in msg or
+                (record.name.startswith("urllib3.connectionpool") and "Retrying (" in msg)
+            ):
                 return
 
             details = {}

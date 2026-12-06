@@ -588,6 +588,7 @@ interface BeachItem {
 
 interface WeatherHourlyItem {
   time: string;
+  iso_time?: string;
   temp: number;
   condition: string;
   icon: string;
@@ -2713,77 +2714,108 @@ function ExploreContent() {
     }
   };
 
-  // 0. Fetch Weather from ECCC / Open-Meteo
+  // 0. Fetch Weather from ECCC / Open-Meteo (with no-store, 5-min refresh, and top-of-hour sync)
   useEffect(() => {
     if (!isExploreOpen || activeTab !== 'weather') return;
 
-    setLoadingWeather(true);
+    let cancelled = false;
+    let hourRolloverTimer: ReturnType<typeof setTimeout> | null = null;
     const apiUrl = getApiUrl();
-    fetch(`${apiUrl}/api/weather/current`)
-      .then((res) => {
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.json();
-      })
-      .then((data) => {
-        if (data && typeof data === 'object') {
-          data.alert = data.alert || {
-            has_alert: false,
-            title: '加拿大環境部警告',
-            severity: 'none',
-            message: '大溫哥華地區目前無極端天氣預警，天候狀況良好。'
-          };
-          setWeather(data);
-        }
-        setLoadingWeather(false);
-      })
-      .catch((err) => {
-        console.error('Error fetching weather:', err);
-        // 設定安全的預設天氣對象，防止白畫面崩潰
-        setWeather((prev) => prev || {
-          city: '溫哥華',
-          city_en: 'Vancouver',
-          region: '大溫哥華 (Metro Vancouver)',
-          temperature: 15,
-          apparent_temperature: 15,
-          condition: '密雲',
-          icon_type: 'overcast',
-          wind_speed_kmh: 8,
-          wind_direction: '西微風',
-          humidity: 78,
-          pressure_kpa: 101.5,
-          visibility_km: 24.0,
-          uv_index: 3,
-          source: '加拿大環境部 (api.weather.gc.ca)',
-          source_url: 'https://api.weather.gc.ca/',
-          updated_at: new Date().toISOString(),
-          alert: {
-            has_alert: false,
-            title: '加拿大環境部警告',
-            severity: 'none',
-            message: '大溫哥華地區目前無極端天氣預警，天候狀況良好。'
-          },
-          hourly: Array.from({ length: 24 }).map((_, offset) => {
-            const h = (new Date().getHours() + offset) % 24;
-            return {
-              time: offset === 0 ? '現在' : `${String(h).padStart(2, '0')}:00`,
-              temp: 14 + (h >= 11 && h <= 17 ? 3 : 0),
-              condition: '多雲',
-              icon: 'partly_cloudy',
-              pop: 10
+
+    const loadWeather = (showSpinner: boolean) => {
+      if (showSpinner) setLoadingWeather(true);
+      fetch(`${apiUrl}/api/weather/current`, { cache: 'no-store' })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then((data) => {
+          if (cancelled) return;
+          if (data && typeof data === 'object') {
+            data.alert = data.alert || {
+              has_alert: false,
+              title: '加拿大環境部警告',
+              severity: 'none',
+              message: '大溫哥華地區目前無極端天氣預警，天候狀況良好。'
             };
-          }),
-          forecast: [
-            { day: '今天', high: 16, low: 10, condition: '多雲時陰', icon: 'overcast', pop: 20 },
-            { day: '明天', high: 15, low: 9, condition: '短暫陽光', icon: 'partly_cloudy', pop: 10 },
-            { day: '後天', high: 14, low: 8, condition: '局部微雨', icon: 'rain_light', pop: 40 },
-            { day: '週五', high: 13, low: 7, condition: '間歇陣雨', icon: 'rain_moderate', pop: 60 },
-            { day: '週六', high: 14, low: 8, condition: '多雲轉晴', icon: 'partly_cloudy', pop: 15 },
-            { day: '週日', high: 16, low: 9, condition: '大致天晴', icon: 'mostly_sunny', pop: 10 },
-            { day: '週一', high: 15, low: 9, condition: '晴朗天晴', icon: 'sunny', pop: 5 },
-          ]
+            setWeather(data);
+          }
+          setLoadingWeather(false);
+        })
+        .catch((err) => {
+          if (cancelled) return;
+          console.error('Error fetching weather:', err);
+          // 設定安全的預設天氣對象，防止白畫面崩潰
+          setWeather((prev) => prev || {
+            city: '溫哥華',
+            city_en: 'Vancouver',
+            region: '大溫哥華 (Metro Vancouver)',
+            temperature: 15,
+            apparent_temperature: 15,
+            condition: '密雲',
+            icon_type: 'overcast',
+            wind_speed_kmh: 8,
+            wind_direction: '西微風',
+            humidity: 78,
+            pressure_kpa: 101.5,
+            visibility_km: 24.0,
+            uv_index: 3,
+            source: '加拿大環境部 (api.weather.gc.ca)',
+            source_url: 'https://api.weather.gc.ca/',
+            updated_at: new Date().toISOString(),
+            alert: {
+              has_alert: false,
+              title: '加拿大環境部警告',
+              severity: 'none',
+              message: '大溫哥華地區目前無極端天氣預警，天候狀況良好。'
+            },
+            hourly: Array.from({ length: 24 }).map((_, offset) => {
+              const slotMs = Math.floor(Date.now() / 3600000) * 3600000 + offset * 3600000;
+              const slotIso = new Date(slotMs).toISOString();
+              const vanHour = new Date(slotMs - 7 * 3600000).getUTCHours();
+              return {
+                time: offset === 0 ? '現在' : `${String(vanHour).padStart(2, '0')}:00`,
+                iso_time: slotIso,
+                temp: 14 + (vanHour >= 11 && vanHour <= 17 ? 3 : 0),
+                condition: '多雲',
+                icon: 'partly_cloudy',
+                pop: 10
+              };
+            }),
+            forecast: [
+              { day: '今天', high: 16, low: 10, condition: '多雲時陰', icon: 'overcast', pop: 20 },
+              { day: '明天', high: 15, low: 9, condition: '短暫陽光', icon: 'partly_cloudy', pop: 10 },
+              { day: '後天', high: 14, low: 8, condition: '局部微雨', icon: 'rain_light', pop: 40 },
+              { day: '週五', high: 13, low: 7, condition: '間歇陣雨', icon: 'rain_moderate', pop: 60 },
+              { day: '週六', high: 14, low: 8, condition: '多雲轉晴', icon: 'partly_cloudy', pop: 15 },
+              { day: '週日', high: 16, low: 9, condition: '大致天晴', icon: 'mostly_sunny', pop: 10 },
+              { day: '週一', high: 15, low: 9, condition: '晴朗天晴', icon: 'sunny', pop: 5 },
+            ]
+          });
+          setLoadingWeather(false);
         });
-        setLoadingWeather(false);
-      });
+    };
+
+    const scheduleHourRollover = () => {
+      const nowMs = Date.now();
+      const msUntilNextHour = 3600000 - (nowMs % 3600000) + 2000;
+      hourRolloverTimer = setTimeout(() => {
+        if (!cancelled) {
+          loadWeather(false);
+          scheduleHourRollover();
+        }
+      }, msUntilNextHour);
+    };
+
+    loadWeather(true);
+    const refreshInterval = setInterval(() => loadWeather(false), 5 * 60 * 1000);
+    scheduleHourRollover();
+
+    return () => {
+      cancelled = true;
+      clearInterval(refreshInterval);
+      if (hourRolloverTimer) clearTimeout(hourRolloverTimer);
+    };
   }, [isExploreOpen, activeTab]);
 
   // 1.5 Fetch Bank / ATM Stations
@@ -5340,16 +5372,46 @@ function ExploreContent() {
                   </div>
 
                   {/* 24 小時每小時天氣預報 */}
-                  {weather.hourly && weather.hourly.length > 0 && (
+                  {weather.hourly && weather.hourly.length > 0 && (() => {
+                    const currentHourFloorMs = Math.floor(Date.now() / 3600000) * 3600000;
+                    const hasIso = weather.hourly.some((item) => Boolean(item.iso_time));
+                    const displayHourly = hasIso
+                      ? weather.hourly
+                          .filter((item) => {
+                            if (!item.iso_time) return true;
+                            const ms = Date.parse(item.iso_time);
+                            return Number.isNaN(ms) || ms >= currentHourFloorMs;
+                          })
+                          .slice(0, 24)
+                      : weather.hourly.slice(0, 24);
+                    const finalHourly = displayHourly.length > 0 ? displayHourly : weather.hourly.slice(0, 24);
+
+                    return (
                     <div className="flex flex-col gap-1.5 mt-0.5">
                       <div className="flex items-center justify-between">
                         <span className="text-[11px] font-bold text-gray-300">24 小時每小時預報</span>
                         <span className="text-[10px] text-gray-500 font-mono">橫向滑動 ❯</span>
                       </div>
                       <div className="flex items-center gap-2 overflow-x-auto pb-1.5 pt-0.5 [&::-webkit-scrollbar]:h-1.5 [&::-webkit-scrollbar-thumb]:bg-[#2c3244] [&::-webkit-scrollbar-thumb]:rounded-full">
-                        {weather.hourly.map((h, idx) => (
+                        {finalHourly.map((h, idx) => {
+                          const slotMs = h.iso_time ? Date.parse(h.iso_time) : Number.NaN;
+                          const isCurrentSlot =
+                            idx === 0 &&
+                            (Number.isNaN(slotMs)
+                              ? h.time === '現在'
+                              : slotMs === currentHourFloorMs ||
+                                (h.time === '現在' && slotMs >= currentHourFloorMs && slotMs - currentHourFloorMs <= 3600000));
+                          const timeLabel = isCurrentSlot
+                            ? '現在'
+                            : h.iso_time && !Number.isNaN(slotMs)
+                            ? formatTimeOnly(h.iso_time, timeFormat, timeZone)
+                            : h.time === '現在'
+                            ? '現在'
+                            : formatTimePreference(h.time, timeFormat);
+
+                          return (
                           <div 
-                            key={idx} 
+                            key={h.iso_time || idx} 
                             className={`shrink-0 w-[68px] py-2 px-1.5 rounded-lg border flex flex-col items-center justify-between text-center transition-all ${
                               idx === 0 
                                 ? 'bg-sky-950/40 border-sky-500/40 text-white shadow-sm ring-1 ring-sky-500/30' 
@@ -5357,7 +5419,7 @@ function ExploreContent() {
                             }`}
                           >
                             <span className="text-[10px] font-medium text-gray-400 font-mono truncate max-w-full">
-                              {h.time === '現在' ? '現在' : formatTimePreference(h.time, timeFormat)}
+                              {timeLabel}
                             </span>
                             <div className="my-1.5 text-sky-300 flex items-center justify-center">
                               {renderWeatherMiniIcon(h.icon)}
@@ -5372,10 +5434,12 @@ function ExploreContent() {
                               <span className="text-[9.5px] text-gray-500 font-mono mt-0.5">--</span>
                             )}
                           </div>
-                        ))}
+                          );
+                        })}
                       </div>
                     </div>
-                  )}
+                    );
+                  })()}
 
                   {/* 未來 7 日天氣預報 */}
                   {weather.forecast && weather.forecast.length > 0 && (

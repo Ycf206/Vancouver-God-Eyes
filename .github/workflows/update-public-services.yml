@@ -99,9 +99,12 @@ jobs:
           username: ubuntu
           key: ${{ secrets.OCI_SSH_KEY }}
           script: |
-            cd ~/vancouver-gods-eye || exit 1
-            git fetch origin data:refs/remotes/origin/data 2>/dev/null || true
-            git checkout refs/remotes/origin/data -- backend/data/canada_public_services.json frontend/public/canada_public_services.json 2>/dev/null || true
-            docker cp backend/data/canada_public_services.json vancouver-gods-eye-backend-1:/app/data/canada_public_services.json 2>/dev/null || true
-            docker cp frontend/public/canada_public_services.json vancouver-gods-eye-frontend-1:/app/public/canada_public_services.json 2>/dev/null || true
-            curl -s -X POST "http://127.0.0.1:8000/api/admin/sources/public_services/webhook-sync" >/dev/null 2>&1 || true
+            echo "🔄 同步 [公共服務] 更新狀態與圖資至 OCI 伺服器..."
+            cd ~/Vancouver-God-Eyes || cd ~/vancouver-gods-eye
+            mkdir -p backend/data frontend/public
+            if [ "${{ steps.git_push.outputs.has_changes }}" = "true" ]; then
+              git fetch origin data:refs/remotes/origin/data 2>/dev/null || git fetch origin data 2>/dev/null || true
+              git checkout refs/remotes/origin/data -- backend/data/canada_public_services.json frontend/public/canada_public_services.json 2>/dev/null || git checkout origin/data -- backend/data/canada_public_services.json frontend/public/canada_public_services.json 2>/dev/null || true
+            fi
+            python3 backend/scripts/record_workflow_sync.py --source "public_services" --workflow "update-public-services.yml" --has-changes "${{ steps.git_push.outputs.has_changes }}" --run-id "${{ github.run_id }}" --event "${{ github.event_name }}" || docker compose exec -T backend python /app/scripts/record_workflow_sync.py --source "public_services" --workflow "update-public-services.yml" --has-changes "${{ steps.git_push.outputs.has_changes }}" --run-id "${{ github.run_id }}" --event "${{ github.event_name }}" || true
+            echo "✅ OCI 伺服器 [公共服務] 資料與後台時間戳同步完成！"

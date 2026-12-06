@@ -1338,6 +1338,11 @@ async def startup_event():
         print(f"Failed to start news_service task: {e}")
 
     try:
+        asyncio.create_task(weather_service.run_weather_background_loop())
+    except Exception as e:
+        print(f"Failed to start weather_service task: {e}")
+
+    try:
         asyncio.create_task(border_service.run_border_background_loop())
     except Exception as e:
         print(f"Failed to start border_service task: {e}")
