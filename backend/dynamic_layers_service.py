@@ -77,18 +77,22 @@ def log_data_source_update(
 
 
 def _is_layer_recent(filename: str, ttl_seconds: int) -> bool:
-    """檢查本地快取檔是否存在且內容實際時間戳 (`updated_at`/`updatedDate` 等) 在 TTL 秒內已更新"""
+    """檢查本地快取檔是否存在且內容實際時間戳 (`updated_at`/`updatedDate` 等) 在 TTL 秒內已更新。
+    若檔案同時存在於 backend/data 與 frontend/public，必須兩邊皆為最新才視為 recent，避免前端殘留舊版檔案。"""
     from atomic_io import get_json_data_timestamp
+    now = time.time()
+    found_any = False
     for base_dir in (BACKEND_DATA_DIR, FRONTEND_DATA_DIR):
         p = os.path.join(base_dir, filename)
         if os.path.exists(p):
+            found_any = True
             try:
                 ts = get_json_data_timestamp(file_path=p)
-                if ts is not None and (time.time() - ts) < ttl_seconds:
-                    return True
+                if ts is None or (now - ts) >= ttl_seconds:
+                    return False
             except OSError:
-                pass
-    return False
+                return False
+    return found_any
 
 
 def refresh_shared_bikes(full: bool = True) -> int:
@@ -539,7 +543,7 @@ async def run_dynamic_layers_background_loop():
         if not _is_layer_recent("vancouver_food_vendors.geojson", 86400):
             print("🍔 [Dynamic Layers] 初始預熱街頭熟食餐車...")
             await loop.run_in_executor(None, refresh_food_vendors)
-        if not _is_layer_recent("bchydro_outages_current.json", 3600):
+        if not (_is_layer_recent("bchydro_outages_current.json", 3600) and _is_layer_recent("bchydro_outages_map.geojson", 3600)):
             print("⚡ [Dynamic Layers] 初始預熱 BC Hydro 停電即時數據...")
             await loop.run_in_executor(None, refresh_bchydro_outages, "all")
         if not _is_layer_recent("yvr_indoor_pois.json", 86400):

@@ -168,6 +168,9 @@ jobs:
           for rt_file in admin_schedule_history.json schedule_history_config.json system_logs.json system_logs_config.json stats_pv.json issue_reports.jsonl .admin_session_key .threads_token_state.json system_maintenance.json admin_layers_config.json vancouver_yvr_flights.json vancouver_air_quality.geojson flo_ev_parks.json flo_ev_live_cache.json flo_ev_details_cache.json chargepoint_ev_devices.json chargepoint_ev_live_cache.json chargepoint_ev_details_cache.json vancouver_business_licences.json vancouver_building_permits.json vancouver_threads_posts.json vancouver_via_rail_live.json bchydro_outages_current.json bchydro_outages_restored.json bchydro_outages_planned.json bchydro_outages_map.geojson; do
             [ -f "/tmp/godseye_runtime_bak/$rt_file" ] && cp -f "/tmp/godseye_runtime_bak/$rt_file" "backend/data/$rt_file" || true
           done
+          for pub_rt in vancouver_air_quality.geojson vancouver_business_licences.json vancouver_building_permits.json bchydro_outages_current.json bchydro_outages_restored.json bchydro_outages_planned.json bchydro_outages_map.geojson; do
+            [ -f "/tmp/godseye_runtime_bak/$pub_rt" ] && cp -f "/tmp/godseye_runtime_bak/$pub_rt" "frontend/public/$pub_rt" || true
+          done
           rm -rf /tmp/godseye_runtime_bak || true
           python3 backend/scripts/merge_admin_config.py || true
 
