@@ -542,12 +542,6 @@ async def run_dynamic_layers_background_loop():
         if not _is_layer_recent("bchydro_outages_current.json", 3600):
             print("⚡ [Dynamic Layers] 初始預熱 BC Hydro 停電即時數據...")
             await loop.run_in_executor(None, refresh_bchydro_outages, "all")
-        if not _is_layer_recent("vancouver_water_supply.geojson", 3600):
-            print("🚰 [Dynamic Layers] 初始預熱 Metro Vancouver 供水系統設施...")
-            await loop.run_in_executor(None, refresh_water_supply)
-        if not _is_layer_recent("vancouver_sewer_system.geojson", 3600):
-            print("💧 [Dynamic Layers] 初始預熱 Metro Vancouver 污水系統設施...")
-            await loop.run_in_executor(None, refresh_sewer_system)
         if not _is_layer_recent("yvr_indoor_pois.json", 86400):
             print("🗺️ [Dynamic Layers] 初始預熱 YVR 機場內部地圖數據...")
             await loop.run_in_executor(None, refresh_yvr_indoor)
@@ -578,6 +572,12 @@ async def run_dynamic_layers_background_loop():
         elif not _is_layer_recent("chargepoint_ev_live_cache.json", 180):
             print("⚡ [Dynamic Layers] 初始快速校對 ChargePoint 即時充電狀態 (API1)...")
             _schedule_cp_fast_background(loop)
+        if not _is_layer_recent("vancouver_water_supply.geojson", 3600):
+            print("🚰 [Dynamic Layers] 初始預熱 Metro Vancouver 供水系統設施...")
+            await loop.run_in_executor(None, refresh_water_supply)
+        if not _is_layer_recent("vancouver_sewer_system.geojson", 3600):
+            print("💧 [Dynamic Layers] 初始預熱 Metro Vancouver 污水系統設施...")
+            await loop.run_in_executor(None, refresh_sewer_system)
     except Exception as e:
         print(f"⚠️ [Dynamic Layers] 初始預熱異常: {e}")
 
@@ -647,26 +647,19 @@ async def run_dynamic_layers_background_loop():
                 print("⚡ [Dynamic Layers] 觸發排程: BC Hydro 停電即時數據同步 (Current, Restored, Planned)...")
                 await loop.run_in_executor(None, refresh_bchydro_outages, "all")
 
-            # 6. Metro Vancouver 供水與污水系統設施 (每 3600 秒 = 1 小時)
-            if now - last_mv_utilities_time >= 3600:
-                last_mv_utilities_time = now
-                print("🚰💧 [Dynamic Layers] 觸發排程: Metro Vancouver 供水與污水系統設施每小時同步...")
-                await loop.run_in_executor(None, refresh_water_supply)
-                await loop.run_in_executor(None, refresh_sewer_system)
-
-            # 7. YVR 機場內部地圖設施與樓層資訊 (每 86400 秒 = 每日 1 次)
+            # 6. YVR 機場內部地圖設施與樓層資訊 (每 86400 秒 = 每日 1 次)
             if now - last_yvr_indoor_time >= 86400:
                 last_yvr_indoor_time = now
                 print("🗺️ [Dynamic Layers] 觸發排程: YVR 機場內部地圖數據同步...")
                 await loop.run_in_executor(None, refresh_yvr_indoor)
 
-            # 8. Metro Vancouver 空氣質素健康指數 AQHI 區塊 (每 86400 秒 = 每日 1 次)
+            # 7. Metro Vancouver 空氣質素健康指數 AQHI 區塊 (每 86400 秒 = 每日 1 次)
             if now - last_air_quality_time >= 86400:
                 last_air_quality_time = now
                 print("🌬️ [Dynamic Layers] 觸發排程: 大溫空氣質素 (AQHI) 區塊圖層 24 小時同步...")
                 await loop.run_in_executor(None, refresh_air_quality)
 
-            # 8.2. BC Wildfire Service 山火與火災危險等級 (每 86400 秒 = 每日 1 次)
+            # 8. BC Wildfire Service 山火與火災危險等級 (每 86400 秒 = 每日 1 次)
             if now - last_wildfire_time >= 86400:
                 last_wildfire_time = now
                 print("🔥 [Dynamic Layers] 觸發排程: BC 山火通報與火災危險等級 24 小時同步...")
@@ -707,6 +700,13 @@ async def run_dynamic_layers_background_loop():
             elif now - last_cp_fast_time >= 180:
                 last_cp_fast_time = now
                 _schedule_cp_fast_background(loop)
+
+            # 11. Metro Vancouver 供水與污水系統設施 (每 3600 秒 = 1 小時，放最後避免 GIS 逾時阻塞其他圖層)
+            if now - last_mv_utilities_time >= 3600:
+                last_mv_utilities_time = now
+                print("🚰💧 [Dynamic Layers] 觸發排程: Metro Vancouver 供水與污水系統設施每小時同步...")
+                await loop.run_in_executor(None, refresh_water_supply)
+                await loop.run_in_executor(None, refresh_sewer_system)
 
         except asyncio.CancelledError:
             print("🛑 [Dynamic Layers Service] 常駐背景排程已停止。")

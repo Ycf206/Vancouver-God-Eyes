@@ -719,10 +719,12 @@ def _sync_mv_utility(
     features: list[dict[str, Any]] = []
     print(f"📡 開始抓取 Metro Vancouver [{source_id}] ({base_url})...")
 
+    consecutive_conn_errors = 0
     for layer_id, sub_en, sub_zh in layers_cfg:
         try:
             meta = _fetch_layer_metadata(base_url, layer_id)
             raw_feats = _fetch_layer_geojson(base_url, layer_id, meta["max_record_count"])
+            consecutive_conn_errors = 0
             added = 0
             for rf in raw_feats:
                 norm = _normalize_feature(rf, facility_type, layer_id, sub_en, sub_zh, meta)
@@ -732,6 +734,12 @@ def _sync_mv_utility(
             print(f"  - [{layer_id}] {meta['name']}: {added} 筆點位")
         except Exception as e:
             print(f"  ⚠️ [{layer_id}] {sub_en} 抓取略過 ({e})")
+            if isinstance(e, (requests.exceptions.ConnectTimeout, requests.exceptions.ConnectionError)):
+                consecutive_conn_errors += 1
+                if not features and consecutive_conn_errors >= 2:
+                    raise RuntimeError(
+                        f"Metro Vancouver [{source_id}] 連續 {consecutive_conn_errors} 次連線逾時/拒絕，快速中止以免阻塞排程 ({base_url})"
+                    ) from e
 
     if not features:
         raise RuntimeError(f"Metro Vancouver [{source_id}] 未取得任何有效圖徵，中止覆寫！")

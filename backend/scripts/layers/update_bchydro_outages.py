@@ -74,18 +74,15 @@ def fetch_json(url: str, timeout: int = 15):
 
 
 def atomic_save_json(filename: str, data: Any):
-    """同步寫入 backend/data/ 及 frontend/public/ 目錄"""
-    for folder in [BACKEND_DATA_DIR, FRONTEND_DATA_DIR]:
-        os.makedirs(folder, exist_ok=True)
+    """同步原子寫入 backend/data/ 及 frontend/public/ 目錄 (避免多 worker 覆寫競態)"""
+    from atomic_io import atomic_write_json
+    for folder in (BACKEND_DATA_DIR, FRONTEND_DATA_DIR):
+        if folder == FRONTEND_DATA_DIR and not os.path.exists(folder):
+            continue
         target_path = os.path.join(folder, filename)
-        tmp_path = target_path + ".tmp"
         try:
-            with open(tmp_path, "w", encoding="utf-8") as f:
-                json.dump(data, f, ensure_ascii=False, indent=2)
-            os.replace(tmp_path, target_path)
+            atomic_write_json(target_path, data, indent=2, prefix=".tmp_bch_", suffix=".json")
         except Exception as e:
-            if os.path.exists(tmp_path):
-                os.remove(tmp_path)
             print(f"⚠️ 寫入 {target_path} 失敗: {e}")
 
 

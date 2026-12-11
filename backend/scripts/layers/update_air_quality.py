@@ -135,7 +135,7 @@ def update_air_quality() -> list[dict[str, Any]]:
     boundary_features: list[dict[str, Any]] = []
     session = requests.Session()
     try:
-        resp = session.get(boundary_url, headers=AIRMAP_HEADERS, timeout=30)
+        resp = session.get(boundary_url, headers=AIRMAP_HEADERS, timeout=8)
         if resp.status_code == 200:
             gj = resp.json()
             if isinstance(gj, dict) and isinstance(gj.get("features"), list):

@@ -4350,8 +4350,9 @@ def get_311_service_requests(force: bool = False, date: Optional[str] = None):
     data_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'vancouver_311.json')
     if not force and os.path.exists(data_file):
         try:
-            mtime = os.path.getmtime(data_file)
-            if time.time() - mtime < 21600:  # 6 hours
+            from atomic_io import get_json_data_timestamp
+            data_ts = get_json_data_timestamp(file_path=data_file) or 0.0
+            if time.time() - data_ts < 21600:  # 6 hours
                 with open(data_file, 'r', encoding='utf-8') as f:
                     return JSONResponse(content=json.load(f), headers=cache_headers)
         except Exception as e:

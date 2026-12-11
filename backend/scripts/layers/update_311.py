@@ -16,11 +16,13 @@ if sys.platform == "win32":
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 if CURRENT_DIR not in sys.path:
     sys.path.insert(0, CURRENT_DIR)
-from base import update_admin_source_metadata, get_source_endpoint_url
-
-PROJECT_ROOT = os.path.abspath(os.path.join(CURRENT_DIR, "..", "..", ".."))
-BACKEND_DATA_DIR = os.path.join(PROJECT_ROOT, "backend", "data")
-FRONTEND_DATA_DIR = os.path.join(PROJECT_ROOT, "frontend", "public")
+from base import (
+    BACKEND_DATA_DIR,
+    FRONTEND_DATA_DIR,
+    atomic_write_json,
+    update_admin_source_metadata,
+    get_source_endpoint_url,
+)
 
 DEFAULT_API_URL = "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/3-1-1-service-requests/records?lang=en&order_by=service_request_open_timestamp%20desc"
 
@@ -79,12 +81,10 @@ def update_311(target_count=1000, page_limit=100):
     os.makedirs(FRONTEND_DATA_DIR, exist_ok=True)
     
     out_path_be = os.path.join(BACKEND_DATA_DIR, "vancouver_311.json")
-    out_path_fe = os.path.join(FRONTEND_DATA_DIR, "vancouver_311.json")
-    
-    with open(out_path_be, "w", encoding="utf-8") as f:
-        json.dump(final_data, f, ensure_ascii=False, indent=2)
-    with open(out_path_fe, "w", encoding="utf-8") as f:
-        json.dump(final_data, f, ensure_ascii=False, indent=2)
+    atomic_write_json(out_path_be, final_data, indent=2, prefix=".tmp_311_", suffix=".json")
+    if os.path.exists(FRONTEND_DATA_DIR):
+        out_path_fe = os.path.join(FRONTEND_DATA_DIR, "vancouver_311.json")
+        atomic_write_json(out_path_fe, final_data, indent=2, prefix=".tmp_311_", suffix=".json")
     update_admin_source_metadata("service_requests_311", record_count=len(all_results), updated_at=now_iso)
         
     print(f"✅ 3-1-1 服務請求更新完成！成功儲存最新 {len(all_results)} 筆記錄 (OpenData 總數據庫筆數: {total_dataset_count:,})。")
