@@ -7,7 +7,7 @@ import subprocess
 import requests
 from datetime import datetime, timezone, timedelta
 from typing import Dict, List, Any, Optional
-from atomic_io import atomic_write_json as _shared_atomic_write_json
+from atomic_io import atomic_write_json as _shared_atomic_write_json, get_json_data_timestamp
 
 BACKEND_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BACKEND_DIR, "data")
@@ -64,23 +64,35 @@ def fetch_canucks_schedule(season: Optional[str] = None, force: bool = False) ->
     now = time.time()
     CACHE_EXPIRY = 86400  # 每日更新 1 次
 
-    # 1. 記憶體快取 (0ms 極速)
+    b_cache_file, f_cache_file = _get_cache_file_paths(target_season)
+    disk_mtime = 0.0
+    if os.path.exists(b_cache_file):
+        try:
+            disk_mtime = os.path.getmtime(b_cache_file)
+        except OSError:
+            disk_mtime = 0.0
+
+    # 1. 記憶體快取 (若其他 worker 寫入新檔則自動重載)
     cached = _nhl_schedules_cache.get(target_season)
-    if not force and cached and (now - cached.get("timestamp", 0) < CACHE_EXPIRY):
+    if (
+        not force
+        and cached
+        and (now - cached.get("timestamp", 0) < CACHE_EXPIRY)
+        and (disk_mtime <= cached.get("disk_mtime", 0.0))
+    ):
         return cached.get("data", {})
 
-    b_cache_file, f_cache_file = _get_cache_file_paths(target_season)
-
-    # 2. 磁碟快取檢核
+    # 2. 磁碟快取檢核 (使用 JSON 內部 updated_at 避免 git clone mtime 誤判)
     if not force and os.path.exists(b_cache_file):
         try:
-            mtime = os.path.getmtime(b_cache_file)
-            if now - mtime < CACHE_EXPIRY:
-                with open(b_cache_file, "r", encoding="utf-8") as f:
-                    disk_data = json.load(f)
-                    if disk_data and isinstance(disk_data.get("games"), list) and len(disk_data["games"]) > 0:
+            with open(b_cache_file, "r", encoding="utf-8") as f:
+                disk_data = json.load(f)
+                if disk_data and isinstance(disk_data.get("games"), list) and len(disk_data["games"]) > 0:
+                    data_ts = get_json_data_timestamp(file_path=b_cache_file, data=disk_data) or 0.0
+                    if now - data_ts < CACHE_EXPIRY:
                         _nhl_schedules_cache[target_season] = {
-                            "timestamp": mtime,
+                            "timestamp": data_ts,
+                            "disk_mtime": disk_mtime,
                             "data": disk_data
                         }
                         return disk_data
@@ -136,16 +148,19 @@ def fetch_canucks_schedule(season: Optional[str] = None, force: bool = False) ->
             "totalGames": len(raw_json.get("games", [])),
             "games": raw_json.get("games", [])
         }
-        _nhl_schedules_cache[target_season] = {
-            "timestamp": now,
-            "data": payload
-        }
         try:
             _atomic_write_json(b_cache_file, payload)
+            new_mtime = os.path.getmtime(b_cache_file)
             if os.path.exists(FRONTEND_PUBLIC_DIR):
                 _atomic_write_json(f_cache_file, payload)
         except Exception as e:
+            new_mtime = now
             print(f"⚠️ Error persisting NHL schedule {target_season}: {e}")
+        _nhl_schedules_cache[target_season] = {
+            "timestamp": now,
+            "disk_mtime": new_mtime,
+            "data": payload
+        }
         return payload
 
     # 4. 若官方暫時不可達，回退至最後一次成功磁碟快取

@@ -48,6 +48,7 @@ services:
       - "8000"
     volumes:
       - ./backend:/app
+      - ./frontend/public:/frontend/public
     depends_on:
       - db
       - redis

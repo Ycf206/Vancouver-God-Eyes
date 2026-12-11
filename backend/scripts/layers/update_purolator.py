@@ -21,7 +21,12 @@ QUERY_COORDINATES = [
 ]
 
 def fetch_purolator_locations():
-    api_base = get_source_endpoint_url("purolator", DEFAULT_PUROLATOR_API_BASE)
+    configured_url = get_source_endpoint_url("purolator", DEFAULT_PUROLATOR_API_BASE)
+    # 防止 admin_sources_config.json 中的人類官網頁面 (www.purolator.com/en/...) 覆蓋 AWS JSON API 端點
+    if configured_url and ("execute-api" in configured_url or configured_url.rstrip("/").endswith("/locations")):
+        api_base = configured_url
+    else:
+        api_base = DEFAULT_PUROLATOR_API_BASE
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Accept": "application/json"
@@ -88,11 +93,8 @@ def update_purolator():
     print("🚀 正在更新 Purolator 門市與自取據點資料 (每個月更新 1 次)...")
 
     features = fetch_purolator_locations()
-    geojson = {
-        "type": "FeatureCollection",
-        "generator": "Vancouver God's Eye Purolator Updater",
-        "features": features
-    }
+    if not features:
+        raise RuntimeError("Purolator API 回傳 0 筆資料，保留既有 GeoJSON 快取避免覆寫清空！")
 
     # 儲存至 backend/data 與 frontend/public
     save_layer_geojson("vancouver_purolator.geojson", features, is_feature_list=True)

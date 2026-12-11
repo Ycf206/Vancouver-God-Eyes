@@ -147,6 +147,8 @@ jobs:
             frontend/public/vancouver_picnic_sites.geojson \
             backend/data/vancouver_pharmacies.geojson \
             frontend/public/vancouver_pharmacies.geojson \
+            backend/data/vancouver_purolator.geojson \
+            frontend/public/vancouver_purolator.geojson \
             backend/data/vancouver_street_lighting_conduits.geojson \
             frontend/public/vancouver_street_lighting_conduits.geojson \
             backend/data/vancouver_street_lighting_poles.geojson \

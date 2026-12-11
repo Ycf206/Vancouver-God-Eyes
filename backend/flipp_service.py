@@ -8,7 +8,7 @@ import requests
 from datetime import datetime, timezone, timedelta
 from typing import Dict, List, Any, Optional
 from concurrent.futures import ThreadPoolExecutor
-from atomic_io import atomic_write_json as _shared_atomic_write_json
+from atomic_io import atomic_write_json as _shared_atomic_write_json, get_json_data_timestamp
 
 BACKEND_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BACKEND_DIR, "data")
@@ -19,6 +19,7 @@ PCT_TZ = timezone(timedelta(hours=-7))
 # In-memory atomic cache
 _flipp_cache: Optional[Dict[str, Any]] = None
 _flipp_cache_ts: float = 0.0
+_flipp_cache_disk_mtime: float = 0.0
 
 CACHE_FILE_NAME = "vancouver_flipp_flyers.json"
 DEFAULT_POSTAL_CODE = "V5P1W3"
@@ -112,27 +113,40 @@ def fetch_flipp_flyers(force: bool = False, postal_code: str = DEFAULT_POSTAL_CO
     1. 針對已過期的 flyers 更新
     2. 檢查 API 1 的 valid_from 是否為今天日期，才重新抓取該子分頁商品資料
     """
-    global _flipp_cache, _flipp_cache_ts
+    global _flipp_cache, _flipp_cache_ts, _flipp_cache_disk_mtime
     now = time.time()
     b_cache_file, f_cache_file = _get_cache_paths()
 
-    # 1. 記憶體快取 (0ms 極速)
-    if not force and _flipp_cache and (now - _flipp_cache_ts < CACHE_EXPIRY):
+    disk_mtime = 0.0
+    if os.path.exists(b_cache_file):
+        try:
+            disk_mtime = os.path.getmtime(b_cache_file)
+        except OSError:
+            disk_mtime = 0.0
+
+    # 1. 記憶體快取 (若其他 Gunicorn worker 已寫入較新的磁碟快取，自動穿透重載)
+    if (
+        not force
+        and _flipp_cache
+        and (now - _flipp_cache_ts < CACHE_EXPIRY)
+        and (disk_mtime <= _flipp_cache_disk_mtime)
+    ):
         return _flipp_cache
 
-    # 2. 磁碟快取檢視
+    # 2. 磁碟快取檢視 (依 JSON 內部 updated_at 判斷實際新鮮度，避免 git clone 重置 mtime 誤判)
     existing_merchants_map: Dict[str, Dict[str, Any]] = {}
     if os.path.exists(b_cache_file):
         try:
-            mtime = os.path.getmtime(b_cache_file)
             with open(b_cache_file, "r", encoding="utf-8") as f:
                 disk_data = json.load(f)
                 if disk_data and isinstance(disk_data.get("merchants"), list):
                     for m in disk_data["merchants"]:
                         existing_merchants_map[m["merchant"]] = m
-                    if not force and (now - mtime < CACHE_EXPIRY):
+                    data_ts = get_json_data_timestamp(file_path=b_cache_file, data=disk_data) or 0.0
+                    if not force and (now - data_ts < CACHE_EXPIRY):
                         _flipp_cache = disk_data
-                        _flipp_cache_ts = mtime
+                        _flipp_cache_ts = data_ts
+                        _flipp_cache_disk_mtime = disk_mtime
                         return disk_data
         except Exception:
             pass
@@ -264,6 +278,7 @@ def fetch_flipp_flyers(force: bool = False, postal_code: str = DEFAULT_POSTAL_CO
 
     try:
         _atomic_write_json(b_cache_file, payload)
+        _flipp_cache_disk_mtime = os.path.getmtime(b_cache_file)
         if os.path.exists(FRONTEND_PUBLIC_DIR):
             _atomic_write_json(f_cache_file, payload)
     except Exception as e:

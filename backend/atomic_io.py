@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import tempfile
+from datetime import datetime, timezone
 from typing import Any
 
 
@@ -113,3 +115,106 @@ def atomic_write_lines(
             except OSError:
                 pass
         raise
+
+
+_JSON_TS_KEYS = (
+    "updated_at",
+    "last_updated",
+    "timestamp",
+    "fetched_at",
+    "generated_at",
+    "lastUpdated",
+    "checked_at",
+    "updatedDate",
+)
+
+_JSON_STR_TS_RE = re.compile(
+    r'"(?:updated_at|last_updated|timestamp|fetched_at|generated_at|lastUpdated|checked_at)"\s*:\s*"([^"]+)"'
+)
+_JSON_NUM_TS_RE = re.compile(
+    r'"(?:updatedDate|timestamp)"\s*:\s*(\d+(?:\.\d+)?)'
+)
+
+
+def parse_timestamp_to_epoch(val: Any) -> float | None:
+    """Parse ISO-8601 string or Unix epoch (s/ms) to float UTC seconds."""
+    if val is None or isinstance(val, bool):
+        return None
+    if isinstance(val, (int, float)):
+        num = float(val)
+        if num > 1e12:  # epoch milliseconds
+            num /= 1000.0
+        if 946684800.0 <= num <= 4102444800.0:  # 2000..2100
+            return num
+        return None
+    s = str(val).strip()
+    if not s:
+        return None
+    if re.fullmatch(r"\d+(?:\.\d+)?", s):
+        return parse_timestamp_to_epoch(float(s))
+    # Handle "YYYY-MM-DD HH:MM(:SS) UTC"
+    s_clean = re.sub(r"\s+UTC$", "Z", s, flags=re.IGNORECASE)
+    if s_clean.endswith("Z"):
+        s_clean = s_clean[:-1] + "+00:00"
+    try:
+        dt = datetime.fromisoformat(s_clean)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.timestamp()
+    except Exception:
+        pass
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
+        try:
+            dt = datetime.strptime(s_clean[:19], fmt).replace(tzinfo=timezone.utc)
+            return dt.timestamp()
+        except Exception:
+            continue
+    return None
+
+
+def get_json_data_timestamp(
+    file_path: str | None = None,
+    data: dict[str, Any] | None = None,
+) -> float | None:
+    """
+    Return the true data freshness epoch of a cached JSON/GeoJSON file.
+    Prefers the embedded JSON timestamp (`updated_at`, `last_updated`, `updatedDate`, etc.)
+    so fresh `git clone` / `git checkout` file mtimes cannot falsely mark stale caches as fresh.
+    Falls back to filesystem mtime only if no embedded timestamp is present.
+    """
+    if isinstance(data, dict):
+        for k in _JSON_TS_KEYS:
+            if k in data:
+                ts = parse_timestamp_to_epoch(data.get(k))
+                if ts is not None:
+                    return ts
+
+    if file_path and os.path.exists(file_path):
+        try:
+            size = os.path.getsize(file_path)
+            with open(file_path, "rb") as f:
+                head = f.read(4096).decode("utf-8", errors="ignore")
+                tail = ""
+                if size > 4096:
+                    f.seek(max(0, size - 4096))
+                    tail = f.read(4096).decode("utf-8", errors="ignore")
+            for chunk in (head, tail):
+                if not chunk:
+                    continue
+                m = _JSON_STR_TS_RE.search(chunk)
+                if m:
+                    ts = parse_timestamp_to_epoch(m.group(1))
+                    if ts is not None:
+                        return ts
+                m_num = _JSON_NUM_TS_RE.search(chunk)
+                if m_num:
+                    ts = parse_timestamp_to_epoch(float(m_num.group(1)))
+                    if ts is not None:
+                        return ts
+        except OSError:
+            pass
+        try:
+            return os.path.getmtime(file_path)
+        except OSError:
+            return None
+    return None

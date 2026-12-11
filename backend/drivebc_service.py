@@ -6,7 +6,7 @@ import asyncio
 import requests
 from datetime import datetime, timezone, timedelta
 from typing import Dict, List, Any, Optional
-from atomic_io import atomic_write_json as _shared_atomic_write_json
+from atomic_io import atomic_write_json as _shared_atomic_write_json, get_json_data_timestamp
 
 BACKEND_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BACKEND_DIR, "data")
@@ -15,6 +15,7 @@ FRONTEND_PUBLIC_DIR = os.path.abspath(os.path.join(BACKEND_DIR, "..", "frontend"
 # In-memory atomic cache
 _drivebc_cache: Optional[Dict[str, Any]] = None
 _drivebc_cache_ts: float = 0.0
+_drivebc_cache_disk_mtime: float = 0.0
 
 CACHE_FILE_NAME = "vancouver_drivebc_events.json"
 CACHE_EXPIRY = 86400  # 24 小時 (每日更新 1 次)
@@ -53,19 +54,33 @@ def fetch_drivebc_events(force: bool = False) -> Dict[str, Any]:
     """
     抓取 Drive BC 即時交通事件 (每日更新 1 次，磁碟與記憶體原子快取)
     """
-    global _drivebc_cache, _drivebc_cache_ts
+    global _drivebc_cache, _drivebc_cache_ts, _drivebc_cache_disk_mtime
 
     now = time.time()
-    if not force and _drivebc_cache is not None and (now - _drivebc_cache_ts < CACHE_EXPIRY):
+    b_cache_file = os.path.join(DATA_DIR, CACHE_FILE_NAME)
+    disk_mtime = 0.0
+    if os.path.exists(b_cache_file):
+        try:
+            disk_mtime = os.path.getmtime(b_cache_file)
+        except OSError:
+            disk_mtime = 0.0
+
+    if (
+        not force
+        and _drivebc_cache is not None
+        and (now - _drivebc_cache_ts < CACHE_EXPIRY)
+        and (disk_mtime <= _drivebc_cache_disk_mtime)
+    ):
         return _drivebc_cache
 
     disk_data = _load_disk_cache()
     if not force and disk_data is not None:
         try:
-            mtime = os.path.getmtime(os.path.join(DATA_DIR, CACHE_FILE_NAME))
-            if now - mtime < CACHE_EXPIRY:
+            data_ts = get_json_data_timestamp(file_path=b_cache_file, data=disk_data) or 0.0
+            if now - data_ts < CACHE_EXPIRY:
                 _drivebc_cache = disk_data
-                _drivebc_cache_ts = mtime
+                _drivebc_cache_ts = data_ts
+                _drivebc_cache_disk_mtime = disk_mtime
                 return _drivebc_cache
         except Exception:
             pass
@@ -91,7 +106,8 @@ def fetch_drivebc_events(force: bool = False) -> Dict[str, Any]:
     if not events_raw:
         if disk_data is not None:
             _drivebc_cache = disk_data
-            _drivebc_cache_ts = now
+            _drivebc_cache_ts = now - CACHE_EXPIRY + 600  # 10 分鐘後重試，避免失敗快取鎖死 24 小時
+            _drivebc_cache_disk_mtime = disk_mtime
             return disk_data
         return {
             "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -114,8 +130,8 @@ def fetch_drivebc_events(force: bool = False) -> Dict[str, Any]:
 
     # 寫入磁碟快取
     try:
-        b_cache_file = os.path.join(DATA_DIR, CACHE_FILE_NAME)
         _atomic_write_json(b_cache_file, payload)
+        _drivebc_cache_disk_mtime = os.path.getmtime(b_cache_file)
         f_cache_file = os.path.join(FRONTEND_PUBLIC_DIR, CACHE_FILE_NAME)
         if os.path.exists(FRONTEND_PUBLIC_DIR):
             _atomic_write_json(f_cache_file, payload)

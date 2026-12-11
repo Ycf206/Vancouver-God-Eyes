@@ -77,13 +77,14 @@ def log_data_source_update(
 
 
 def _is_layer_recent(filename: str, ttl_seconds: int) -> bool:
-    """檢查本地快取檔是否存在且在 TTL 秒內已更新"""
+    """檢查本地快取檔是否存在且內容實際時間戳 (`updated_at`/`updatedDate` 等) 在 TTL 秒內已更新"""
+    from atomic_io import get_json_data_timestamp
     for base_dir in (BACKEND_DATA_DIR, FRONTEND_DATA_DIR):
         p = os.path.join(base_dir, filename)
         if os.path.exists(p):
             try:
-                mtime = os.path.getmtime(p)
-                if (time.time() - mtime) < ttl_seconds:
+                ts = get_json_data_timestamp(file_path=p)
+                if ts is not None and (time.time() - ts) < ttl_seconds:
                     return True
             except OSError:
                 pass
