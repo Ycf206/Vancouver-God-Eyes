@@ -4,10 +4,10 @@
   "gibs_layer": "VIIRS_NOAA20_GapFilled_BRDF_Corrected_DayNightBand_Radiance",
   "coverage": "Canada (z=5) + Southern BC / Metro Vancouver High-Res (z=8)",
   "aggregation": "1-year median",
-  "sample_start": "2026-01-04",
-  "sample_end": "2026-11-30",
-  "updated_at": "2026-12-01T22:08:24.616Z",
-  "total_count": 33868,
+  "sample_start": "2026-02-03",
+  "sample_end": "2026-12-30",
+  "updated_at": "2027-01-01T12:01:27.415Z",
+  "total_count": 33687,
   "bounds": [
     -146.25,
     40.979898,
@@ -30,20 +30,20 @@
         74.019543
       ],
       "nights_sampled": 12,
-      "sample_start": "2026-01-04",
-      "sample_end": "2026-11-30",
-      "lit_pixels": 6614,
+      "sample_start": "2026-02-03",
+      "sample_end": "2026-12-30",
+      "lit_pixels": 6562,
       "tier_counts": {
-        "1": 2531,
-        "2": 1144,
-        "3": 1049,
-        "4": 495,
-        "5": 395,
-        "6": 366,
-        "7": 634
+        "1": 2567,
+        "2": 1108,
+        "3": 1015,
+        "4": 485,
+        "5": 407,
+        "6": 356,
+        "7": 624
       },
       "file": "canada_night_lights_z5.png",
-      "size_bytes": 13142
+      "size_bytes": 13041
     },
     "bc_z8": {
       "zoom": 8,
@@ -60,20 +60,20 @@
         50.736455
       ],
       "nights_sampled": 24,
-      "sample_start": "2025-12-20",
-      "sample_end": "2026-11-30",
-      "lit_pixels": 27254,
+      "sample_start": "2026-01-19",
+      "sample_end": "2026-12-30",
+      "lit_pixels": 27125,
       "tier_counts": {
-        "1": 5228,
-        "2": 4331,
-        "3": 4934,
-        "4": 3521,
-        "5": 3008,
-        "6": 2557,
-        "7": 3675
+        "1": 5181,
+        "2": 4384,
+        "3": 4860,
+        "4": 3485,
+        "5": 2981,
+        "6": 2540,
+        "7": 3694
       },
       "file": "bc_night_lights_z8.png",
-      "size_bytes": 14391
+      "size_bytes": 14342
     }
   },
   "legend_tiers": [
