@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "generator": "VancouverGodsEye",
   "total_count": 751,
-  "updated_at": "2026-12-01T14:25:03.808Z",
+  "updated_at": "2027-01-01T05:29:22.433Z",
   "features": [
     {
       "type": "Feature",
@@ -980,7 +980,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "hourly",
-          "value": "$4.00 per hour"
+          "value": "$5.75 per hr"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -1491,12 +1491,12 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "hourly",
-          "value": "$5.00 for 30 mins $10.00 for 1 hr"
+          "value": "$5.50 per 30 min, $11.00 per hr"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
           "label": "Non-Member Random 24 hrs",
-          "value": "$309.00"
+          "value": "$365.00"
         },
         "hasSeasonalRates": false,
         "hasAnnualRates": false,
@@ -2052,7 +2052,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "hourly",
-          "value": "$4.60 per hr"
+          "value": "$5.55 per hr"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
@@ -3721,8 +3721,8 @@
         "postal_code": "V6B 1C1",
         "hasTransientRates": true,
         "lowestTransientRate": {
-          "label": "hourly",
-          "value": "$5.00 per hr"
+          "label": "daily",
+          "value": "$15.00 Flat 7AM-6PM"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
@@ -5172,7 +5172,7 @@
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
-          "label": "Random Gated",
+          "label": "Random Gated 7AM -7PM",
           "value": "$135.00"
         },
         "hasSeasonalRates": false,
@@ -9879,7 +9879,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "hourly",
-          "value": "$3.50 / HR"
+          "value": "$3.50 per hr"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -10309,8 +10309,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.139796,
-          49.261992
+          -123.14022,
+          49.262205
         ]
       },
       "properties": {
@@ -10339,7 +10339,7 @@
         "capacity": null,
         "features": [],
         "rates": [],
-        "street_view_url": "https://maps.googleapis.com/maps/api/streetview?size=269x130&location=49.26220876260532,-123.13979505708859&heading=5.756047127780386&fov=90&pitch=-18.361957645230618&key=AIzaSyBU_5r0FwGPVyXsZDMuk5N6oeFaOS8tdiQ",
+        "street_view_url": "https://maps.googleapis.com/maps/api/streetview?size=269x130&location=49.262204531451104,-123.14021990322445&heading=147.52656427671576&fov=90&pitch=-6.029353325925854&key=AIzaSyBU_5r0FwGPVyXsZDMuk5N6oeFaOS8tdiQ",
         "directions_url": ""
       }
     },
@@ -10463,6 +10463,86 @@
         "features": [],
         "rates": [],
         "street_view_url": "https://maps.googleapis.com/maps/api/streetview?size=269x130&location=49.28663135255767,-123.13968154248666&heading=297.02241760052686&fov=90&pitch=-0.445763468103749&key=AIzaSyBU_5r0FwGPVyXsZDMuk5N6oeFaOS8tdiQ",
+        "directions_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "impark_5605",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.114552,
+          49.286298
+        ]
+      },
+      "properties": {
+        "id": "impark_5605",
+        "facility_type": "impark",
+        "company": "impark",
+        "operator": "ImPark",
+        "lot_id": 5605,
+        "lot_number": 2377,
+        "lot_name": "Parkwell Plaza",
+        "address1": "655 Richards Street",
+        "address2": "",
+        "city": "Vancouver",
+        "postal_code": "V6E 4M3",
+        "hasTransientRates": true,
+        "lowestTransientRate": {
+          "label": "hourly",
+          "value": "1 HR - $7.45"
+        },
+        "hasMonthlyRates": false,
+        "lowestMonthlyRate": null,
+        "hasSeasonalRates": false,
+        "hasAnnualRates": false,
+        "hasSparc": false,
+        "hasEvCharger": false,
+        "capacity": null,
+        "features": [],
+        "rates": [],
+        "street_view_url": "",
+        "directions_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "impark_5651",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.140226,
+          49.286434
+        ]
+      },
+      "properties": {
+        "id": "impark_5651",
+        "facility_type": "impark",
+        "company": "impark",
+        "operator": "ImPark",
+        "lot_id": 5651,
+        "lot_number": 2379,
+        "lot_name": "1755 Davie St",
+        "address1": "1755 Davie St",
+        "address2": "",
+        "city": "Vancouver",
+        "postal_code": "V6G 1W5",
+        "hasTransientRates": true,
+        "lowestTransientRate": {
+          "label": "hourly",
+          "value": "$3.5 per 30 mins, $7 per hr from 6am to 6pm"
+        },
+        "hasMonthlyRates": false,
+        "lowestMonthlyRate": null,
+        "hasSeasonalRates": false,
+        "hasAnnualRates": false,
+        "hasSparc": false,
+        "hasEvCharger": false,
+        "capacity": null,
+        "features": [],
+        "rates": [],
+        "street_view_url": "https://maps.googleapis.com/maps/api/streetview?size=269x130&location=49.28686161657992,-123.14017696459182&heading=212.61252478936075&fov=90&pitch=-10.783863294352713&key=AIzaSyBU_5r0FwGPVyXsZDMuk5N6oeFaOS8tdiQ",
         "directions_url": ""
       }
     },
@@ -11512,12 +11592,12 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "daily",
-          "value": "$5.00 flat (9am-9pm)"
+          "value": "$1 per hour, daily max $7 (9am-9pm)"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
           "label": "Tenant Rooftop Random",
-          "value": "$50.00"
+          "value": "$60.00"
         },
         "hasSeasonalRates": false,
         "hasAnnualRates": false,
@@ -11555,7 +11635,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "hourly",
-          "value": "$2/hr"
+          "value": "$2.25/hr"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
@@ -13270,7 +13350,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "hourly",
-          "value": "$5.25 for 1 hour"
+          "value": "1 hour: $7.79"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
@@ -15266,7 +15346,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "hourly",
-          "value": "$2.00 first hr, $3.45 for 2 hrs, $6.33 for 3 hrs"
+          "value": "$3 per hour"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
@@ -16542,7 +16622,7 @@
         "postal_code": "",
         "slug": "lot-109---pne",
         "rate": "$4.42 per hour",
-        "daily_max": "15.60",
+        "daily_max": "$15.60",
         "monthly_rate": null,
         "stalls": 244,
         "capacity": 244,
@@ -20896,7 +20976,7 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "spanish-banks---4670-nw-marine-dr",
-        "rate": "$3.00/$4.25 per hour",
+        "rate": "$3.25/$4.50 per hour",
         "daily_max": null,
         "monthly_rate": null,
         "stalls": 85,
@@ -20924,8 +21004,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -20938,10 +21018,10 @@
         "rates_daily_terms": [
           "April 1 – September 30",
           "Monday to Sunday & Holidays",
-          "9am – 10pm $4.25 per hour",
+          "9am – 10pm $4.50 per hour",
           "October 1 – March 31",
           "Monday to Sunday & Holidays",
-          "9am – 10pm First two hours free $3.00 per hour after free hours"
+          "9am – 10pm First two hours free $3.25 per hour after free hours"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -20950,7 +21030,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.00/$4.25 per hour"
+          "value": "$3.25/$4.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -20986,8 +21066,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "spanish-banks---4612-nw-marine-drive",
-        "rate": "$3.00/$4.25 per hour",
-        "daily_max": null,
+        "rate": "$3.25/$4.50 per hour",
+        "daily_max": "$9.50",
         "monthly_rate": null,
         "stalls": 45,
         "capacity": 45,
@@ -21014,8 +21094,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -21028,10 +21108,10 @@
         "rates_daily_terms": [
           "April 1 – September 30",
           "Monday to Sunday & Holidays",
-          "9am – 10pm $4.25 per hour",
+          "9am – 10pm $4.50 per hour",
           "October 1 – March 31",
           "Monday to Sunday & Holidays",
-          "9am – 10pm First two hours free $3.00 per hour after free hours"
+          "9am – 10pm First two hours free $3.25 per hour after free hours"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -21040,7 +21120,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.00/$4.25 per hour"
+          "value": "$3.25/$4.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -21076,8 +21156,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "spanish-banks---4604-nw-marine-dr",
-        "rate": "$3.00/$4.25 per hour",
-        "daily_max": null,
+        "rate": "$3.25/$4.50 per hour",
+        "daily_max": "$9.50",
         "monthly_rate": null,
         "stalls": 70,
         "capacity": 70,
@@ -21104,8 +21184,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -21118,10 +21198,10 @@
         "rates_daily_terms": [
           "April 1 – September 30",
           "Monday to Sunday & Holidays",
-          "9am – 10pm $4.25 per hour",
+          "9am – 10pm $4.50 per hour",
           "October 1 – March 31",
           "Monday to Sunday & Holidays",
-          "9am – 10pm First two hours free $3.00 per hour after free hours"
+          "9am – 10pm First two hours free $3.25 per hour after free hours"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -21130,7 +21210,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.00/$4.25 per hour"
+          "value": "$3.25/$4.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -21166,8 +21246,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "spanish-banks---4656-nw-marine-dr",
-        "rate": "$3.00/$4.25 per hour",
-        "daily_max": null,
+        "rate": "$3.25/$4.50 per hour",
+        "daily_max": "$9.50",
         "monthly_rate": null,
         "stalls": 180,
         "capacity": 180,
@@ -21194,8 +21274,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -21208,10 +21288,10 @@
         "rates_daily_terms": [
           "April 1 – September 30",
           "Monday to Sunday & Holidays",
-          "9am – 10pm $4.25 per hour",
+          "9am – 10pm $4.50 per hour",
           "October 1 – March 31",
           "Monday to Sunday & Holidays",
-          "9am – 10pm First two hours free $3.00 per hour after free hours"
+          "9am – 10pm First two hours free $3.25 per hour after free hours"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -21220,7 +21300,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.00/$4.25 per hour"
+          "value": "$3.25/$4.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -21256,7 +21336,7 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "spanish-banks",
-        "rate": "$3.00/$4.25 per hour",
+        "rate": "$3.25/$4.50 per hour",
         "daily_max": null,
         "monthly_rate": null,
         "stalls": 305,
@@ -21284,8 +21364,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -21298,10 +21378,10 @@
         "rates_daily_terms": [
           "April 1 – September 30",
           "Monday to Sunday & Holidays",
-          "9am – 10pm $4.25 per hour",
+          "9am – 10pm $4.50 per hour",
           "October 1 – March 31",
           "Monday to Sunday & Holidays",
-          "9am – 10pm First two hours free $3.00 per hour after free hours"
+          "9am – 10pm First two hours free $3.25 per hour after free hours"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -21310,7 +21390,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.00/$4.25 per hour"
+          "value": "$3.25/$4.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -21779,8 +21859,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "88-switchmen-street",
-        "rate": "$6.76 per hour",
-        "daily_max": "28.61",
+        "rate": "$7.25 per hour",
+        "daily_max": "$21.25",
         "monthly_rate": null,
         "stalls": 100,
         "capacity": 100,
@@ -21807,8 +21887,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -21822,9 +21902,9 @@
         "images": [],
         "rates_daily_terms": [
           "Monday to Sunday & Holidays",
-          "$28.61 Daily Maximum",
-          "6am - 6pm $6.76 per hour | $19.25 Day Maximum",
-          "6pm - 6am $6.76 per hour | $9.36 Evening Maximum"
+          "$31.50 Daily Maximum",
+          "6am - 6pm $7.25 per hour | $21.25 Day Maximum",
+          "6pm - 6am $7.25 per hour | $10.25 Evening Maximum"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -21833,7 +21913,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$6.76 per hour"
+          "value": "$7.25 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -25927,8 +26007,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "501-denman-street",
-        "rate": "$3 per half hour",
-        "daily_max": "33.75",
+        "rate": "$3.25 per half hour",
+        "daily_max": "$36.50",
         "monthly_rate": "$255.00",
         "stalls": 144,
         "capacity": 144,
@@ -25955,9 +26035,9 @@
           "passport"
         ],
         "features": [
-          "daily",
           "monthly",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -25971,10 +26051,10 @@
         ],
         "rates_daily_terms": [
           "Monday to Sunday",
-          "Daily Maximum $33.40",
-          "6am - 6pm $3.0 per hour | Maximum $19.5",
-          "6pm - 6am $3.0 per hour | Maximum $14.25",
-          "6pm - 11pm $28.50 Event Rate"
+          "Daily Maximum $36.50",
+          "6am - 6pm $3.25 per half hour | Maximum $21.00",
+          "6pm - 6am $3.25 per half hour | Maximum $15.50",
+          "6pm - 11pm $30.75 Event Rate"
         ],
         "rates_monthly_terms": [
           "Random"
@@ -25985,7 +26065,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3 per half hour"
+          "value": "$3.25 per half hour"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
@@ -27795,8 +27875,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "stanley-park",
-        "rate": "$4.25/$4.75 per hour | October 1 - March 31/April 1 - September 30",
-        "daily_max": null,
+        "rate": "$4.50/$5.25 per hour | October 1 - March 31/April 1 - September 30",
+        "daily_max": "$13.75",
         "monthly_rate": null,
         "stalls": 2311,
         "capacity": 2311,
@@ -27852,9 +27932,9 @@
         "rates_daily_terms": [
           "Monday to Sunday & Holidays",
           "April 1 - September 30",
-          "6am – 11pm $4.75 per hour | Maximum $17.75",
+          "6am – 11pm $5.25 per hour | Maximum $19.25",
           "October 1 - March 31",
-          "6am - 11pm $4.25 per hour | Maximum $12.75 Please note day maximum tickets are not available from the following meters: 26 (Totem Poles 1), 27 (Brockton Point), 31 (Prospect Point - Bus), 32 (Prospect Point - Lot), 36 & 37 (Tea House), 44 (Fish House), 48 (Totem Poles 2) Bus Parking 11 seats & under $24.25 | Purchase at any meter or through Zipby zone 6696 12 – 24 seats $36.75 | Purchase at Ceperley Road, Aquarium, Totem Poles, Prospect Point or through Zipby zone 7696 25 seats and over $61.50 | Purchase at Ceperley Road, Aquarium, Totem Poles, Prospect Point or through Zipby zone 8696 Bus parking tickets are good for both Stanley Park and Queen Elizabeth Park (lot 67)"
+          "6am - 11pm $4.50 per hour | Maximum $13.75 Please note day maximum tickets are not available from the following meters: 26 (Totem Poles 1), 27 (Brockton Point), 31 (Prospect Point - Bus), 32 (Prospect Point - Lot), 36 & 37 (Tea House), 44 (Fish House), 48 (Totem Poles 2) Bus Parking 11 seats & under $26.25 | Purchase at any meter or through Zipby zone 6696 12 – 24 seats $39.75 | Purchase at Ceperley Road, Aquarium, Totem Poles, Prospect Point or through Zipby zone 7696 25 seats and over $66.50 | Purchase at Ceperley Road, Aquarium, Totem Poles, Prospect Point or through Zipby zone 8696 Bus parking tickets are good for both Stanley Park and Queen Elizabeth Park (lot 67)"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -27865,7 +27945,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$4.25/$4.75 per hour | October 1 - March 31/April 1 - September 30"
+          "value": "$4.50/$5.25 per hour | October 1 - March 31/April 1 - September 30"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -27901,8 +27981,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "beach-ave---aquatic-centre",
-        "rate": "$5.25 per hour",
-        "daily_max": "17.00",
+        "rate": "$5.50 per hour",
+        "daily_max": "$18.25",
         "monthly_rate": null,
         "stalls": 73,
         "capacity": 73,
@@ -27929,8 +28009,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -27948,8 +28028,8 @@
         ],
         "rates_daily_terms": [
           "Monday to Sunday & Holidays",
-          "7:00AM - 11:00PM $5.25 per hour | Maximum $17.00",
-          "6:00AM - 6:00PM $28.09 Event Rate"
+          "7:00AM - 11:00PM $5.50 per hour | Maximum $18.25",
+          "6:00AM - 6:00PM $31.00 Event Rate"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -27958,7 +28038,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$5.25 per hour"
+          "value": "$5.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -27994,8 +28074,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "beach-ave-and-bute-st",
-        "rate": "$5.25 per hour",
-        "daily_max": "17.00",
+        "rate": "$5.50 per hour",
+        "daily_max": "$18.25",
         "monthly_rate": null,
         "stalls": 59,
         "capacity": 59,
@@ -28022,10 +28102,10 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
-          "openSurface",
           "evCharging",
+          "daily",
+          "openSurface",
           "sparc"
         ],
         "about_details": [
@@ -28042,8 +28122,8 @@
         ],
         "rates_daily_terms": [
           "Monday to Sunday & Holidays",
-          "7:00AM - 11:00PM $5.25 per hour | Maximum $17.00",
-          "7:00PM - 11:00PM $28.09 Event Rate"
+          "7:00AM - 11:00PM $5.50 per hour | Maximum $18.25",
+          "7:00PM - 11:00PM $31.00 Event Rate"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -28052,7 +28132,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$5.25 per hour"
+          "value": "$5.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -28088,8 +28168,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "beach-ave-and-broughton",
-        "rate": "$5.25 per hour",
-        "daily_max": "17.00",
+        "rate": "$5.50 per hour",
+        "daily_max": "$18.25",
         "monthly_rate": null,
         "stalls": 60,
         "capacity": 60,
@@ -28116,10 +28196,10 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
-          "openSurface",
           "evCharging",
+          "daily",
+          "openSurface",
           "sparc"
         ],
         "about_details": [
@@ -28137,8 +28217,8 @@
         ],
         "rates_daily_terms": [
           "Monday to Sunday & Holidays",
-          "7:00AM - 11:00PM $5.25 per hour | Maximum $17.00",
-          "7:00AM - 11:00PM $28.09 Event Rate"
+          "7:00AM - 11:00PM $5.50 per hour | Maximum $18.25",
+          "7:00AM - 11:00PM $31.00 Event Rate"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -28147,7 +28227,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$5.25 per hour"
+          "value": "$5.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -28183,8 +28263,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "beach-ave",
-        "rate": "$5.25 per hour",
-        "daily_max": "17.00",
+        "rate": "$5.50 per hour",
+        "daily_max": "$18.25",
         "monthly_rate": null,
         "stalls": 226,
         "capacity": 226,
@@ -28211,8 +28291,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -28230,8 +28310,8 @@
         ],
         "rates_daily_terms": [
           "Monday to Sunday & Holidays",
-          "7am - 11PM $5.25 per hour | Maximum $17.00 Aquatic Centre",
-          "7am – 11PM $5.25 per hour | Maximum $17.00 Unattended facility See list above for daily parking access hours *"
+          "7am - 11PM $5.50 per hour | Maximum $18.25 Aquatic Centre",
+          "7am – 11PM $5.50 per hour | Maximum $18.25 Unattended facility See list above for daily parking access hours *"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -28240,7 +28320,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$5.25 per hour"
+          "value": "$5.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -28276,8 +28356,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "coal-harbour-community-centre",
-        "rate": "$4.16 per hour",
-        "daily_max": "28.09",
+        "rate": "$4.50 per hour",
+        "daily_max": "$31.00",
         "monthly_rate": "$245.00",
         "stalls": 148,
         "capacity": 148,
@@ -28304,9 +28384,9 @@
           "passport"
         ],
         "features": [
-          "daily",
           "monthly",
           "heightRestriction",
+          "daily",
           "sparc"
         ],
         "about_details": [
@@ -28320,8 +28400,8 @@
         ],
         "rates_daily_terms": [
           "Monday to Sunday & Holidays",
-          "6am - 6pm $4.16 per hour | Day Maximum $18.73",
-          "6pm - 6am $4.16 per 90 mins | Evening Maximum $9.36"
+          "6am - 6pm $4.50 per hour | Day Maximum $3.1.00",
+          "6pm - 6am $4.50 per 90 mins | Evening Maximum $10.25"
         ],
         "rates_monthly_terms": [
           "Random ungated — Access hours: 24/7"
@@ -28332,7 +28412,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$4.16 per hour"
+          "value": "$4.50 per hour"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
@@ -28371,8 +28451,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "roundhouse-community-centre",
-        "rate": "$4.50 per hour",
-        "daily_max": null,
+        "rate": "$4.75 per hour",
+        "daily_max": "$21.00",
         "monthly_rate": "$250.00",
         "stalls": 87,
         "capacity": 87,
@@ -28399,9 +28479,9 @@
           "passport"
         ],
         "features": [
-          "daily",
           "monthly",
           "heightRestriction",
+          "daily",
           "sparc"
         ],
         "about_details": [
@@ -28418,11 +28498,11 @@
         ],
         "rates_daily_terms": [
           "Monday to Friday",
-          "7am – 6pm $4.50 per hour | No Maximum",
+          "7am – 6pm $4.75 per hour | No Maximum",
           "Monday to Sunday & Holidays",
-          "6pm – 11pm $10.25 Flat Rate Evening Maximum",
+          "6pm – 11pm $11.00 Flat Rate Evening Maximum",
           "Saturday, Sunday & Holidays",
-          "7am – 6pm $4.50 per hour | $18.50 Day Maximum"
+          "7am – 6pm $4.75 per hour | $20.00 Day Maximum"
         ],
         "rates_monthly_terms": [
           "Random — Gated",
@@ -28434,7 +28514,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$4.50 per hour"
+          "value": "$4.75 per hour"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
@@ -28473,7 +28553,7 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "1426-arbutus-st",
-        "rate": "$4.25/$4.75 per hour | October 1 – April 30/May 1 – September 30",
+        "rate": "$4.50/$5.25 per hour | October 1 – April 30/May 1 – September 30",
         "daily_max": null,
         "monthly_rate": null,
         "stalls": 268,
@@ -28501,8 +28581,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -28520,10 +28600,10 @@
         "rates_daily_terms": [
           "May 1 – September 30",
           "Monday to Sunday & Holidays",
-          "6am – 2am $4.75 per hour | Maximum $21.25",
+          "6am – 2am $5.25 per hour | Maximum $23.00",
           "October 1 – April 30",
           "Monday to Sunday & Holidays",
-          "6am – 2am $4.25 per hour | Maximum $15.75"
+          "6am – 2am $4.50 per hour | Maximum $17.00"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -28532,7 +28612,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$4.25/$4.75 per hour | October 1 – April 30/May 1 – September 30"
+          "value": "$4.50/$5.25 per hour | October 1 – April 30/May 1 – September 30"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -28568,7 +28648,7 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "kitsilano-mcnicoll",
-        "rate": "$4.25/$4.75 per hour | October 1 – April 30/May 1 – September 30",
+        "rate": "$4.50/$5.25 per hour | October 1 – April 30/May 1 – September 30",
         "daily_max": null,
         "monthly_rate": null,
         "stalls": 42,
@@ -28596,8 +28676,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -28616,10 +28696,10 @@
         "rates_daily_terms": [
           "May 1 – September 30",
           "Monday to Sunday & Holidays",
-          "6am – 2am $4.75 per hour | Maximum $21.25",
+          "6am – 2am $5.25 per hour | Maximum $23.00",
           "October 1 – April 30",
           "Monday to Sunday & Holidays",
-          "6am – 2am $4.25 per hour | Maximum $15.75"
+          "6am – 2am $4.50 per hour | Maximum $17.00"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -28628,7 +28708,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$4.25/$4.75 per hour | October 1 – April 30/May 1 – September 30"
+          "value": "$4.50/$5.25 per hour | October 1 – April 30/May 1 – September 30"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -28664,8 +28744,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "queen-elizabeth-park",
-        "rate": "$3.50/$4.50 per hour | October 1 - March 31/April 1 - September 30",
-        "daily_max": null,
+        "rate": "$3.75/$4.75 per hour | October 1 - March 31/April 1 - September 30",
+        "daily_max": "$10.00",
         "monthly_rate": null,
         "stalls": 582,
         "capacity": 582,
@@ -28692,8 +28772,8 @@
           "passport"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "annual",
           "sparc"
@@ -28719,9 +28799,12 @@
         "rates_daily_terms": [
           "April 1st – September 30th",
           "Monday to Sunday & Holidays",
-          "6am - midnight $4.50 per hour | Maximum $15.00 October 1st – March 31st",
+          "6am - midnight $4.75 per hour | Maximum $16.25",
+          "October 1st – March 31st",
           "Monday to Sunday & Holidays",
-          "6am - midnight $3.50 per hour | Maximum $9.25 Bus Parking 11 seats & under $22.75 | Purchase at the Plaza meter 11 – 24 seats $34.50 | Purchase at the Plaza meter 25 seats and over $58.00 | Purchase at the Plaza meter Bus parking tickets are valid for both Stanley Park (lot 62) and Queen Elizabeth Park (lot 67)"
+          "6am - midnight $3.75 per hour | Maximum $10.00",
+          "Monday to Sunday & Holidays",
+          "6am - midnight $3.75 per hour | Maximum $10.00 Bus Parking 11 seats & under $26.25 | Purchase at the Plaza meter 11 – 24 seats $39.75 | Purchase at the Plaza meter 25 seats and over $66.50 | Purchase at the Plaza meter Bus parking tickets are valid for both Stanley Park (lot 62) and Queen Elizabeth Park (lot 67)"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -28732,7 +28815,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.50/$4.50 per hour | October 1 - March 31/April 1 - September 30"
+          "value": "$3.75/$4.75 per hour | October 1 - March 31/April 1 - September 30"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -28768,8 +28851,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "creekside-community-centre",
-        "rate": "$4.50 per hour",
-        "daily_max": "25.50",
+        "rate": "$4.75 per hour",
+        "daily_max": "$27.50",
         "monthly_rate": "$150.00",
         "stalls": 94,
         "capacity": 94,
@@ -28796,9 +28879,9 @@
           "passport"
         ],
         "features": [
-          "daily",
           "monthly",
           "heightRestriction",
+          "daily",
           "sparc"
         ],
         "about_details": [
@@ -28816,9 +28899,9 @@
         ],
         "rates_daily_terms": [
           "Monday to Sunday & Holidays",
-          "$25.50 Daily Maximum",
-          "6:30am - 6:00pm $4.50 per hour | $15.25 Day Maximum",
-          "6:00pm - 6:00am $10.25 Evening Maximum"
+          "$27.50 Daily Maximum",
+          "6:30am - 6:00pm $4.75 per hour | $16.50 Day Maximum",
+          "6:00pm - 6:00am $11.00 Evening Maximum"
         ],
         "rates_monthly_terms": [
           "Random — Access hours:",
@@ -28830,7 +28913,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$4.50 per hour"
+          "value": "$4.75 per hour"
         },
         "hasMonthlyRates": true,
         "lowestMonthlyRate": {
@@ -28869,8 +28952,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "jericho-locarno-park",
-        "rate": "$3.00/$4.25 per hour",
-        "daily_max": "$8.75/$15.75",
+        "rate": "$3.25/$4.50 per hour",
+        "daily_max": "$9.50",
         "monthly_rate": null,
         "stalls": 97,
         "capacity": 97,
@@ -28897,9 +28980,9 @@
           "passport"
         ],
         "features": [
+          "heightRestriction",
           "daily",
-          "seasonal",
-          "heightRestriction"
+          "seasonal"
         ],
         "about_details": [
           "Unattended facility",
@@ -28914,9 +28997,9 @@
         "rates_daily_terms": [
           "April 1 to September 30",
           "Monday to Sunday & Holidays",
-          "6am – 10pm $4.25 per hour | Maximum $15.75 October 1 to March 31",
+          "6am – 10pm $3.25 per hour | Maximum $9.50 October 1 to March 31",
           "Monday to Sunday & Holidays",
-          "6am – 10pm $3.00 per hour | Maximum $8.75 Jericho Youth Hostel lot requires a pass for overnight parking for those guest of the youth hostel only Unattended facility Cash, Visa, MasterCard, American Express & EasyPark tokens accepted"
+          "6am – 10pm $3.25 per hour | Maximum $9.50 Jericho Youth Hostel lot requires a pass for overnight parking for those guest of the youth hostel only Unattended facility Cash, Visa, MasterCard, American Express & EasyPark tokens accepted"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -28927,7 +29010,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.00/$4.25 per hour"
+          "value": "$3.25/$4.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -28963,8 +29046,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "jericho-sailing-centre---1451-discovery-st",
-        "rate": "$3.00/$4.25 per hour",
-        "daily_max": "$8.75/$15.75",
+        "rate": "$3.25/$4.50 per hour",
+        "daily_max": "$9.50",
         "monthly_rate": null,
         "stalls": 215,
         "capacity": 215,
@@ -28991,9 +29074,9 @@
           "passport"
         ],
         "features": [
+          "heightRestriction",
           "daily",
           "seasonal",
-          "heightRestriction",
           "openSurface"
         ],
         "about_details": [
@@ -29009,9 +29092,9 @@
         "rates_daily_terms": [
           "April 1 to September 30",
           "Monday to Sunday & Holidays",
-          "6am – 10pm $4.25 per hour | Maximum $15.75 October 1 to March 31",
+          "6am – 10pm $3.25 per half hour | Maximum $9.50 October 1 to March 31",
           "Monday to Sunday & Holidays",
-          "6am – 10pm $3.00 per hour | Maximum $8.75"
+          "6am – 10pm $3.25 per hour | Maximum $9.50"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -29022,7 +29105,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.00/$4.25 per hour"
+          "value": "$3.25/$4.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -29058,8 +29141,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "jericho2",
-        "rate": "$3.00/$4.25 per hour",
-        "daily_max": "$8.75/$15.75",
+        "rate": "$3.25/$4.50 per hour",
+        "daily_max": "$9.50",
         "monthly_rate": null,
         "stalls": 46,
         "capacity": 46,
@@ -29086,9 +29169,9 @@
           "passport"
         ],
         "features": [
+          "heightRestriction",
           "daily",
-          "seasonal",
-          "heightRestriction"
+          "seasonal"
         ],
         "about_details": [
           "Unattended facility",
@@ -29104,9 +29187,9 @@
         "rates_daily_terms": [
           "April 1 to September 30",
           "Monday to Sunday & Holidays",
-          "6am – 10pm $4.25 per hour | Maximum $15.75 October 1 to March 31",
+          "6am – 10pm $3.25 per half hour | Maximum $9.50 October 1 to March 31",
           "Monday to Sunday & Holidays",
-          "6am – 10pm $3.00 per hour | Maximum $8.75"
+          "6am – 10pm $4.50 per hour | Maximum $9.50"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -29117,7 +29200,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.00/$4.25 per hour"
+          "value": "$3.25/$4.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -29153,8 +29236,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "jericho-youth-hostel",
-        "rate": "$3.00/$4.25 per hour",
-        "daily_max": "$8.75/$15.75",
+        "rate": "$3.25/$4.50 per hour",
+        "daily_max": "$9.50",
         "monthly_rate": null,
         "stalls": 66,
         "capacity": 66,
@@ -29181,9 +29264,9 @@
           "passport"
         ],
         "features": [
+          "heightRestriction",
           "daily",
-          "seasonal",
-          "heightRestriction"
+          "seasonal"
         ],
         "about_details": [
           "Unattended facility",
@@ -29199,9 +29282,9 @@
         "rates_daily_terms": [
           "April 1 to September 30",
           "Monday to Sunday & Holidays",
-          "6am – 10pm $4.25 per hour | Maximum $15.75 October 1 to March 31",
+          "6am – 10pm $3.25 per half hour | Maximum $9.50 October 1 to March 31",
           "Monday to Sunday & Holidays",
-          "6am – 10pm $3.00 per hour | Maximum $8.75"
+          "6am – 10pm $3.25 per hour | Maximum $9.50"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -29212,7 +29295,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.00/$4.25 per hour"
+          "value": "$3.25/$4.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -29248,8 +29331,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "jericho-brock-house",
-        "rate": "$3.00/$4.25 per hour",
-        "daily_max": "$8.75/$15.75",
+        "rate": "$3.25/$4.50 per hour",
+        "daily_max": "$9.50",
         "monthly_rate": null,
         "stalls": 166,
         "capacity": 166,
@@ -29276,9 +29359,9 @@
           "passport"
         ],
         "features": [
+          "heightRestriction",
           "daily",
-          "seasonal",
-          "heightRestriction"
+          "seasonal"
         ],
         "about_details": [
           "Unattended facility",
@@ -29294,9 +29377,9 @@
         "rates_daily_terms": [
           "April 1st to September 30th",
           "Monday to Sunday & Holidays",
-          "6am – 10pm $4.25 per hour | Maximum $15.75 October 1 to March 31",
+          "6am – 10pm $3.25 per hour | Maximum $9.50 October 1 to March 31",
           "Monday to Sunday & Holidays",
-          "6am – 10pm $3.00 per hour | Maximum $8.75"
+          "6am – 10pm $3.25 per hour | Maximum $9.50"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -29307,7 +29390,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.00/$4.25 per hour"
+          "value": "$3.25/$4.50 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -29449,8 +29532,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "vanier-park-(gravel)-location-3695",
-        "rate": "$3.64 per hour",
-        "daily_max": "15.08",
+        "rate": "$4.00 per hour",
+        "daily_max": "$15.08",
         "monthly_rate": null,
         "stalls": 36,
         "capacity": 36,
@@ -29476,8 +29559,8 @@
           "parkMobile"
         ],
         "features": [
-          "daily",
           "heightRestriction",
+          "daily",
           "openSurface",
           "sparc"
         ],
@@ -29493,7 +29576,7 @@
         ],
         "rates_daily_terms": [
           "Monday to Sunday & Holidays",
-          "6am - 11pm $3.64 per hour | $15.08 Daily Maximum"
+          "6am - 11pm $4.00 per hour | $15.08 Daily Maximum"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -29502,7 +29585,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$3.64 per hour"
+          "value": "$4.00 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -29538,8 +29621,8 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "vanier-park-(water)-location-3686",
-        "rate": "$4.75 per hour",
-        "daily_max": "17.00",
+        "rate": "$5.25 per hour",
+        "daily_max": "$18.25",
         "monthly_rate": null,
         "stalls": 165,
         "capacity": 165,
@@ -29574,9 +29657,9 @@
           "passport"
         ],
         "features": [
+          "heightRestriction",
           "daily",
           "seasonal",
-          "heightRestriction",
           "openSurface",
           "annual",
           "sparc"
@@ -29596,10 +29679,10 @@
         "rates_daily_terms": [
           "Vanier Park Side Only",
           "Monday to Sunday & Holidays",
-          "6am - 10pm Vehicle only $4.75 per hour | Maximum $17.00",
-          "6am - 10pm Vehicle + trailer** | Flat Rate $33.29 Burrard Marina Side Only",
+          "6am - 10pm Vehicle only $5.25 per hour | Maximum $18.25",
+          "6am - 10pm Vehicle + trailer** | Flat Rate $36.75 Burrard Marina Side Only",
           "Monday to Sunday & Holidays",
-          "6pm - 10pm Vehicle only $4.75 per hour | Maximum $17.00 ** Trailer must be attached to a vehicle"
+          "6pm - 10pm Vehicle only $5.75 per hour | Maximum $18.25 ** Trailer must be attached to a vehicle"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -29613,7 +29696,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "$4.75 per hour"
+          "value": "$5.25 per hour"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -29834,7 +29917,7 @@
         "city": "Vancouver",
         "postal_code": "",
         "slug": "empire-fields",
-        "rate": "Jun 11 - Jul 19 Event Flat Rate applied $45.00 / day $3.00 per hour | $8.00 - 3 hours maximum",
+        "rate": "Jun 11 - Jul 19 Event Flat Rate applied $45.00 / day $3.25 per hour | $8.75 - 3 hours maximum",
         "daily_max": null,
         "monthly_rate": null,
         "stalls": 76,
@@ -29861,8 +29944,8 @@
           "parkMobile"
         ],
         "features": [
-          "daily",
           "evCharging",
+          "daily",
           "sparc"
         ],
         "about_details": [
@@ -29878,7 +29961,7 @@
           "https://easypark-api-489514297582.northamerica-northeast1.run.app/media/lots/6a62374ced056423f6038d5e/c98e2c82-ba51-4e5a-bbd3-ce06070aefbf.png"
         ],
         "rates_daily_terms": [
-          "Jun 11 - Jul 19 Event Rate applied | $45.00 flat per day Pay parking in effect 6am to 11pm - 7 Days a Week 6am to 11pm $3.00 per hour (3 hours maximum)"
+          "Jun 11 - Jul 19 Event Rate applied | $45.00 flat per day Pay parking in effect 6am to 11pm - 7 Days a Week 6am to 11pm $3.25 per hour (3 hours maximum)"
         ],
         "rates_monthly_terms": [],
         "rates_monthly_apply_url": "",
@@ -29887,7 +29970,7 @@
         "hasTransientRates": true,
         "lowestTransientRate": {
           "label": "時租費率",
-          "value": "Jun 11 - Jul 19 Event Flat Rate applied $45.00 / day $3.00 per hour | $8.00 - 3 hours maximum"
+          "value": "Jun 11 - Jul 19 Event Flat Rate applied $45.00 / day $3.25 per hour | $8.75 - 3 hours maximum"
         },
         "hasMonthlyRates": false,
         "lowestMonthlyRate": null,
@@ -30038,8 +30121,8 @@
         "features": [
           "monthly",
           "heightRestriction",
-          "daily",
           "evCharging",
+          "daily",
           "sparc"
         ],
         "about_details": [
@@ -30070,7 +30153,7 @@
         ],
         "rates_monthly_terms": [
           "Random ungated — Access hours: 24/7 Controlled, hands-free access",
-          "Residential parking may be exempted from Translink Tax a"
+          "Residential parking may be exempted from Translink Tax"
         ],
         "rates_monthly_apply_url": "",
         "rates_event_terms": [],
@@ -41111,71 +41194,6 @@
     },
     {
       "type": "Feature",
-      "id": "indigo_v250-river-park-place-2",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.147652,
-          49.174229
-        ]
-      },
-      "properties": {
-        "id": "indigo_v250-river-park-place-2",
-        "facility_type": "impark",
-        "company": "indigo",
-        "operator": "Indigo",
-        "lot_id": "v250-river-park-place-2",
-        "grs_id": "99911493",
-        "lot_number": "V250",
-        "name": "V250 - River Park Place 2",
-        "lot_name": "V250 - River Park Place 2",
-        "address1": "5440 Hollybridge Way",
-        "address2": "",
-        "city": "Richmond",
-        "postal_code": "V7C 0C8",
-        "capacity": 113,
-        "phone": "+1 (604) 669-7275",
-        "email": "guestservices.bc@group-indigo.com",
-        "is_open_247": false,
-        "hours": "週一: 06:00-22:00 · 週二: 06:00-22:00 · 週三: 06:00-22:00 · 週四: 06:00-22:00 · 週五: 06:00-22:00 · 週六: 06:00-22:00 · 週日: 06:00-22:00",
-        "height_restriction": "",
-        "structure_type": "地下停車場",
-        "stay_restrictions": "",
-        "long_description_lines": [],
-        "short_description": "",
-        "payment_methods": [
-          "Visa",
-          "MasterCard",
-          "American Express",
-          "Debit"
-        ],
-        "prices": [],
-        "reservations_enabled": true,
-        "season_tickets_enabled": true,
-        "pay_as_you_go_enabled": false,
-        "hasTransientRates": true,
-        "lowestTransientRate": null,
-        "hasMonthlyRates": true,
-        "lowestMonthlyRate": null,
-        "hasSeasonalRates": false,
-        "hasAnnualRates": false,
-        "hasSparc": false,
-        "hasEvCharger": true,
-        "features": [
-          "電動車充電樁",
-          "支援線上預約",
-          "月租方案"
-        ],
-        "pay_zones": [],
-        "rates": [],
-        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.174229,-123.147652",
-        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=49.174229,-123.147652",
-        "lot_url": "https://indigoneo.ca/en/car-park/v250-river-park-place-2",
-        "reservation_url": ""
-      }
-    },
-    {
-      "type": "Feature",
       "id": "indigo_v252-3080-2090-w-broadway",
       "geometry": {
         "type": "Point",
@@ -44448,33 +44466,33 @@
     },
     {
       "type": "Feature",
-      "id": "indigo_v394-1669-e-broadway",
+      "id": "indigo_v397-river-park-place-2",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.070328,
-          49.26206
+          -123.147652,
+          49.174229
         ]
       },
       "properties": {
-        "id": "indigo_v394-1669-e-broadway",
+        "id": "indigo_v397-river-park-place-2",
         "facility_type": "impark",
         "company": "indigo",
         "operator": "Indigo",
-        "lot_id": "v394-1669-e-broadway",
-        "grs_id": "99921593",
-        "lot_number": "V394",
-        "name": "V394 - 1669 E Broadway",
-        "lot_name": "V394 - 1669 E Broadway",
-        "address1": "1669 East Broadway",
+        "lot_id": "v397-river-park-place-2",
+        "grs_id": "99911493",
+        "lot_number": "V397",
+        "name": "V397 - River Park Place 2",
+        "lot_name": "V397 - River Park Place 2",
+        "address1": "5440 Hollybridge Way",
         "address2": "",
-        "city": "Vancouver",
-        "postal_code": "V5N 1V9",
-        "capacity": 38,
-        "phone": "",
-        "email": "",
+        "city": "Richmond",
+        "postal_code": "V7C 0C8",
+        "capacity": 113,
+        "phone": "+1 (604) 669-7275",
+        "email": "guestservices.bc@group-indigo.com",
         "is_open_247": false,
-        "hours": "週一: 07:00-18:00 · 週二: 07:00-18:00 · 週三: 07:00-18:00 · 週四: 07:00-18:00 · 週五: 07:00-18:00 · 週六: 07:00-18:00 · 週日: 07:00-18:00",
+        "hours": "週一: 06:00-22:00 · 週二: 06:00-22:00 · 週三: 06:00-22:00 · 週四: 06:00-22:00 · 週五: 06:00-22:00 · 週六: 06:00-22:00 · 週日: 06:00-22:00",
         "height_restriction": "",
         "structure_type": "地下停車場",
         "stay_restrictions": "",
@@ -44483,90 +44501,31 @@
         "payment_methods": [
           "Visa",
           "MasterCard",
-          "American Express"
+          "American Express",
+          "Debit"
         ],
         "prices": [],
         "reservations_enabled": true,
-        "season_tickets_enabled": false,
+        "season_tickets_enabled": true,
         "pay_as_you_go_enabled": false,
         "hasTransientRates": true,
         "lowestTransientRate": null,
-        "hasMonthlyRates": false,
+        "hasMonthlyRates": true,
         "lowestMonthlyRate": null,
         "hasSeasonalRates": false,
         "hasAnnualRates": false,
         "hasSparc": false,
-        "hasEvCharger": false,
+        "hasEvCharger": true,
         "features": [
-          "支援線上預約"
+          "電動車充電樁",
+          "支援線上預約",
+          "月租方案"
         ],
         "pay_zones": [],
         "rates": [],
-        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.262060,-123.070328",
-        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=49.2620601,-123.0703282",
-        "lot_url": "https://indigoneo.ca/en/car-park/v394-1669-e-broadway",
-        "reservation_url": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "indigo_v395-3195-granville-st",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.139259,
-          49.257238
-        ]
-      },
-      "properties": {
-        "id": "indigo_v395-3195-granville-st",
-        "facility_type": "impark",
-        "company": "indigo",
-        "operator": "Indigo",
-        "lot_id": "v395-3195-granville-st",
-        "grs_id": "99921592",
-        "lot_number": "V395",
-        "name": "V395 - 3195 Granville St",
-        "lot_name": "V395 - 3195 Granville St",
-        "address1": "3195 Granville Street",
-        "address2": "",
-        "city": "Vancouver",
-        "postal_code": "V6H 3K2",
-        "capacity": 81,
-        "phone": "",
-        "email": "",
-        "is_open_247": false,
-        "hours": "週一: 07:00-18:00 · 週二: 07:00-18:00 · 週三: 07:00-18:00 · 週四: 07:00-18:00 · 週五: 07:00-18:00 · 週六: 07:00-18:00 · 週日: 07:00-18:00",
-        "height_restriction": "",
-        "structure_type": "地下停車場",
-        "stay_restrictions": "",
-        "long_description_lines": [],
-        "short_description": "",
-        "payment_methods": [
-          "Visa",
-          "MasterCard",
-          "American Express"
-        ],
-        "prices": [],
-        "reservations_enabled": true,
-        "season_tickets_enabled": false,
-        "pay_as_you_go_enabled": false,
-        "hasTransientRates": true,
-        "lowestTransientRate": null,
-        "hasMonthlyRates": false,
-        "lowestMonthlyRate": null,
-        "hasSeasonalRates": false,
-        "hasAnnualRates": false,
-        "hasSparc": false,
-        "hasEvCharger": false,
-        "features": [
-          "支援線上預約"
-        ],
-        "pay_zones": [],
-        "rates": [],
-        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.257238,-123.139259",
-        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=49.2572381,-123.1392594",
-        "lot_url": "https://indigoneo.ca/en/car-park/v395-3195-granville-st",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.174229,-123.147652",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=49.174229,-123.147652",
+        "lot_url": "https://indigoneo.ca/en/car-park/v397-river-park-place-2",
         "reservation_url": ""
       }
     },
