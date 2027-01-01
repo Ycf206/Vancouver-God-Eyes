@@ -2,11 +2,311 @@
   "type": "FeatureCollection",
   "generator": "VancouverGodsEye",
   "total_count": 223,
-  "updated_at": "2026-12-01T13:56:36.161Z",
+  "updated_at": "2027-01-01T05:06:19.070Z",
   "features": [
     {
       "type": "Feature",
       "id": "moto_0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.134039,
+          49.290384
+        ]
+      },
+      "properties": {
+        "id": "moto_0",
+        "facility_type": "motorcycle_parking",
+        "name": "800 Bidwell St",
+        "meter_id": null,
+        "street": "Bidwell St",
+        "block": 800,
+        "address": "800 Bidwell St",
+        "local_area": "West End",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.115308,
+          49.253928
+        ]
+      },
+      "properties": {
+        "id": "moto_1",
+        "facility_type": "motorcycle_parking",
+        "name": "3500 Cambie St",
+        "meter_id": null,
+        "street": "Cambie St",
+        "block": 3500,
+        "address": "3500 Cambie St",
+        "local_area": "South Cambie",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.086915,
+          49.282136
+        ]
+      },
+      "properties": {
+        "id": "moto_2",
+        "facility_type": "motorcycle_parking",
+        "name": "800 Cordova Diversion",
+        "meter_id": null,
+        "street": "Cordova Diversion",
+        "block": 800,
+        "address": "800 Cordova Diversion",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.185118,
+          49.246287
+        ]
+      },
+      "properties": {
+        "id": "moto_3",
+        "facility_type": "motorcycle_parking",
+        "name": "4400 Dunbar St",
+        "meter_id": null,
+        "street": "Dunbar St",
+        "block": 4400,
+        "address": "4400 Dunbar St",
+        "local_area": "Dunbar-Southlands",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.099023,
+          49.266432
+        ]
+      },
+      "properties": {
+        "id": "moto_4",
+        "facility_type": "motorcycle_parking",
+        "name": "200 E 5th Av",
+        "meter_id": null,
+        "street": "E 5th Av",
+        "block": 200,
+        "address": "200 E 5th Av",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.09089,
+          49.262362
+        ]
+      },
+      "properties": {
+        "id": "moto_5",
+        "facility_type": "motorcycle_parking",
+        "name": "600 E Broadway",
+        "meter_id": null,
+        "street": "E Broadway",
+        "block": 600,
+        "address": "600 E Broadway",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.086908,
+          49.28145
+        ]
+      },
+      "properties": {
+        "id": "moto_6",
+        "facility_type": "motorcycle_parking",
+        "name": "800 E Cordova St",
+        "meter_id": null,
+        "street": "E Cordova St",
+        "block": 800,
+        "address": "800 E Cordova St",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.089615,
+          49.28098
+        ]
+      },
+      "properties": {
+        "id": "moto_7",
+        "facility_type": "motorcycle_parking",
+        "name": "400 Heatley Av",
+        "meter_id": null,
+        "street": "Heatley Av",
+        "block": 400,
+        "address": "400 Heatley Av",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.098631,
+          49.262102
+        ]
+      },
+      "properties": {
+        "id": "moto_8",
+        "facility_type": "motorcycle_parking",
+        "name": "100 Kingsway",
+        "meter_id": null,
+        "street": "Kingsway",
+        "block": 100,
+        "address": "100 Kingsway",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.063652,
+          49.244337
+        ]
+      },
+      "properties": {
+        "id": "moto_9",
+        "facility_type": "motorcycle_parking",
+        "name": "2100 Kingsway",
+        "meter_id": null,
+        "street": "Kingsway",
+        "block": 2100,
+        "address": "2100 Kingsway",
+        "local_area": "Kensington-Cedar Cottage",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.030432,
+          49.231879
+        ]
+      },
+      "properties": {
+        "id": "moto_10",
+        "facility_type": "motorcycle_parking",
+        "name": "3400 Kingsway",
+        "meter_id": null,
+        "street": "Kingsway",
+        "block": 3400,
+        "address": "3400 Kingsway",
+        "local_area": "Killarney",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.024927,
+          49.232147
+        ]
+      },
+      "properties": {
+        "id": "moto_11",
+        "facility_type": "motorcycle_parking",
+        "name": "3600 Kingsway",
+        "meter_id": null,
+        "street": "Kingsway",
+        "block": 3600,
+        "address": "3600 Kingsway",
+        "local_area": "Killarney",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_12",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -15,7 +315,7 @@
         ]
       },
       "properties": {
-        "id": "moto_0",
+        "id": "moto_12",
         "facility_type": "motorcycle_parking",
         "name": "2300 Macdonald St",
         "meter_id": null,
@@ -31,7 +331,157 @@
     },
     {
       "type": "Feature",
-      "id": "moto_1",
+      "id": "moto_13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.10178,
+          49.22459
+        ]
+      },
+      "properties": {
+        "id": "moto_13",
+        "facility_type": "motorcycle_parking",
+        "name": "6600 Main St",
+        "meter_id": null,
+        "street": "Main St",
+        "block": 6600,
+        "address": "6600 Main St",
+        "local_area": "Sunset",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.150075,
+          49.272677
+        ]
+      },
+      "properties": {
+        "id": "moto_14",
+        "facility_type": "motorcycle_parking",
+        "name": "1400 Maple St",
+        "meter_id": null,
+        "street": "Maple St",
+        "block": 1400,
+        "address": "1400 Maple St",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.117686,
+          49.267039
+        ]
+      },
+      "properties": {
+        "id": "moto_15",
+        "facility_type": "motorcycle_parking",
+        "name": "500 Moberly Rd",
+        "meter_id": null,
+        "street": "Moberly Rd",
+        "block": 500,
+        "address": "500 Moberly Rd",
+        "local_area": "Fairview",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11667,
+          49.275406
+        ]
+      },
+      "properties": {
+        "id": "moto_16",
+        "facility_type": "motorcycle_parking",
+        "name": "Nelson St",
+        "meter_id": null,
+        "street": "Nelson St",
+        "block": "",
+        "address": "Nelson St",
+        "local_area": "Downtown",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.127841,
+          49.273815
+        ]
+      },
+      "properties": {
+        "id": "moto_17",
+        "facility_type": "motorcycle_parking",
+        "name": "500 Pacific St",
+        "meter_id": null,
+        "street": "Pacific St",
+        "block": 500,
+        "address": "500 Pacific St",
+        "local_area": "Downtown",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.132476,
+          49.279604
+        ]
+      },
+      "properties": {
+        "id": "moto_18",
+        "facility_type": "motorcycle_parking",
+        "name": "1300 Thurlow St",
+        "meter_id": null,
+        "street": "Thurlow St",
+        "block": 1300,
+        "address": "1300 Thurlow St",
+        "local_area": "West End",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_19",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -40,7 +490,7 @@
         ]
       },
       "properties": {
-        "id": "moto_1",
+        "id": "moto_19",
         "facility_type": "motorcycle_parking",
         "name": "2600 Trimble St",
         "meter_id": null,
@@ -56,7 +506,157 @@
     },
     {
       "type": "Feature",
-      "id": "moto_2",
+      "id": "moto_20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.072926,
+          49.276756
+        ]
+      },
+      "properties": {
+        "id": "moto_20",
+        "facility_type": "motorcycle_parking",
+        "name": "1500 Venables St",
+        "meter_id": null,
+        "street": "Venables St",
+        "block": 1500,
+        "address": "1500 Venables St",
+        "local_area": "Grandview-Woodland",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.072557,
+          49.276648
+        ]
+      },
+      "properties": {
+        "id": "moto_21",
+        "facility_type": "motorcycle_parking",
+        "name": "1500 Venables St",
+        "meter_id": null,
+        "street": "Venables St",
+        "block": 1500,
+        "address": "1500 Venables St",
+        "local_area": "Grandview-Woodland",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.065589,
+          49.235141
+        ]
+      },
+      "properties": {
+        "id": "moto_22",
+        "facility_type": "motorcycle_parking",
+        "name": "5500 Victoria Dr",
+        "meter_id": null,
+        "street": "Victoria Dr",
+        "block": 5500,
+        "address": "5500 Victoria Dr",
+        "local_area": "Kensington-Cedar Cottage",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.065356,
+          49.235023
+        ]
+      },
+      "properties": {
+        "id": "moto_23",
+        "facility_type": "motorcycle_parking",
+        "name": "5500 Victoria Dr",
+        "meter_id": null,
+        "street": "Victoria Dr",
+        "block": 5500,
+        "address": "5500 Victoria Dr",
+        "local_area": "Kensington-Cedar Cottage",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.06579,
+          49.263325
+        ]
+      },
+      "properties": {
+        "id": "moto_24",
+        "facility_type": "motorcycle_parking",
+        "name": "2300 Victoria Dr",
+        "meter_id": null,
+        "street": "Victoria Dr",
+        "block": 2300,
+        "address": "2300 Victoria Dr",
+        "local_area": "Grandview-Woodland",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.140144,
+          49.213102
+        ]
+      },
+      "properties": {
+        "id": "moto_25",
+        "facility_type": "motorcycle_parking",
+        "name": "1400 W 64th Av",
+        "meter_id": null,
+        "street": "W 64th Av",
+        "block": 1400,
+        "address": "1400 W 64th Av",
+        "local_area": "Marpole",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_26",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -65,7 +665,7 @@
         ]
       },
       "properties": {
-        "id": "moto_2",
+        "id": "moto_26",
         "facility_type": "motorcycle_parking",
         "name": "3400 W Broadway",
         "meter_id": null,
@@ -81,25 +681,750 @@
     },
     {
       "type": "Feature",
-      "id": "moto_9A1597",
+      "id": "moto_27",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.095647,
-          49.271818
+          -123.122794,
+          49.289553
         ]
       },
       "properties": {
-        "id": "moto_9A1597",
+        "id": "moto_27",
+        "facility_type": "motorcycle_parking",
+        "name": "1200 W Cordova St",
+        "meter_id": null,
+        "street": "W Cordova St",
+        "block": 1200,
+        "address": "1200 W Cordova St",
+        "local_area": "Downtown",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.155371,
+          49.2633
+        ]
+      },
+      "properties": {
+        "id": "moto_28",
+        "facility_type": "motorcycle_parking",
+        "name": "2500 Yew St",
+        "meter_id": null,
+        "street": "Yew St",
+        "block": 2500,
+        "address": "2500 Yew St",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.099593,
+          49.276717
+        ]
+      },
+      "properties": {
+        "id": "moto_29",
+        "facility_type": "motorcycle_parking",
+        "name": "200 Prior St",
+        "meter_id": null,
+        "street": "Prior St",
+        "block": 200,
+        "address": "200 Prior St",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.096891,
+          49.2778
+        ]
+      },
+      "properties": {
+        "id": "moto_30",
+        "facility_type": "motorcycle_parking",
+        "name": "700 Gore Av",
+        "meter_id": null,
+        "street": "Gore Av",
+        "block": 700,
+        "address": "700 Gore Av",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.091182,
+          49.283991
+        ]
+      },
+      "properties": {
+        "id": "moto_31",
+        "facility_type": "motorcycle_parking",
+        "name": "600 Alexander St",
+        "meter_id": null,
+        "street": "Alexander St",
+        "block": 600,
+        "address": "600 Alexander St",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": null,
+        "rate_6pm_10pm": null,
+        "flat_rate": null,
+        "credit_card": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5803EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.110679,
+          49.28348
+        ]
+      },
+      "properties": {
+        "id": "moto_5803EMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "9A1597",
+        "meter_id": "5803EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.50",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5131WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.101338,
+          49.257371
+        ]
+      },
+      "properties": {
+        "id": "moto_5131WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5131WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_2C17SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.069148,
+          49.274815
+        ]
+      },
+      "properties": {
+        "id": "moto_2C17SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "2C17SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Grandview-Woodland",
+        "rate_9am_6pm": "$1.50",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_862597",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.131447,
+          49.263332
+        ]
+      },
+      "properties": {
+        "id": "moto_862597",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "862597",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$2.75",
+        "rate_6pm_10pm": "$1.50",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5143WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.101323,
+          49.247126
+        ]
+      },
+      "properties": {
+        "id": "moto_5143WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5143WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Riley Park",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6M2496",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.171121,
+          49.264511
+        ]
+      },
+      "properties": {
+        "id": "moto_6M2496",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "6M2496",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6010EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.123353,
+          49.277642
+        ]
+      },
+      "properties": {
+        "id": "moto_6010EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "6010EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5809EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.119847,
+          49.277422
+        ]
+      },
+      "properties": {
+        "id": "moto_5809EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5809EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6011WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12507,
+          49.276679
+        ]
+      },
+      "properties": {
+        "id": "moto_6011WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "6011WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_K122SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.158719,
+          49.234567
+        ]
+      },
+      "properties": {
+        "id": "moto_K122SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "K122SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Arbutus Ridge",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6008EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.119489,
+          49.280204
+        ]
+      },
+      "properties": {
+        "id": "moto_6008EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "6008EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$3.25",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_9219EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.150283,
+          49.268212
+        ]
+      },
+      "properties": {
+        "id": "moto_9219EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "9219EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$1.25",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_TR0496",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.095205,
+          49.271834
+        ]
+      },
+      "properties": {
+        "id": "moto_TR0496",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "TR0496",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
         "local_area": "Strathcona",
         "rate_9am_6pm": "$0.75",
         "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_0612NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.122897,
+          49.288907
+        ]
+      },
+      "properties": {
+        "id": "moto_0612NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "0612NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5J56WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.035117,
+          49.233529
+        ]
+      },
+      "properties": {
+        "id": "moto_5J56WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5J56WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Killarney",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5810WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12034,
+          49.277287
+        ]
+      },
+      "properties": {
+        "id": "moto_5810WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5810WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B419NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.148154,
+          49.268145
+        ]
+      },
+      "properties": {
+        "id": "moto_B419NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B419NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$1.25",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_1010SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.120977,
+          49.285974
+        ]
+      },
+      "properties": {
+        "id": "moto_1010SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "1010SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B518NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.146001,
+          49.267188
+        ]
+      },
+      "properties": {
+        "id": "moto_B518NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B518NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5813WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.125121,
+          49.27412
+        ]
+      },
+      "properties": {
+        "id": "moto_5813WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5813WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_510299",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.099745,
+          49.282393
+        ]
+      },
+      "properties": {
+        "id": "moto_510299",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "510299",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6509WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.127156,
+          49.283155
+        ]
+      },
+      "properties": {
+        "id": "moto_6509WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "6509WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "West End",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_510197",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.099675,
+          49.283978
+        ]
+      },
+      "properties": {
+        "id": "moto_510197",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "510197",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_8C17SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.069434,
+          49.270463
+        ]
+      },
+      "properties": {
+        "id": "moto_8C17SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "8C17SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Grandview-Woodland",
+        "rate_9am_6pm": "$1.50",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_9619EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.157416,
+          49.268358
+        ]
+      },
+      "properties": {
+        "id": "moto_9619EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "9619EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$1.25",
         "flat_rate": null,
         "credit_card": "No"
       }
@@ -131,69 +1456,94 @@
     },
     {
       "type": "Feature",
-      "id": "moto_1010SMC",
+      "id": "moto_520198",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.120977,
-          49.285974
+          -123.102069,
+          49.283363
         ]
       },
       "properties": {
-        "id": "moto_1010SMC",
+        "id": "moto_520198",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "1010SMC",
+        "meter_id": "520198",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
         "local_area": "Downtown",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.75",
+        "rate_9am_6pm": "$2.00",
+        "rate_6pm_10pm": "$2.00",
         "flat_rate": null,
         "credit_card": "No"
       }
     },
     {
       "type": "Feature",
-      "id": "moto_B419NMC",
+      "id": "moto_140097",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.148154,
-          49.268145
+          -123.115005,
+          49.274299
         ]
       },
       "properties": {
-        "id": "moto_B419NMC",
+        "id": "moto_140097",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "B419NMC",
+        "meter_id": "140097",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$1.25",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.25",
+        "rate_6pm_10pm": "$1.00",
         "flat_rate": null,
         "credit_card": "No"
       }
     },
     {
       "type": "Feature",
-      "id": "moto_A80196",
+      "id": "moto_C501NMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.102555,
-          49.263672
+          -123.101462,
+          49.257548
         ]
       },
       "properties": {
-        "id": "moto_A80196",
+        "id": "moto_C501NMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "A80196",
+        "meter_id": "C501NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_A501NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.101097,
+          49.266473
+        ]
+      },
+      "properties": {
+        "id": "moto_A501NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "A501NMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
@@ -206,19 +1556,119 @@
     },
     {
       "type": "Feature",
-      "id": "moto_5809EMC",
+      "id": "moto_612698",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.119847,
-          49.277422
+          -123.138494,
+          49.261803
         ]
       },
       "properties": {
-        "id": "moto_5809EMC",
+        "id": "moto_612698",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "5809EMC",
+        "meter_id": "612698",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$2.25",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_772598",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.152863,
+          49.26299
+        ]
+      },
+      "properties": {
+        "id": "moto_772598",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "772598",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B317SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.143458,
+          49.268823
+        ]
+      },
+      "properties": {
+        "id": "moto_B317SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B317SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$1.25",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_9A1597",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.095647,
+          49.271818
+        ]
+      },
+      "properties": {
+        "id": "moto_9A1597",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "9A1597",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_1504NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12242,
+          49.276867
+        ]
+      },
+      "properties": {
+        "id": "moto_1504NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "1504NMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
@@ -256,775 +1706,75 @@
     },
     {
       "type": "Feature",
-      "id": "moto_10",
+      "id": "moto_5609WMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.134039,
-          49.290384
+          -123.117064,
+          49.27691
         ]
       },
       "properties": {
-        "id": "moto_10",
-        "facility_type": "motorcycle_parking",
-        "name": "800 Bidwell St",
-        "meter_id": null,
-        "street": "Bidwell St",
-        "block": 800,
-        "address": "800 Bidwell St",
-        "local_area": "West End",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_11",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.115308,
-          49.253928
-        ]
-      },
-      "properties": {
-        "id": "moto_11",
-        "facility_type": "motorcycle_parking",
-        "name": "3500 Cambie St",
-        "meter_id": null,
-        "street": "Cambie St",
-        "block": 3500,
-        "address": "3500 Cambie St",
-        "local_area": "South Cambie",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_12",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.086915,
-          49.282136
-        ]
-      },
-      "properties": {
-        "id": "moto_12",
-        "facility_type": "motorcycle_parking",
-        "name": "800 Cordova Diversion",
-        "meter_id": null,
-        "street": "Cordova Diversion",
-        "block": 800,
-        "address": "800 Cordova Diversion",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_13",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.185118,
-          49.246287
-        ]
-      },
-      "properties": {
-        "id": "moto_13",
-        "facility_type": "motorcycle_parking",
-        "name": "4400 Dunbar St",
-        "meter_id": null,
-        "street": "Dunbar St",
-        "block": 4400,
-        "address": "4400 Dunbar St",
-        "local_area": "Dunbar-Southlands",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_14",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.099023,
-          49.266432
-        ]
-      },
-      "properties": {
-        "id": "moto_14",
-        "facility_type": "motorcycle_parking",
-        "name": "200 E 5th Av",
-        "meter_id": null,
-        "street": "E 5th Av",
-        "block": 200,
-        "address": "200 E 5th Av",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_15",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.09089,
-          49.262362
-        ]
-      },
-      "properties": {
-        "id": "moto_15",
-        "facility_type": "motorcycle_parking",
-        "name": "600 E Broadway",
-        "meter_id": null,
-        "street": "E Broadway",
-        "block": 600,
-        "address": "600 E Broadway",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_16",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.086908,
-          49.28145
-        ]
-      },
-      "properties": {
-        "id": "moto_16",
-        "facility_type": "motorcycle_parking",
-        "name": "800 E Cordova St",
-        "meter_id": null,
-        "street": "E Cordova St",
-        "block": 800,
-        "address": "800 E Cordova St",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_17",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.089615,
-          49.28098
-        ]
-      },
-      "properties": {
-        "id": "moto_17",
-        "facility_type": "motorcycle_parking",
-        "name": "400 Heatley Av",
-        "meter_id": null,
-        "street": "Heatley Av",
-        "block": 400,
-        "address": "400 Heatley Av",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_18",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.098631,
-          49.262102
-        ]
-      },
-      "properties": {
-        "id": "moto_18",
-        "facility_type": "motorcycle_parking",
-        "name": "100 Kingsway",
-        "meter_id": null,
-        "street": "Kingsway",
-        "block": 100,
-        "address": "100 Kingsway",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_19",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.063652,
-          49.244337
-        ]
-      },
-      "properties": {
-        "id": "moto_19",
-        "facility_type": "motorcycle_parking",
-        "name": "2100 Kingsway",
-        "meter_id": null,
-        "street": "Kingsway",
-        "block": 2100,
-        "address": "2100 Kingsway",
-        "local_area": "Kensington-Cedar Cottage",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_20",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.030432,
-          49.231879
-        ]
-      },
-      "properties": {
-        "id": "moto_20",
-        "facility_type": "motorcycle_parking",
-        "name": "3400 Kingsway",
-        "meter_id": null,
-        "street": "Kingsway",
-        "block": 3400,
-        "address": "3400 Kingsway",
-        "local_area": "Killarney",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_21",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.024927,
-          49.232147
-        ]
-      },
-      "properties": {
-        "id": "moto_21",
-        "facility_type": "motorcycle_parking",
-        "name": "3600 Kingsway",
-        "meter_id": null,
-        "street": "Kingsway",
-        "block": 3600,
-        "address": "3600 Kingsway",
-        "local_area": "Killarney",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_22",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.10178,
-          49.22459
-        ]
-      },
-      "properties": {
-        "id": "moto_22",
-        "facility_type": "motorcycle_parking",
-        "name": "6600 Main St",
-        "meter_id": null,
-        "street": "Main St",
-        "block": 6600,
-        "address": "6600 Main St",
-        "local_area": "Sunset",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_23",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.150075,
-          49.272677
-        ]
-      },
-      "properties": {
-        "id": "moto_23",
-        "facility_type": "motorcycle_parking",
-        "name": "1400 Maple St",
-        "meter_id": null,
-        "street": "Maple St",
-        "block": 1400,
-        "address": "1400 Maple St",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_24",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.117686,
-          49.267039
-        ]
-      },
-      "properties": {
-        "id": "moto_24",
-        "facility_type": "motorcycle_parking",
-        "name": "500 Moberly Rd",
-        "meter_id": null,
-        "street": "Moberly Rd",
-        "block": 500,
-        "address": "500 Moberly Rd",
-        "local_area": "Fairview",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_25",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.11667,
-          49.275406
-        ]
-      },
-      "properties": {
-        "id": "moto_25",
-        "facility_type": "motorcycle_parking",
-        "name": "Nelson St",
-        "meter_id": null,
-        "street": "Nelson St",
-        "block": "",
-        "address": "Nelson St",
-        "local_area": "Downtown",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_26",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.127841,
-          49.273815
-        ]
-      },
-      "properties": {
-        "id": "moto_26",
-        "facility_type": "motorcycle_parking",
-        "name": "500 Pacific St",
-        "meter_id": null,
-        "street": "Pacific St",
-        "block": 500,
-        "address": "500 Pacific St",
-        "local_area": "Downtown",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_27",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.132476,
-          49.279604
-        ]
-      },
-      "properties": {
-        "id": "moto_27",
-        "facility_type": "motorcycle_parking",
-        "name": "1300 Thurlow St",
-        "meter_id": null,
-        "street": "Thurlow St",
-        "block": 1300,
-        "address": "1300 Thurlow St",
-        "local_area": "West End",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_28",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.072926,
-          49.276756
-        ]
-      },
-      "properties": {
-        "id": "moto_28",
-        "facility_type": "motorcycle_parking",
-        "name": "1500 Venables St",
-        "meter_id": null,
-        "street": "Venables St",
-        "block": 1500,
-        "address": "1500 Venables St",
-        "local_area": "Grandview-Woodland",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_29",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.072557,
-          49.276648
-        ]
-      },
-      "properties": {
-        "id": "moto_29",
-        "facility_type": "motorcycle_parking",
-        "name": "1500 Venables St",
-        "meter_id": null,
-        "street": "Venables St",
-        "block": 1500,
-        "address": "1500 Venables St",
-        "local_area": "Grandview-Woodland",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_30",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.065589,
-          49.235141
-        ]
-      },
-      "properties": {
-        "id": "moto_30",
-        "facility_type": "motorcycle_parking",
-        "name": "5500 Victoria Dr",
-        "meter_id": null,
-        "street": "Victoria Dr",
-        "block": 5500,
-        "address": "5500 Victoria Dr",
-        "local_area": "Kensington-Cedar Cottage",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_31",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.065356,
-          49.235023
-        ]
-      },
-      "properties": {
-        "id": "moto_31",
-        "facility_type": "motorcycle_parking",
-        "name": "5500 Victoria Dr",
-        "meter_id": null,
-        "street": "Victoria Dr",
-        "block": 5500,
-        "address": "5500 Victoria Dr",
-        "local_area": "Kensington-Cedar Cottage",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_32",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.06579,
-          49.263325
-        ]
-      },
-      "properties": {
-        "id": "moto_32",
-        "facility_type": "motorcycle_parking",
-        "name": "2300 Victoria Dr",
-        "meter_id": null,
-        "street": "Victoria Dr",
-        "block": 2300,
-        "address": "2300 Victoria Dr",
-        "local_area": "Grandview-Woodland",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_33",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.140144,
-          49.213102
-        ]
-      },
-      "properties": {
-        "id": "moto_33",
-        "facility_type": "motorcycle_parking",
-        "name": "1400 W 64th Av",
-        "meter_id": null,
-        "street": "W 64th Av",
-        "block": 1400,
-        "address": "1400 W 64th Av",
-        "local_area": "Marpole",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_34",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.122794,
-          49.289553
-        ]
-      },
-      "properties": {
-        "id": "moto_34",
-        "facility_type": "motorcycle_parking",
-        "name": "1200 W Cordova St",
-        "meter_id": null,
-        "street": "W Cordova St",
-        "block": 1200,
-        "address": "1200 W Cordova St",
-        "local_area": "Downtown",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_35",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.155371,
-          49.2633
-        ]
-      },
-      "properties": {
-        "id": "moto_35",
-        "facility_type": "motorcycle_parking",
-        "name": "2500 Yew St",
-        "meter_id": null,
-        "street": "Yew St",
-        "block": 2500,
-        "address": "2500 Yew St",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_36",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.099593,
-          49.276717
-        ]
-      },
-      "properties": {
-        "id": "moto_36",
-        "facility_type": "motorcycle_parking",
-        "name": "200 Prior St",
-        "meter_id": null,
-        "street": "Prior St",
-        "block": 200,
-        "address": "200 Prior St",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_37",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.096891,
-          49.2778
-        ]
-      },
-      "properties": {
-        "id": "moto_37",
-        "facility_type": "motorcycle_parking",
-        "name": "700 Gore Av",
-        "meter_id": null,
-        "street": "Gore Av",
-        "block": 700,
-        "address": "700 Gore Av",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_38",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.091182,
-          49.283991
-        ]
-      },
-      "properties": {
-        "id": "moto_38",
-        "facility_type": "motorcycle_parking",
-        "name": "600 Alexander St",
-        "meter_id": null,
-        "street": "Alexander St",
-        "block": 600,
-        "address": "600 Alexander St",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": null,
-        "rate_6pm_10pm": null,
-        "flat_rate": null,
-        "credit_card": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_2C17SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.069148,
-          49.274815
-        ]
-      },
-      "properties": {
-        "id": "moto_2C17SMC",
+        "id": "moto_5609WMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "2C17SMC",
+        "meter_id": "5609WMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "Grandview-Woodland",
-        "rate_9am_6pm": "$1.50",
-        "rate_6pm_10pm": "$2.00",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$1.75",
         "flat_rate": null,
-        "credit_card": "Yes"
+        "credit_card": "No"
       }
     },
     {
       "type": "Feature",
-      "id": "moto_6509WMC",
+      "id": "moto_A80196",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.127156,
-          49.283155
+          -123.102555,
+          49.263672
         ]
       },
       "properties": {
-        "id": "moto_6509WMC",
+        "id": "moto_A80196",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "6509WMC",
+        "meter_id": "A80196",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "West End",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_RA0396",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.097631,
+          49.284288
+        ]
+      },
+      "properties": {
+        "id": "moto_RA0396",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "RA0396",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Strathcona",
         "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
         "credit_card": "No"
       }
@@ -1081,556 +1831,6 @@
     },
     {
       "type": "Feature",
-      "id": "moto_TR0496",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.095205,
-          49.271834
-        ]
-      },
-      "properties": {
-        "id": "moto_TR0496",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "TR0496",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_510299",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.099745,
-          49.282393
-        ]
-      },
-      "properties": {
-        "id": "moto_510299",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "510299",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_6M2496",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.171121,
-          49.264511
-        ]
-      },
-      "properties": {
-        "id": "moto_6M2496",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "6M2496",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5J56WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.035117,
-          49.233529
-        ]
-      },
-      "properties": {
-        "id": "moto_5J56WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5J56WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Killarney",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5143WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.101323,
-          49.247126
-        ]
-      },
-      "properties": {
-        "id": "moto_5143WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5143WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Riley Park",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_8C17SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.069434,
-          49.270463
-        ]
-      },
-      "properties": {
-        "id": "moto_8C17SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "8C17SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Grandview-Woodland",
-        "rate_9am_6pm": "$1.50",
-        "rate_6pm_10pm": "$2.00",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_520198",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.102069,
-          49.283363
-        ]
-      },
-      "properties": {
-        "id": "moto_520198",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "520198",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.00",
-        "rate_6pm_10pm": "$2.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_K122SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.158719,
-          49.234567
-        ]
-      },
-      "properties": {
-        "id": "moto_K122SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "K122SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Arbutus Ridge",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_612698",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.138494,
-          49.261803
-        ]
-      },
-      "properties": {
-        "id": "moto_612698",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "612698",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$2.25",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5803EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.110679,
-          49.28348
-        ]
-      },
-      "properties": {
-        "id": "moto_5803EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5803EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.50",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5131WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.101338,
-          49.257371
-        ]
-      },
-      "properties": {
-        "id": "moto_5131WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5131WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_772598",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.152863,
-          49.26299
-        ]
-      },
-      "properties": {
-        "id": "moto_772598",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "772598",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_B317SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.143458,
-          49.268823
-        ]
-      },
-      "properties": {
-        "id": "moto_B317SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "B317SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$1.25",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_862597",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.131447,
-          49.263332
-        ]
-      },
-      "properties": {
-        "id": "moto_862597",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "862597",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$2.75",
-        "rate_6pm_10pm": "$1.50",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_140097",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.115005,
-          49.274299
-        ]
-      },
-      "properties": {
-        "id": "moto_140097",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "140097",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.25",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5609WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.117064,
-          49.27691
-        ]
-      },
-      "properties": {
-        "id": "moto_5609WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5609WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5632EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.114987,
-          49.255991
-        ]
-      },
-      "properties": {
-        "id": "moto_5632EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5632EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Riley Park",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_0612NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.122897,
-          49.288907
-        ]
-      },
-      "properties": {
-        "id": "moto_0612NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "0612NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_510197",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.099675,
-          49.283978
-        ]
-      },
-      "properties": {
-        "id": "moto_510197",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "510197",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_9219EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.150283,
-          49.268212
-        ]
-      },
-      "properties": {
-        "id": "moto_9219EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "9219EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$1.25",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_6011WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.12507,
-          49.276679
-        ]
-      },
-      "properties": {
-        "id": "moto_6011WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "6011WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_B518NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.146001,
-          49.267188
-        ]
-      },
-      "properties": {
-        "id": "moto_B518NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "B518NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "moto_514097",
       "geometry": {
         "type": "Point",
@@ -1656,102 +1856,27 @@
     },
     {
       "type": "Feature",
-      "id": "moto_5136EMC",
+      "id": "moto_6J56WMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.100811,
-          49.252211
+          -123.033418,
+          49.232623
         ]
       },
       "properties": {
-        "id": "moto_5136EMC",
+        "id": "moto_6J56WMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "5136EMC",
+        "meter_id": "6J56WMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "Riley Park",
+        "local_area": "Killarney",
         "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
         "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_9619EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.157416,
-          49.268358
-        ]
-      },
-      "properties": {
-        "id": "moto_9619EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "9619EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$1.25",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_RA0396",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.097631,
-          49.284288
-        ]
-      },
-      "properties": {
-        "id": "moto_RA0396",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "RA0396",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_A501NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.101097,
-          49.266473
-        ]
-      },
-      "properties": {
-        "id": "moto_A501NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "A501NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
       }
     },
     {
@@ -1781,75 +1906,25 @@
     },
     {
       "type": "Feature",
-      "id": "moto_5813WMC",
+      "id": "moto_5136EMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.125121,
-          49.27412
+          -123.100811,
+          49.252211
         ]
       },
       "properties": {
-        "id": "moto_5813WMC",
+        "id": "moto_5136EMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "5813WMC",
+        "meter_id": "5136EMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5810WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.12034,
-          49.277287
-        ]
-      },
-      "properties": {
-        "id": "moto_5810WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5810WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_6008EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.119489,
-          49.280204
-        ]
-      },
-      "properties": {
-        "id": "moto_6008EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "6008EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$3.25",
-        "rate_6pm_10pm": "$2.00",
+        "local_area": "Riley Park",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$1.00",
         "flat_rate": null,
         "credit_card": "Yes"
       }
@@ -1881,102 +1956,27 @@
     },
     {
       "type": "Feature",
-      "id": "moto_1504NMC",
+      "id": "moto_5632EMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.12242,
-          49.276867
+          -123.114987,
+          49.255991
         ]
       },
       "properties": {
-        "id": "moto_1504NMC",
+        "id": "moto_5632EMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "1504NMC",
+        "meter_id": "5632EMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_C501NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.101462,
-          49.257548
-        ]
-      },
-      "properties": {
-        "id": "moto_C501NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "C501NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
+        "local_area": "Riley Park",
         "rate_9am_6pm": "$0.75",
         "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_6J56WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.033418,
-          49.232623
-        ]
-      },
-      "properties": {
-        "id": "moto_6J56WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "6J56WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Killarney",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_6010EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.123353,
-          49.277642
-        ]
-      },
-      "properties": {
-        "id": "moto_6010EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "6010EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
+        "credit_card": "No"
       }
     },
     {
@@ -2706,6 +2706,56 @@
     },
     {
       "type": "Feature",
+      "id": "moto_7005EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.129269,
+          49.291394
+        ]
+      },
+      "properties": {
+        "id": "moto_7005EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "7005EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_040096",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.104537,
+          49.282448
+        ]
+      },
+      "properties": {
+        "id": "moto_040096",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "040096",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.00",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "moto_5710WMC",
       "geometry": {
         "type": "Point",
@@ -2725,256 +2775,6 @@
         "local_area": "Downtown",
         "rate_9am_6pm": "$1.75",
         "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_A516NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.070027,
-          49.266048
-        ]
-      },
-      "properties": {
-        "id": "moto_A516NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "A516NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Grandview-Woodland",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$1.25",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_C401NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.101434,
-          49.258454
-        ]
-      },
-      "properties": {
-        "id": "moto_C401NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "C401NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_792398",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.11277,
-          49.264053
-        ]
-      },
-      "properties": {
-        "id": "moto_792398",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "792398",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$2.75",
-        "rate_6pm_10pm": "$1.50",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_B403NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.110968,
-          49.267555
-        ]
-      },
-      "properties": {
-        "id": "moto_B403NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "B403NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_B805SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.115856,
-          49.264094
-        ]
-      },
-      "properties": {
-        "id": "moto_B805SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "B805SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$2.75",
-        "rate_6pm_10pm": "$1.50",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_620496",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.115226,
-          49.285621
-        ]
-      },
-      "properties": {
-        "id": "moto_620496",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "620496",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$3.25",
-        "rate_6pm_10pm": "$2.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_1912SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.125347,
-          49.288548
-        ]
-      },
-      "properties": {
-        "id": "moto_1912SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "1912SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_1601SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.121046,
-          49.273699
-        ]
-      },
-      "properties": {
-        "id": "moto_1601SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "1601SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_521697",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.109447,
-          49.271439
-        ]
-      },
-      "properties": {
-        "id": "moto_521697",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "521697",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_B42698",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.166189,
-          49.268254
-        ]
-      },
-      "properties": {
-        "id": "moto_B42698",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "B42698",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": "$1.25",
-        "rate_6pm_10pm": "$1.00",
         "flat_rate": null,
         "credit_card": "No"
       }
@@ -3006,477 +2806,27 @@
     },
     {
       "type": "Feature",
-      "id": "moto_6404WMC",
+      "id": "moto_D037NMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.117346,
-          49.287045
+          -123.18611,
+          49.263562
         ]
       },
       "properties": {
-        "id": "moto_6404WMC",
+        "id": "moto_D037NMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "6404WMC",
+        "meter_id": "D037NMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5129WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.101272,
-          49.259196
-        ]
-      },
-      "properties": {
-        "id": "moto_5129WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5129WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
+        "local_area": "West Point Grey",
         "rate_9am_6pm": "$0.75",
         "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
         "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_742398",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.102825,
-          49.263855
-        ]
-      },
-      "properties": {
-        "id": "moto_742398",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "742398",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_B517SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.145366,
-          49.267099
-        ]
-      },
-      "properties": {
-        "id": "moto_B517SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "B517SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_050098",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.102411,
-          49.282277
-        ]
-      },
-      "properties": {
-        "id": "moto_050098",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "050098",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.00",
-        "rate_6pm_10pm": "$2.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_410299",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.097443,
-          49.279508
-        ]
-      },
-      "properties": {
-        "id": "moto_410299",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "410299",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_K124NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.161518,
-          49.234734
-        ]
-      },
-      "properties": {
-        "id": "moto_K124NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "K124NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Arbutus Ridge",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_GN1099",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.081606,
-          49.265366
-        ]
-      },
-      "properties": {
-        "id": "moto_GN1099",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "GN1099",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_B808SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.123646,
-          49.264219
-        ]
-      },
-      "properties": {
-        "id": "moto_B808SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "B808SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$2.75",
-        "rate_6pm_10pm": "$1.50",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5C16SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.069819,
-          49.272088
-        ]
-      },
-      "properties": {
-        "id": "moto_5C16SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5C16SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Grandview-Woodland",
-        "rate_9am_6pm": "$1.50",
-        "rate_6pm_10pm": "$2.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_6503EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.119563,
-          49.288009
-        ]
-      },
-      "properties": {
-        "id": "moto_6503EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "6503EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_SA27WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.098322,
-          49.260812
-        ]
-      },
-      "properties": {
-        "id": "moto_SA27WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "SA27WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_0403NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.109282,
-          49.283716
-        ]
-      },
-      "properties": {
-        "id": "moto_0403NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "0403NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.00",
-        "rate_6pm_10pm": "$2.00",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_B50398",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.112564,
-          49.266567
-        ]
-      },
-      "properties": {
-        "id": "moto_B50398",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "B50398",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_762498",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.106732,
-          49.263201
-        ]
-      },
-      "properties": {
-        "id": "moto_762498",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "762498",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_FR6698",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.090702,
-          49.223718
-        ]
-      },
-      "properties": {
-        "id": "moto_FR6698",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "FR6698",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Sunset",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_3M2597",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.166575,
-          49.263885
-        ]
-      },
-      "properties": {
-        "id": "moto_3M2597",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "3M2597",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_B415NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.139728,
-          49.268008
-        ]
-      },
-      "properties": {
-        "id": "moto_B415NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "B415NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$1.25",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_040096",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.104537,
-          49.282448
-        ]
-      },
-      "properties": {
-        "id": "moto_040096",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "040096",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.00",
-        "rate_6pm_10pm": "$2.00",
-        "flat_rate": null,
-        "credit_card": "No"
       }
     },
     {
@@ -3498,81 +2848,6 @@
         "block": "",
         "address": "摩托車停車位",
         "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_061198",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.122323,
-          49.288606
-        ]
-      },
-      "properties": {
-        "id": "moto_061198",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "061198",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_782398",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.110841,
-          49.264007
-        ]
-      },
-      "properties": {
-        "id": "moto_782398",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "782398",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_7005EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.129269,
-          49.291394
-        ]
-      },
-      "properties": {
-        "id": "moto_7005EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "7005EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
         "rate_9am_6pm": "$0.75",
         "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
@@ -3606,27 +2881,127 @@
     },
     {
       "type": "Feature",
-      "id": "moto_B21599",
+      "id": "moto_3M2597",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.139766,
-          49.269715
+          -123.166575,
+          49.263885
         ]
       },
       "properties": {
-        "id": "moto_B21599",
+        "id": "moto_3M2597",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "B21599",
+        "meter_id": "3M2597",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$1.25",
-        "rate_6pm_10pm": "$1.00",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
         "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6607EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.126758,
+          49.286081
+        ]
+      },
+      "properties": {
+        "id": "moto_6607EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "6607EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "West End",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6503EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.119563,
+          49.288009
+        ]
+      },
+      "properties": {
+        "id": "moto_6503EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "6503EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_A516NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.070027,
+          49.266048
+        ]
+      },
+      "properties": {
+        "id": "moto_A516NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "A516NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Grandview-Woodland",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$1.25",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6507EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.123834,
+          49.285171
+        ]
+      },
+      "properties": {
+        "id": "moto_6507EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "6507EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "West End",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
       }
     },
     {
@@ -3656,77 +3031,127 @@
     },
     {
       "type": "Feature",
-      "id": "moto_D037NMC",
+      "id": "moto_1912SMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.18611,
-          49.263562
+          -123.125347,
+          49.288548
         ]
       },
       "properties": {
-        "id": "moto_D037NMC",
+        "id": "moto_1912SMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "D037NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "West Point Grey",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_FR5899",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.090728,
-          49.231123
-        ]
-      },
-      "properties": {
-        "id": "moto_FR5899",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "FR5899",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Sunset",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_520497",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.102363,
-          49.28121
-        ]
-      },
-      "properties": {
-        "id": "moto_520497",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "520497",
+        "meter_id": "1912SMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
         "local_area": "Downtown",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_050098",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.102411,
+          49.282277
+        ]
+      },
+      "properties": {
+        "id": "moto_050098",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "050098",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.00",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_GN1099",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.081606,
+          49.265366
+        ]
+      },
+      "properties": {
+        "id": "moto_GN1099",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "GN1099",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Strathcona",
         "rate_9am_6pm": "$0.75",
         "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
         "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_513797",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.101102,
+          49.251671
+        ]
+      },
+      "properties": {
+        "id": "moto_513797",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "513797",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Riley Park",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B403NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.110968,
+          49.267555
+        ]
+      },
+      "properties": {
+        "id": "moto_B403NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B403NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
       }
     },
     {
@@ -3756,25 +3181,75 @@
     },
     {
       "type": "Feature",
-      "id": "moto_9620WMC",
+      "id": "moto_6009WMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.157594,
-          49.268062
+          -123.121904,
+          49.278775
         ]
       },
       "properties": {
-        "id": "moto_9620WMC",
+        "id": "moto_6009WMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "9620WMC",
+        "meter_id": "6009WMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$1.25",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_520497",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.102363,
+          49.28121
+        ]
+      },
+      "properties": {
+        "id": "moto_520497",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "520497",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B50398",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.112564,
+          49.266567
+        ]
+      },
+      "properties": {
+        "id": "moto_B50398",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B50398",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
         "credit_card": "No"
       }
@@ -3806,50 +3281,50 @@
     },
     {
       "type": "Feature",
-      "id": "moto_6607EMC",
+      "id": "moto_FR6297",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.126758,
-          49.286081
+          -123.090814,
+          49.22816
         ]
       },
       "properties": {
-        "id": "moto_6607EMC",
+        "id": "moto_FR6297",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "6607EMC",
+        "meter_id": "FR6297",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "West End",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.75",
+        "local_area": "Sunset",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
-        "credit_card": "Yes"
+        "credit_card": "No"
       }
     },
     {
       "type": "Feature",
-      "id": "moto_6510WMC",
+      "id": "moto_FR6698",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.128232,
-          49.282433
+          -123.090702,
+          49.223718
         ]
       },
       "properties": {
-        "id": "moto_6510WMC",
+        "id": "moto_FR6698",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "6510WMC",
+        "meter_id": "FR6698",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "West End",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$1.00",
+        "local_area": "Sunset",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
         "credit_card": "No"
       }
@@ -3881,19 +3356,469 @@
     },
     {
       "type": "Feature",
-      "id": "moto_FR6297",
+      "id": "moto_B60097",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.090814,
-          49.22816
+          -123.105016,
+          49.26563
         ]
       },
       "properties": {
-        "id": "moto_FR6297",
+        "id": "moto_B60097",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "FR6297",
+        "meter_id": "B60097",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B517SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.145366,
+          49.267099
+        ]
+      },
+      "properties": {
+        "id": "moto_B517SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B517SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_521697",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.109447,
+          49.271439
+        ]
+      },
+      "properties": {
+        "id": "moto_521697",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "521697",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6510WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.128232,
+          49.282433
+        ]
+      },
+      "properties": {
+        "id": "moto_6510WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "6510WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "West End",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B805SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.115856,
+          49.264094
+        ]
+      },
+      "properties": {
+        "id": "moto_B805SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B805SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$2.75",
+        "rate_6pm_10pm": "$1.50",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B415NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.139728,
+          49.268008
+        ]
+      },
+      "properties": {
+        "id": "moto_B415NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B415NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$1.25",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B42698",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.166189,
+          49.268254
+        ]
+      },
+      "properties": {
+        "id": "moto_B42698",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B42698",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": "$1.25",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_6404WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.117346,
+          49.287045
+        ]
+      },
+      "properties": {
+        "id": "moto_6404WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "6404WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B21599",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.139766,
+          49.269715
+        ]
+      },
+      "properties": {
+        "id": "moto_B21599",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B21599",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$1.25",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5142WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.101257,
+          49.247901
+        ]
+      },
+      "properties": {
+        "id": "moto_5142WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5142WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Riley Park",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_9620WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.157594,
+          49.268062
+        ]
+      },
+      "properties": {
+        "id": "moto_9620WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "9620WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$1.25",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_620496",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.115226,
+          49.285621
+        ]
+      },
+      "properties": {
+        "id": "moto_620496",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "620496",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$3.25",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5C16SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.069819,
+          49.272088
+        ]
+      },
+      "properties": {
+        "id": "moto_5C16SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5C16SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Grandview-Woodland",
+        "rate_9am_6pm": "$1.50",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_061198",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.122323,
+          49.288606
+        ]
+      },
+      "properties": {
+        "id": "moto_061198",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "061198",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_0403NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.109282,
+          49.283716
+        ]
+      },
+      "properties": {
+        "id": "moto_0403NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "0403NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.00",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_620996",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.122508,
+          49.280805
+        ]
+      },
+      "properties": {
+        "id": "moto_620996",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "620996",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.25",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_782398",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.110841,
+          49.264007
+        ]
+      },
+      "properties": {
+        "id": "moto_782398",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "782398",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_792398",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11277,
+          49.264053
+        ]
+      },
+      "properties": {
+        "id": "moto_792398",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "792398",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$2.75",
+        "rate_6pm_10pm": "$1.50",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_FR5899",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.090728,
+          49.231123
+        ]
+      },
+      "properties": {
+        "id": "moto_FR5899",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "FR5899",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
@@ -3931,25 +3856,225 @@
     },
     {
       "type": "Feature",
-      "id": "moto_5142WMC",
+      "id": "moto_SA27WMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.101257,
-          49.247901
+          -123.098322,
+          49.260812
         ]
       },
       "properties": {
-        "id": "moto_5142WMC",
+        "id": "moto_SA27WMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "5142WMC",
+        "meter_id": "SA27WMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
-        "local_area": "Riley Park",
+        "local_area": "Mount Pleasant",
         "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_B808SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.123646,
+          49.264219
+        ]
+      },
+      "properties": {
+        "id": "moto_B808SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "B808SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$2.75",
+        "rate_6pm_10pm": "$1.50",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5129WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.101272,
+          49.259196
+        ]
+      },
+      "properties": {
+        "id": "moto_5129WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5129WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_410299",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.097443,
+          49.279508
+        ]
+      },
+      "properties": {
+        "id": "moto_410299",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "410299",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_1601SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.121046,
+          49.273699
+        ]
+      },
+      "properties": {
+        "id": "moto_1601SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "1601SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_K124NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.161518,
+          49.234734
+        ]
+      },
+      "properties": {
+        "id": "moto_K124NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "K124NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Arbutus Ridge",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_742398",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.102825,
+          49.263855
+        ]
+      },
+      "properties": {
+        "id": "moto_742398",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "742398",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_762498",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.106732,
+          49.263201
+        ]
+      },
+      "properties": {
+        "id": "moto_762498",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "762498",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_C401NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.101434,
+          49.258454
+        ]
+      },
+      "properties": {
+        "id": "moto_C401NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "C401NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
         "credit_card": "Yes"
       }
@@ -3977,131 +4102,6 @@
         "rate_6pm_10pm": "$1.00",
         "flat_rate": null,
         "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_513797",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.101102,
-          49.251671
-        ]
-      },
-      "properties": {
-        "id": "moto_513797",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "513797",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Riley Park",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_6507EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.123834,
-          49.285171
-        ]
-      },
-      "properties": {
-        "id": "moto_6507EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "6507EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "West End",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_B60097",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.105016,
-          49.26563
-        ]
-      },
-      "properties": {
-        "id": "moto_B60097",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "B60097",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_620996",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.122508,
-          49.280805
-        ]
-      },
-      "properties": {
-        "id": "moto_620996",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "620996",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.25",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_6009WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.121904,
-          49.278775
-        ]
-      },
-      "properties": {
-        "id": "moto_6009WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "6009WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
       }
     },
     {
@@ -4731,127 +4731,27 @@
     },
     {
       "type": "Feature",
-      "id": "moto_5808WMC",
+      "id": "moto_0410NMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.117127,
-          49.279393
+          -123.118037,
+          49.288198
         ]
       },
       "properties": {
-        "id": "moto_5808WMC",
+        "id": "moto_0410NMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "5808WMC",
+        "meter_id": "0410NMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
         "local_area": "Downtown",
-        "rate_9am_6pm": "$1.25",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_7C17NMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.069224,
-          49.27135
-        ]
-      },
-      "properties": {
-        "id": "moto_7C17NMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "7C17NMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Grandview-Woodland",
-        "rate_9am_6pm": "$1.50",
+        "rate_9am_6pm": "$3.25",
         "rate_6pm_10pm": "$2.00",
         "flat_rate": null,
         "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_6313EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.12991,
-          49.277188
-        ]
-      },
-      "properties": {
-        "id": "moto_6313EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "6313EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_010399",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.095447,
-          49.284059
-        ]
-      },
-      "properties": {
-        "id": "moto_010399",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "010399",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5134EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.100739,
-          49.254003
-        ]
-      },
-      "properties": {
-        "id": "moto_5134EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5134EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Riley Park",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "Yes"
       }
     },
     {
@@ -4906,100 +4806,25 @@
     },
     {
       "type": "Feature",
-      "id": "moto_301698",
+      "id": "moto_6313EMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.143256,
-          49.263586
+          -123.12991,
+          49.277188
         ]
       },
       "properties": {
-        "id": "moto_301698",
+        "id": "moto_6313EMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "301698",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_A10599",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.091005,
-          49.267966
-        ]
-      },
-      "properties": {
-        "id": "moto_A10599",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "A10599",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_TH1498",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.093023,
-          49.272113
-        ]
-      },
-      "properties": {
-        "id": "moto_TH1498",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "TH1498",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Strathcona",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_061196",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.121358,
-          49.288326
-        ]
-      },
-      "properties": {
-        "id": "moto_061196",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "061196",
+        "meter_id": "6313EMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
         "local_area": "Downtown",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.75",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
         "credit_card": "No"
       }
@@ -5031,6 +4856,206 @@
     },
     {
       "type": "Feature",
+      "id": "moto_061196",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.121358,
+          49.288326
+        ]
+      },
+      "properties": {
+        "id": "moto_061196",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "061196",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_1204SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.117802,
+          49.27993
+        ]
+      },
+      "properties": {
+        "id": "moto_1204SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "1204SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$3.25",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_120198",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.114927,
+          49.278072
+        ]
+      },
+      "properties": {
+        "id": "moto_120198",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "120198",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.25",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_TH1498",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.093023,
+          49.272113
+        ]
+      },
+      "properties": {
+        "id": "moto_TH1498",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "TH1498",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_7618WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.106671,
+          49.269108
+        ]
+      },
+      "properties": {
+        "id": "moto_7618WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "7618WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Mount Pleasant",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5808WMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.117127,
+          49.279393
+        ]
+      },
+      "properties": {
+        "id": "moto_5808WMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5808WMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.25",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_620598",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.117189,
+          49.284336
+        ]
+      },
+      "properties": {
+        "id": "moto_620598",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "620598",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$3.25",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_301698",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.143256,
+          49.263586
+        ]
+      },
+      "properties": {
+        "id": "moto_301698",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "301698",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "moto_512598",
       "geometry": {
         "type": "Point",
@@ -5050,6 +5075,156 @@
         "local_area": "Mount Pleasant",
         "rate_9am_6pm": "$0.75",
         "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_400096",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.106375,
+          49.279444
+        ]
+      },
+      "properties": {
+        "id": "moto_400096",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "400096",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.25",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_613097",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.13887,
+          49.258814
+        ]
+      },
+      "properties": {
+        "id": "moto_613097",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "613097",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$2.25",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_3410SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.116236,
+          49.27313
+        ]
+      },
+      "properties": {
+        "id": "moto_3410SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "3410SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.75",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_7C17NMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.069224,
+          49.27135
+        ]
+      },
+      "properties": {
+        "id": "moto_7C17NMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "7C17NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Grandview-Woodland",
+        "rate_9am_6pm": "$1.50",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_400094",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.104779,
+          49.279194
+        ]
+      },
+      "properties": {
+        "id": "moto_400094",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "400094",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$1.25",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_513898",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.100864,
+          49.250385
+        ]
+      },
+      "properties": {
+        "id": "moto_513898",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "513898",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Riley Park",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$1.00",
         "flat_rate": null,
         "credit_card": "No"
       }
@@ -5081,25 +5256,100 @@
     },
     {
       "type": "Feature",
-      "id": "moto_0410NMC",
+      "id": "moto_5806WMC",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.118037,
-          49.288198
+          -123.113742,
+          49.281631
         ]
       },
       "properties": {
-        "id": "moto_0410NMC",
+        "id": "moto_5806WMC",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "0410NMC",
+        "meter_id": "5806WMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
         "local_area": "Downtown",
-        "rate_9am_6pm": "$3.25",
-        "rate_6pm_10pm": "$2.00",
+        "rate_9am_6pm": "$1.25",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_300598",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11736,
+          49.263176
+        ]
+      },
+      "properties": {
+        "id": "moto_300598",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "300598",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Fairview",
+        "rate_9am_6pm": "$2.75",
+        "rate_6pm_10pm": "$1.50",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_A10599",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.091005,
+          49.267966
+        ]
+      },
+      "properties": {
+        "id": "moto_A10599",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "A10599",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_010399",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.095447,
+          49.284059
+        ]
+      },
+      "properties": {
+        "id": "moto_010399",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "010399",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Strathcona",
+        "rate_9am_6pm": "$1.00",
+        "rate_6pm_10pm": "$0.75",
         "flat_rate": null,
         "credit_card": "No"
       }
@@ -5119,6 +5369,131 @@
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
         "meter_id": "8C17NMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Grandview-Woodland",
+        "rate_9am_6pm": "$1.50",
+        "rate_6pm_10pm": "$2.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_9214EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.15016,
+          49.272672
+        ]
+      },
+      "properties": {
+        "id": "moto_9214EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "9214EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Kitsilano",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_1911SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.122224,
+          49.286508
+        ]
+      },
+      "properties": {
+        "id": "moto_1911SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "1911SMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Downtown",
+        "rate_9am_6pm": "$2.50",
+        "rate_6pm_10pm": "$1.75",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_FR6697",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.090933,
+          49.224372
+        ]
+      },
+      "properties": {
+        "id": "moto_FR6697",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "FR6697",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Sunset",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$0.75",
+        "flat_rate": null,
+        "credit_card": "No"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_5134EMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.100739,
+          49.254003
+        ]
+      },
+      "properties": {
+        "id": "moto_5134EMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "5134EMC",
+        "street": "",
+        "block": "",
+        "address": "摩托車停車位",
+        "local_area": "Riley Park",
+        "rate_9am_6pm": "$0.75",
+        "rate_6pm_10pm": "$1.00",
+        "flat_rate": null,
+        "credit_card": "Yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moto_4C16SMC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.07002,
+          49.273008
+        ]
+      },
+      "properties": {
+        "id": "moto_4C16SMC",
+        "facility_type": "motorcycle_parking",
+        "name": "摩托車停車位",
+        "meter_id": "4C16SMC",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
@@ -5156,256 +5531,6 @@
     },
     {
       "type": "Feature",
-      "id": "moto_7618WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.106671,
-          49.269108
-        ]
-      },
-      "properties": {
-        "id": "moto_7618WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "7618WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Mount Pleasant",
-        "rate_9am_6pm": "$1.00",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_513898",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.100864,
-          49.250385
-        ]
-      },
-      "properties": {
-        "id": "moto_513898",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "513898",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Riley Park",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_3410SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.116236,
-          49.27313
-        ]
-      },
-      "properties": {
-        "id": "moto_3410SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "3410SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.75",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_FR6697",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.090933,
-          49.224372
-        ]
-      },
-      "properties": {
-        "id": "moto_FR6697",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "FR6697",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Sunset",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_4C16SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.07002,
-          49.273008
-        ]
-      },
-      "properties": {
-        "id": "moto_4C16SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "4C16SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Grandview-Woodland",
-        "rate_9am_6pm": "$1.50",
-        "rate_6pm_10pm": "$2.00",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_600698",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.116864,
-          49.281935
-        ]
-      },
-      "properties": {
-        "id": "moto_600698",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "600698",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$3.25",
-        "rate_6pm_10pm": "$2.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_613097",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.13887,
-          49.258814
-        ]
-      },
-      "properties": {
-        "id": "moto_613097",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "613097",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$2.25",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_120198",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.114927,
-          49.278072
-        ]
-      },
-      "properties": {
-        "id": "moto_120198",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "120198",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.25",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_9214EMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.15016,
-          49.272672
-        ]
-      },
-      "properties": {
-        "id": "moto_9214EMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "9214EMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Kitsilano",
-        "rate_9am_6pm": "$0.75",
-        "rate_6pm_10pm": "$0.75",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_5806WMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.113742,
-          49.281631
-        ]
-      },
-      "properties": {
-        "id": "moto_5806WMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "5806WMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.25",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "moto_C302SMC",
       "geometry": {
         "type": "Point",
@@ -5431,144 +5556,19 @@
     },
     {
       "type": "Feature",
-      "id": "moto_1911SMC",
+      "id": "moto_600698",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.122224,
-          49.286508
+          -123.116864,
+          49.281935
         ]
       },
       "properties": {
-        "id": "moto_1911SMC",
+        "id": "moto_600698",
         "facility_type": "motorcycle_parking",
         "name": "摩托車停車位",
-        "meter_id": "1911SMC",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$2.50",
-        "rate_6pm_10pm": "$1.75",
-        "flat_rate": null,
-        "credit_card": "Yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_300598",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.11736,
-          49.263176
-        ]
-      },
-      "properties": {
-        "id": "moto_300598",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "300598",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Fairview",
-        "rate_9am_6pm": "$2.75",
-        "rate_6pm_10pm": "$1.50",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_400094",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.104779,
-          49.279194
-        ]
-      },
-      "properties": {
-        "id": "moto_400094",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "400094",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.25",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_620598",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.117189,
-          49.284336
-        ]
-      },
-      "properties": {
-        "id": "moto_620598",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "620598",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$3.25",
-        "rate_6pm_10pm": "$2.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_400096",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.106375,
-          49.279444
-        ]
-      },
-      "properties": {
-        "id": "moto_400096",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "400096",
-        "street": "",
-        "block": "",
-        "address": "摩托車停車位",
-        "local_area": "Downtown",
-        "rate_9am_6pm": "$1.25",
-        "rate_6pm_10pm": "$1.00",
-        "flat_rate": null,
-        "credit_card": "No"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "moto_1204SMC",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.117802,
-          49.27993
-        ]
-      },
-      "properties": {
-        "id": "moto_1204SMC",
-        "facility_type": "motorcycle_parking",
-        "name": "摩托車停車位",
-        "meter_id": "1204SMC",
+        "meter_id": "600698",
         "street": "",
         "block": "",
         "address": "摩托車停車位",
