@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "generator": "VancouverGodsEye",
-  "total_count": 422,
-  "updated_at": "2026-11-01T06:05:41.093Z",
+  "total_count": 420,
+  "updated_at": "2027-01-01T05:01:48.259Z",
   "features": [
     {
       "type": "Feature",
@@ -1186,38 +1186,6 @@
         "yearofinstallation": "1981",
         "local_area": "Downtown",
         "photocredits": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_202",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.120828,
-          49.299207
-        ]
-      },
-      "properties": {
-        "id": "art_202",
-        "facility_type": "public_art",
-        "name": "Brockton Point",
-        "registryid": 202,
-        "sitename": "Brockton Point",
-        "siteaddress": "Stanley Park",
-        "title_of_work": "Kakaso'las",
-        "type": "Totem pole",
-        "status": "In place",
-        "primarymaterial": "Fibreglass",
-        "ownership": "City of Vancouver",
-        "locationonsite": "Facing east, far left",
-        "artistprojectstatement": "The pole was originally one of five commissioned in 1955 by Woodwards and installed in front of their store in Edmonton for thirty years before returning here. The pole was renovated by Neel's son Robert, and is now on permanent loan to Stanley Park. (Stewart, Totem Poles, 1990)",
-        "descriptionofwork": "This is a Kwakwaka'wakw pole which shows an Eagle, a SeaBear, a woman holding a frog, Bookwus (the Wild Man of the woods) and Dzoonokwa and a Raven at the base.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=202",
-        "photourl": null,
-        "yearofinstallation": "1955",
-        "local_area": "",
-        "photocredits": "City of Vancouver"
       }
     },
     {
@@ -4518,162 +4486,34 @@
     },
     {
       "type": "Feature",
-      "id": "art_735",
+      "id": "art_1004",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.117898,
-          49.281832
+          -123.137929,
+          49.263895
         ]
       },
       "properties": {
-        "id": "art_735",
+        "id": "art_1004",
         "facility_type": "public_art",
-        "name": "733 Seymour",
-        "registryid": 735,
-        "sitename": "733 Seymour",
-        "siteaddress": null,
-        "title_of_work": "Spawn",
-        "type": "Sculpture",
-        "status": "In place",
-        "primarymaterial": null,
-        "ownership": "Privately owned",
-        "locationonsite": null,
-        "artistprojectstatement": null,
-        "descriptionofwork": null,
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=735",
-        "photourl": null,
-        "yearofinstallation": "2022",
-        "local_area": "Downtown",
-        "photocredits": "photo credit unavailable"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_737",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.11482,
-          49.25976
-        ]
-      },
-      "properties": {
-        "id": "art_737",
-        "facility_type": "public_art",
-        "name": "Pattern Reflection",
-        "registryid": 737,
-        "sitename": null,
-        "siteaddress": "2806 Cambie Street",
-        "title_of_work": "Pattern Reflection",
+        "name": "The Stories at South Granville Station",
+        "registryid": 1004,
+        "sitename": "The Stories at South Granville Station",
+        "siteaddress": "1477 West Broadway",
+        "title_of_work": "Sínulh?ay",
         "type": "Site-integrated work",
         "status": "In place",
-        "primarymaterial": "Absolute Black Granite",
+        "primarymaterial": "Coated aluminum, reclaimed red cedar boards, concrete",
         "ownership": "Privately owned",
-        "locationonsite": "Courtyard at building entrance",
-        "artistprojectstatement": "The patterns were partly referencing paintings by the artist BC Binning and architectural patterning from the Coast Modern era.",
-        "descriptionofwork": "Two black granite columns with a modernist carved pattern and a modernist inspired black granite sculpture.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=737",
+        "locationonsite": "Cladding on a support pillar on the northeast corner of W Broadway and Granville St.",
+        "artistprojectstatement": "The story of S&iacute;nulhḵay speaks of the serpent slithering down the face of the chief, leaving a dark black scorched line in its wake. To envision this story we decided on an inner texture that references the black line of S&iacute;nulhḵay. This texturing was developed for the collaborating artists&#39; recent body of work, and references Yakisugi, a Japanese technique of charring cedar for architectural application. The artwork also refers to traditions of woodcarving by emphasizing chisel marks made by hand tools.",
+        "descriptionofwork": "Reclaimed red cedar boards are mounted to prominent concrete support pillar located at the corner of the building that faces the intersection of Granville and Broadway. A layer of coated aluminum wrapped with 6&rdquo; standoffs shields the cedar. The artwork features LED lighting set behind the aluminum panels, illuminating the cedar and surroundings.",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=1004",
         "photourl": null,
-        "yearofinstallation": "2017",
-        "local_area": "Mount Pleasant",
-        "photocredits": "Cameron Kerr"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_776",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.14558,
-          49.272609
-        ]
-      },
-      "properties": {
-        "id": "art_776",
-        "facility_type": "public_art",
-        "name": "Cornwall and Burrard",
-        "registryid": 776,
-        "sitename": "Cornwall and Burrard",
-        "siteaddress": null,
-        "title_of_work": "Welcome to Kitsilano",
-        "type": "Gateway",
-        "status": "In place",
-        "primarymaterial": "Local cedar tree",
-        "ownership": null,
-        "locationonsite": "North East corner on Burrard and Cornwall",
-        "artistprojectstatement": null,
-        "descriptionofwork": "The landmark at the corner of Cornwall and Burrard is comprised of a 16-foor long horizontal cedar log, a 7-foot high carved cedar log sculpture depicting scenes of the community past and present, and 16 granite and sandstone boulders, weighing up to 7 tons. The initial concept for the sign came from viewing large driftwood logs tossed up on rocks along the beach near the Vancouver Maritime Museum. The large horizontal cedar log was cut from a tree blown down by strong winds in Stanley Park, salvaged and donated by the City of Vancouver. The log has been set onto boulders excavated from the old Carling O'Keefe Brewery site at 12th Avenue and Arbutus, and donated by Intergulf Development Group.The vertical log sculpture is composed of 3 layers of upright logs stepping up and back from the viewer. The first carving on the front set of logs portrays a Coast Salish village with cedar plank houses and beached canoes, a scene which may have been typical around this area prior to European settlement.The carving on the second layer of logs portrays past and present roots of Kitsilano, including a traditional corner store, craftsman-style houses, adn Engine 374, which pulled the first transcontinental train into Vancouver in 1887, was retired to Kitsilano Park for many years, and is now on display in the Roundhouse Community Centre. Also portrayed on this layer is the Vancouver Museum and Pacific Space Centre.The third layer of carved logs portrays a view north across English Bay to Stanley Park, Vancouver's West End, and the North Shore mountains - a scene which is typical from almost any viewpoint in the Kitsilano area.The sign was designed by Kitsilano resident Jim Kostyniuk and carved by BC artist Pete Ryan. The sign is an initiative of the Kitsilano Chamber of Commerce. (Kitsilano Chamber of Commerce, Dedication of the Welcome to Kitsilano Sign and Sculpture, June 20, 1998)",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=776",
-        "photourl": null,
-        "yearofinstallation": "1998",
-        "local_area": "Kitsilano",
-        "photocredits": "Bill Stott"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_784",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.122758,
-          49.287317
-        ]
-      },
-      "properties": {
-        "id": "art_784",
-        "facility_type": "public_art",
-        "name": "Spirit of Our Ancestors On The Land",
-        "registryid": 784,
-        "sitename": null,
-        "siteaddress": "1133 Melville",
-        "title_of_work": "Spirit of Our Ancestors On The Land",
-        "type": "Sculpture",
-        "status": "In place",
-        "primarymaterial": "Concrete, Steel, Yellow Cedar, Glass, Granite",
-        "ownership": "Privately owned",
-        "locationonsite": null,
-        "artistprojectstatement": null,
-        "descriptionofwork": "Spirit of Our Ancestors On The Land was commissioned by OMERS and CPP Investment Board as part of their participation in the City of Vancouver&#39;s Public Art Program for Private Development.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=784",
-        "photourl": null,
-        "yearofinstallation": "2023",
-        "local_area": "Downtown",
-        "photocredits": "Byron Dauncy"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_789",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.141003,
-          49.209461
-        ]
-      },
-      "properties": {
-        "id": "art_789",
-        "facility_type": "public_art",
-        "name": "Musqueam Weavings",
-        "registryid": 789,
-        "sitename": null,
-        "siteaddress": "8555 Granville Street",
-        "title_of_work": "Musqueam Weavings",
-        "type": "Two-dimensional artwork",
-        "status": "In place",
-        "primarymaterial": "Sheep wool",
-        "ownership": "Privately owned",
-        "locationonsite": "Five Musqueam weavings are installed in a display case near the entrance to the Safeway store along Granville Street near 70th Avenue",
-        "artistprojectstatement": null,
-        "descriptionofwork": "Salish weaving is an ancient art form, dating back at least 4,500 years. Woven blankets, made from the wool of mountain goats and dog hair, were often worn as garments and used in ceremonies, but also made for use in the home.Today, very near the site of this installation, at the mouth of the Fraser River, Coast Salish blanket weaving continues in the community of Musqueam, where respected and accomplished weavers continue to develop this art form.Robyn Sparrow created two of these beautiful weavings (number 1 and 2 from the left, if facing the display case along Granville Street). Her weavings incorporate traditional weaving designs that reflect the Coast Salish (Musqueam) Culture, such as Salish V’s and Waves.Krista Point created two of these beautiful weavings (number 3 and 4 from the left, if facing the display case along Granville Street). The designs she used in these 2 weavings are flying geese, zigzag design (meaning is Lightening in the sky, trail from a snake).",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=789",
-        "photourl": null,
-        "yearofinstallation": "2013",
-        "local_area": "Marpole",
-        "photocredits": "R. Beiks"
+        "yearofinstallation": "2025",
+        "local_area": "Fairview",
+        "photocredits": "Roseanne Barrs"
       }
     },
     {
@@ -8134,6 +7974,102 @@
     },
     {
       "type": "Feature",
+      "id": "art_735",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.117898,
+          49.281832
+        ]
+      },
+      "properties": {
+        "id": "art_735",
+        "facility_type": "public_art",
+        "name": "733 Seymour",
+        "registryid": 735,
+        "sitename": "733 Seymour",
+        "siteaddress": null,
+        "title_of_work": "Spawn",
+        "type": "Sculpture",
+        "status": "In place",
+        "primarymaterial": null,
+        "ownership": "Privately owned",
+        "locationonsite": null,
+        "artistprojectstatement": null,
+        "descriptionofwork": null,
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=735",
+        "photourl": null,
+        "yearofinstallation": "2022",
+        "local_area": "Downtown",
+        "photocredits": "photo credit unavailable"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art_737",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11482,
+          49.25976
+        ]
+      },
+      "properties": {
+        "id": "art_737",
+        "facility_type": "public_art",
+        "name": "Pattern Reflection",
+        "registryid": 737,
+        "sitename": null,
+        "siteaddress": "2806 Cambie Street",
+        "title_of_work": "Pattern Reflection",
+        "type": "Site-integrated work",
+        "status": "In place",
+        "primarymaterial": "Absolute Black Granite",
+        "ownership": "Privately owned",
+        "locationonsite": "Courtyard at building entrance",
+        "artistprojectstatement": "The patterns were partly referencing paintings by the artist BC Binning and architectural patterning from the Coast Modern era.",
+        "descriptionofwork": "Two black granite columns with a modernist carved pattern and a modernist inspired black granite sculpture.",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=737",
+        "photourl": null,
+        "yearofinstallation": "2017",
+        "local_area": "Mount Pleasant",
+        "photocredits": "Cameron Kerr"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art_776",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.14558,
+          49.272609
+        ]
+      },
+      "properties": {
+        "id": "art_776",
+        "facility_type": "public_art",
+        "name": "Cornwall and Burrard",
+        "registryid": 776,
+        "sitename": "Cornwall and Burrard",
+        "siteaddress": null,
+        "title_of_work": "Welcome to Kitsilano",
+        "type": "Gateway",
+        "status": "In place",
+        "primarymaterial": "Local cedar tree",
+        "ownership": null,
+        "locationonsite": "North East corner on Burrard and Cornwall",
+        "artistprojectstatement": null,
+        "descriptionofwork": "The landmark at the corner of Cornwall and Burrard is comprised of a 16-foor long horizontal cedar log, a 7-foot high carved cedar log sculpture depicting scenes of the community past and present, and 16 granite and sandstone boulders, weighing up to 7 tons. The initial concept for the sign came from viewing large driftwood logs tossed up on rocks along the beach near the Vancouver Maritime Museum. The large horizontal cedar log was cut from a tree blown down by strong winds in Stanley Park, salvaged and donated by the City of Vancouver. The log has been set onto boulders excavated from the old Carling O'Keefe Brewery site at 12th Avenue and Arbutus, and donated by Intergulf Development Group.The vertical log sculpture is composed of 3 layers of upright logs stepping up and back from the viewer. The first carving on the front set of logs portrays a Coast Salish village with cedar plank houses and beached canoes, a scene which may have been typical around this area prior to European settlement.The carving on the second layer of logs portrays past and present roots of Kitsilano, including a traditional corner store, craftsman-style houses, adn Engine 374, which pulled the first transcontinental train into Vancouver in 1887, was retired to Kitsilano Park for many years, and is now on display in the Roundhouse Community Centre. Also portrayed on this layer is the Vancouver Museum and Pacific Space Centre.The third layer of carved logs portrays a view north across English Bay to Stanley Park, Vancouver's West End, and the North Shore mountains - a scene which is typical from almost any viewpoint in the Kitsilano area.The sign was designed by Kitsilano resident Jim Kostyniuk and carved by BC artist Pete Ryan. The sign is an initiative of the Kitsilano Chamber of Commerce. (Kitsilano Chamber of Commerce, Dedication of the Welcome to Kitsilano Sign and Sculpture, June 20, 1998)",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=776",
+        "photourl": null,
+        "yearofinstallation": "1998",
+        "local_area": "Kitsilano",
+        "photocredits": "Bill Stott"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "art_777",
       "geometry": {
         "type": "Point",
@@ -8162,6 +8098,70 @@
         "yearofinstallation": "2022",
         "local_area": "Downtown",
         "photocredits": "Rachel Topham Photography"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art_784",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.122758,
+          49.287317
+        ]
+      },
+      "properties": {
+        "id": "art_784",
+        "facility_type": "public_art",
+        "name": "Spirit of Our Ancestors On The Land",
+        "registryid": 784,
+        "sitename": null,
+        "siteaddress": "1133 Melville",
+        "title_of_work": "Spirit of Our Ancestors On The Land",
+        "type": "Sculpture",
+        "status": "In place",
+        "primarymaterial": "Concrete, Steel, Yellow Cedar, Glass, Granite",
+        "ownership": "Privately owned",
+        "locationonsite": null,
+        "artistprojectstatement": null,
+        "descriptionofwork": "Spirit of Our Ancestors On The Land was commissioned by OMERS and CPP Investment Board as part of their participation in the City of Vancouver&#39;s Public Art Program for Private Development.",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=784",
+        "photourl": null,
+        "yearofinstallation": "2023",
+        "local_area": "Downtown",
+        "photocredits": "Byron Dauncy"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art_789",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.141003,
+          49.209461
+        ]
+      },
+      "properties": {
+        "id": "art_789",
+        "facility_type": "public_art",
+        "name": "Musqueam Weavings",
+        "registryid": 789,
+        "sitename": null,
+        "siteaddress": "8555 Granville Street",
+        "title_of_work": "Musqueam Weavings",
+        "type": "Two-dimensional artwork",
+        "status": "In place",
+        "primarymaterial": "Sheep wool",
+        "ownership": "Privately owned",
+        "locationonsite": "Five Musqueam weavings are installed in a display case near the entrance to the Safeway store along Granville Street near 70th Avenue",
+        "artistprojectstatement": null,
+        "descriptionofwork": "Salish weaving is an ancient art form, dating back at least 4,500 years. Woven blankets, made from the wool of mountain goats and dog hair, were often worn as garments and used in ceremonies, but also made for use in the home.Today, very near the site of this installation, at the mouth of the Fraser River, Coast Salish blanket weaving continues in the community of Musqueam, where respected and accomplished weavers continue to develop this art form.Robyn Sparrow created two of these beautiful weavings (number 1 and 2 from the left, if facing the display case along Granville Street). Her weavings incorporate traditional weaving designs that reflect the Coast Salish (Musqueam) Culture, such as Salish V’s and Waves.Krista Point created two of these beautiful weavings (number 3 and 4 from the left, if facing the display case along Granville Street). The designs she used in these 2 weavings are flying geese, zigzag design (meaning is Lightening in the sky, trail from a snake).",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=789",
+        "photourl": null,
+        "yearofinstallation": "2013",
+        "local_area": "Marpole",
+        "photocredits": "R. Beiks"
       }
     },
     {
@@ -8550,102 +8550,6 @@
     },
     {
       "type": "Feature",
-      "id": "art_975",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.11367,
-          49.28003
-        ]
-      },
-      "properties": {
-        "id": "art_975",
-        "facility_type": "public_art",
-        "name": "šx???ex?n Xwtl’a7shn Plaza",
-        "registryid": 975,
-        "sitename": "šx???ex?n Xwtl’a7shn Plaza",
-        "siteaddress": "650 Hamilton Street",
-        "title_of_work": "Sitting Bull in Vancouver",
-        "type": "Two-dimensional artwork",
-        "status": "In place",
-        "primarymaterial": "Vinyl Wrap",
-        "ownership": null,
-        "locationonsite": null,
-        "artistprojectstatement": "As one of the greatest spiritual and political leaders of the Lakota people &ndash; I am forever grateful for Sitting Bull&rsquo;s wisdom and spiritual practice. He was deeply committed to Lakota people living and continuing culture under great duress during his lifetime. He scarified so the people may live. This work situates his nobility, striking appearance and fortitude within an urban setting. I have re-articulated a few sentences from his public speeches to hopefully inspire all to hear and see deeply and in the profundity of seeing and hearing, may we hear and see each other in good ways that inspire each other to walk gently.",
-        "descriptionofwork": "Site-specific vinyl wrap installation on an internally illuminated structure. The work features portraits of Sitting Bull alongside re-articulation of his speeches.\r\n\r\nPlatforms: The Teachers Among Us invited emerging and mid-career artists to nominate senior artists who have mentored, taught, or profoundly influenced their artistic journey. Following a citywide nomination and adjudication process, 20 senior artists were selected to create new works to be showcases across civic art platforms. These pieces reflect the importance of mentorship and the intergenerational relationships that helped shape Vancouver&rsquo;s vibrant art scene.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=975",
-        "photourl": null,
-        "yearofinstallation": "2025",
-        "local_area": "Downtown",
-        "photocredits": "City of Vancouver"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_976",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.11523,
-          49.24929
-        ]
-      },
-      "properties": {
-        "id": "art_976",
-        "facility_type": "public_art",
-        "name": "King Edward Station",
-        "registryid": 976,
-        "sitename": "King Edward Station",
-        "siteaddress": "Cambie St. and King Edward",
-        "title_of_work": "Landmark (Sequoia Symbiosis)",
-        "type": "Two-dimensional artwork",
-        "status": "In place",
-        "primarymaterial": "Vinyl",
-        "ownership": null,
-        "locationonsite": "South facing windows",
-        "artistprojectstatement": "The work is a translucent collage of images of Coast Salish / Vancouver landmarks, including north shore mountains (the Sisters), sequoia trees on Cambie Boulevard, views from Lighthouse Park, etc. The artist&#39;s intention is to mirror the immediate site and its wider geographical context, and in particular to suggest relationships between culture and nature, revealing the symbiosis of the city with its natural environment.",
-        "descriptionofwork": "Platforms: The Teachers Among Us invited emerging and mid-career artists to nominate senior artists who have mentored, taught, or profoundly influenced their artistic journey. Following a citywide nomination and adjudication process, 20 senior artists were selected to create new works to be showcases across civic art platforms. These pieces reflect the importance of mentorship and the intergenerational relationships that helped shape Vancouver&rsquo;s vibrant art scene.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=976",
-        "photourl": null,
-        "yearofinstallation": "2025",
-        "local_area": "Riley Park",
-        "photocredits": "City of Vancouver"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_978",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.11571,
-          49.26646
-        ]
-      },
-      "properties": {
-        "id": "art_978",
-        "facility_type": "public_art",
-        "name": "Olympic Villiage Station",
-        "registryid": 978,
-        "sitename": "Olympic Villiage Station",
-        "siteaddress": "525 West 2nd Avenue",
-        "title_of_work": "There We Would Now Have Been",
-        "type": "Two-dimensional artwork",
-        "status": "In place",
-        "primarymaterial": null,
-        "ownership": null,
-        "locationonsite": null,
-        "artistprojectstatement": "Ino and Melicertes Tumbling into the Sea, Hermit playing the violin, Pool in the Riesengebirge, Expulsion from the garden of Eden. The &lsquo;Ego Tunnels&rsquo; are named for philosopher of mind Thomas Metzinger&rsquo;s theories that describe human consciousness as a &lsquo;phenomenal tunnel&#39; - a low-fi projection by which we drill our way through an inconceivably rich and complex reality. I&rsquo;m interested in how this speaks to the hallucinatory nature of human consciousness in it&rsquo;s often fraught relationship to reality. And in particular how the Romantic&rsquo;s invented &lsquo;nature&rsquo; in the face of unprecedented extraction and commodification.",
-        "descriptionofwork": "Platforms: The Teachers Among Us invited emerging and mid-career artists to nominate senior artists who have mentored, taught, or profoundly influenced their artistic journey. Following a citywide nomination and adjudication process, 20 senior artists were selected to create new works to be showcases across civic art platforms. These pieces reflect the importance of mentorship and the intergenerational relationships that helped shape Vancouver&rsquo;s vibrant art scene.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=978",
-        "photourl": null,
-        "yearofinstallation": "2025",
-        "local_area": "Fairview",
-        "photocredits": "City of Vancouver"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "art_995",
       "geometry": {
         "type": "Point",
@@ -8674,262 +8578,6 @@
         "yearofinstallation": "2025",
         "local_area": "West Point Grey",
         "photocredits": "Geordie Milne"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_380",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.13046,
-          49.28195
-        ]
-      },
-      "properties": {
-        "id": "art_380",
-        "facility_type": "public_art",
-        "name": "Mole Hill Lane",
-        "registryid": 380,
-        "sitename": "Mole Hill Lane",
-        "siteaddress": "1132 Comox Street",
-        "title_of_work": "Look",
-        "type": "Site-integrated work",
-        "status": "In place",
-        "primarymaterial": null,
-        "ownership": "City of Vancouver",
-        "locationonsite": "Intersecting Jepson-Young Lane",
-        "artistprojectstatement": "The design of the lamp standard was intended to celebrate the architectural restoration of the historic Mole Hill block. Inspired by the work of Eileen Grey, Frank Lloyd Wright, and Charles Rennie Mackintosh, four coloured cut glass components incorporate patterns created by Dr. Peter Centre day time participants and residents, Mole Hill Community Housing Society tenants, Mole Hill Montessori School 5 year olds, West End gardeners, and West End seniors. The individual geometric coloured cut glass pieces are abstractions of shapes and colours found in the Victorian and Edwardian period houses that define the neighbourhood.The project was sponsored by the West End Residents Association and the Mole Hill Living Heritage Society.",
-        "descriptionofwork": "A custom street light hosting four colourful cut glass panels situated at the heart of Mole Hill in Vancouver's West End.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=380",
-        "photourl": null,
-        "yearofinstallation": "2004",
-        "local_area": "West End",
-        "photocredits": "Nicole May (2020)"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_401",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.0927,
-          49.273792
-        ]
-      },
-      "properties": {
-        "id": "art_401",
-        "facility_type": "public_art",
-        "name": "National Works Yard",
-        "registryid": 401,
-        "sitename": "National Works Yard",
-        "siteaddress": "700 National Avenue",
-        "title_of_work": "Tribute to the Cambie Works Yard",
-        "type": "Site-integrated work",
-        "status": "In place",
-        "primarymaterial": "Electrostatic Protective clear-Luster film",
-        "ownership": "City of Vancouver",
-        "locationonsite": "Interior on sliding doors",
-        "artistprojectstatement": "The artist took numerous photos of the layers of markings made over the course of years by the employees in the course of their work.",
-        "descriptionofwork": "A transparent film is applied to the glass on the sliding doors of the meeting room off the main lobby, creating a panorama in sections. The images are drawn from photographs of the layers of marking on the asphalt of the old Cambie Work Yard. Many different employees over the course of many years, contributed to the patterns of white and yellow dashes, circles, and lines as a result of testing the line-painting equipment. Isolated and blown up they become abstract images with cryptic symbols and letters. The panoramic image is complete when the doors are closed, and layered when open.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=401",
-        "photourl": null,
-        "yearofinstallation": "2004",
-        "local_area": "Strathcona",
-        "photocredits": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_435",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.11457,
-          49.26422
-        ]
-      },
-      "properties": {
-        "id": "art_435",
-        "facility_type": "public_art",
-        "name": "The Rise",
-        "registryid": 435,
-        "sitename": "The Rise",
-        "siteaddress": "455 West 8th Avenue",
-        "title_of_work": "walking the line",
-        "type": "Site-integrated work",
-        "status": "In place",
-        "primarymaterial": "Galvanized steel",
-        "ownership": "Privately owned",
-        "locationonsite": "Cambie Street between 7th and 8th Avenues",
-        "artistprojectstatement": "This work was conceived for a pedestrian experience of the landscape and makes reference to the visible landscape of the city: the mountains of the north shore. The imagery was derived from the topography of the coast of British Columbia using geo-positioning computer software. The resulting image of the work was refined by hand drawing, further computer work as well as computer directed plasma cutting and then fabricated-assembled by hand.",
-        "descriptionofwork": "Integrated work — six sculptural grates for fresh air intake vents for underground parking.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=435",
-        "photourl": null,
-        "yearofinstallation": "2008",
-        "local_area": "Mount Pleasant",
-        "photocredits": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_512",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.0626,
-          49.285612
-        ]
-      },
-      "properties": {
-        "id": "art_512",
-        "facility_type": "public_art",
-        "name": "BC Housing Wall",
-        "registryid": 512,
-        "sitename": "BC Housing Wall",
-        "siteaddress": "2026 Wall Street",
-        "title_of_work": "Young Artist Warriors Mural",
-        "type": "Mural",
-        "status": "In place",
-        "primarymaterial": "Killz primer, acrylic paint, acrylic link, spray paint",
-        "ownership": "BC Housing",
-        "locationonsite": "Just east of Aboriginal Mother's Centre",
-        "artistprojectstatement": "Young Artist Warriors facilitated a number of different artist workshops to youth ages 6 - 24 to complete the mural at 2026 Wall Street. All aspects of the program were free, and included nutritious meals for the youth and volunteers. Britannia Community Centre graciously partnered with Young Artist Warriors on this project, and provided great storage and workspaces for these workshops to take place. 14 sessions were held in which youth were mentored to create their own large-scale works, featured in the mural. Jeska Slater painted portraits of each of the youth artists that were working to complete a large-scale piece. The portraits and the youth's original work are displayed side by side. Thisproject meant to be a celebration- both of the youth themselves, their artisitic accomplishments and their commitment to their community.",
-        "descriptionofwork": null,
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=512",
-        "photourl": null,
-        "yearofinstallation": "2012",
-        "local_area": "Grandview-Woodland",
-        "photocredits": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_622",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.106496,
-          49.270123
-        ]
-      },
-      "properties": {
-        "id": "art_622",
-        "facility_type": "public_art",
-        "name": "Manitoba Plaza",
-        "registryid": 622,
-        "sitename": "Manitoba Plaza",
-        "siteaddress": "1 - 88 West 1st Avenue",
-        "title_of_work": "Refined",
-        "type": "Sculpture",
-        "status": "In place",
-        "primarymaterial": "Shotcrete, tumbled glass, Lighting",
-        "ownership": "Privately owned",
-        "locationonsite": null,
-        "artistprojectstatement": null,
-        "descriptionofwork": "Southeast False Creek, the site of this work, was once a\r\nhub of industry and processing, but has rapidly been\r\nconverted from a quasi-abandoned and contaminated\r\nbrownfield into a highly-designed, dense residential\r\nneighbourhood. The word refined refers to both the\r\nprocess of removing unwanted elements to create an\r\nincreasingly homogeneous and pure substance and also to\r\nthe perception of characteristics such as elegance,\r\nsophistication, and urbanity. The artwork, Refined, draws\r\nspecifically on the forms and processes of salt purification\r\nwhich used to take place in the building immediately\r\nproximal to the site while exploring the overall\r\ntransformation of the neighbourhood itself.\r\nThe artwork is composed of five pure-white, conical\r\nsculptures of varying heights that sit within a recessed pool\r\nof recycled glass. During the day, the pure geometric forms\r\nand angular shapes of the surrounding glass elements\r\ncatch and play with natural sunlight. At night, warm hued\r\nlights, evocative of the colour of salt in its raw unrefined\r\nstate, cast a glow onto the artwork surfaces.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=622",
-        "photourl": null,
-        "yearofinstallation": "2016",
-        "local_area": "Mount Pleasant",
-        "photocredits": "Michael Elkan Photography"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_658",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.1157,
-          49.210293
-        ]
-      },
-      "properties": {
-        "id": "art_658",
-        "facility_type": "public_art",
-        "name": "Marine Gateway",
-        "registryid": 658,
-        "sitename": "Marine Gateway",
-        "siteaddress": "450 SW Marine Drive",
-        "title_of_work": "Fraser River Stories",
-        "type": "Site-integrated work",
-        "status": "In place",
-        "primarymaterial": "Unfinished steel",
-        "ownership": "Privately owned",
-        "locationonsite": "Marine Drive Station on The Canada Line",
-        "artistprojectstatement": null,
-        "descriptionofwork": "\"Fraser River Stories\" is a written timeline of the Fraser River structured poetically and organized by the river's geography. \"Tools of the Fraser River\" and \"Fraser River Stories\" are complementary pieces by Geoffrey Farmer's Every Letter of the Alphabet Printing Ltd.",
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=658",
-        "photourl": null,
-        "yearofinstallation": "2015",
-        "local_area": "Marpole",
-        "photocredits": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_677",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.098153,
-          49.263048
-        ]
-      },
-      "properties": {
-        "id": "art_677",
-        "facility_type": "public_art",
-        "name": "333 East Broadway",
-        "registryid": 677,
-        "sitename": "333 East Broadway",
-        "siteaddress": "333 East Broadway",
-        "title_of_work": "The Harpy and the Medusa",
-        "type": "Mural",
-        "status": "In place",
-        "primarymaterial": null,
-        "ownership": "Privately owned",
-        "locationonsite": "North-eastern side in alley",
-        "artistprojectstatement": null,
-        "descriptionofwork": null,
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=677",
-        "photourl": null,
-        "yearofinstallation": "2016",
-        "local_area": "Mount Pleasant",
-        "photocredits": "Create Vancouver Society"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "art_688",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.0987,
-          49.262196
-        ]
-      },
-      "properties": {
-        "id": "art_688",
-        "facility_type": "public_art",
-        "name": "Rize, Lower Hoarding",
-        "registryid": 688,
-        "sitename": "Rize, Lower Hoarding",
-        "siteaddress": "283 East 10th Avenue",
-        "title_of_work": "Untitled",
-        "type": "Mural",
-        "status": "In place",
-        "primarymaterial": "Paint",
-        "ownership": "Privately owned",
-        "locationonsite": null,
-        "artistprojectstatement": null,
-        "descriptionofwork": null,
-        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=688",
-        "photourl": null,
-        "yearofinstallation": "2016",
-        "local_area": "Mount Pleasant",
-        "photocredits": "City of Vancouver"
       }
     },
     {
@@ -11174,6 +10822,70 @@
     },
     {
       "type": "Feature",
+      "id": "art_380",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.13046,
+          49.28195
+        ]
+      },
+      "properties": {
+        "id": "art_380",
+        "facility_type": "public_art",
+        "name": "Mole Hill Lane",
+        "registryid": 380,
+        "sitename": "Mole Hill Lane",
+        "siteaddress": "1132 Comox Street",
+        "title_of_work": "Look",
+        "type": "Site-integrated work",
+        "status": "In place",
+        "primarymaterial": null,
+        "ownership": "City of Vancouver",
+        "locationonsite": "Intersecting Jepson-Young Lane",
+        "artistprojectstatement": "The design of the lamp standard was intended to celebrate the architectural restoration of the historic Mole Hill block. Inspired by the work of Eileen Grey, Frank Lloyd Wright, and Charles Rennie Mackintosh, four coloured cut glass components incorporate patterns created by Dr. Peter Centre day time participants and residents, Mole Hill Community Housing Society tenants, Mole Hill Montessori School 5 year olds, West End gardeners, and West End seniors. The individual geometric coloured cut glass pieces are abstractions of shapes and colours found in the Victorian and Edwardian period houses that define the neighbourhood.The project was sponsored by the West End Residents Association and the Mole Hill Living Heritage Society.",
+        "descriptionofwork": "A custom street light hosting four colourful cut glass panels situated at the heart of Mole Hill in Vancouver's West End.",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=380",
+        "photourl": null,
+        "yearofinstallation": "2004",
+        "local_area": "West End",
+        "photocredits": "Nicole May (2020)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art_401",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0927,
+          49.273792
+        ]
+      },
+      "properties": {
+        "id": "art_401",
+        "facility_type": "public_art",
+        "name": "National Works Yard",
+        "registryid": 401,
+        "sitename": "National Works Yard",
+        "siteaddress": "700 National Avenue",
+        "title_of_work": "Tribute to the Cambie Works Yard",
+        "type": "Site-integrated work",
+        "status": "In place",
+        "primarymaterial": "Electrostatic Protective clear-Luster film",
+        "ownership": "City of Vancouver",
+        "locationonsite": "Interior on sliding doors",
+        "artistprojectstatement": "The artist took numerous photos of the layers of markings made over the course of years by the employees in the course of their work.",
+        "descriptionofwork": "A transparent film is applied to the glass on the sliding doors of the meeting room off the main lobby, creating a panorama in sections. The images are drawn from photographs of the layers of marking on the asphalt of the old Cambie Work Yard. Many different employees over the course of many years, contributed to the patterns of white and yellow dashes, circles, and lines as a result of testing the line-painting equipment. Isolated and blown up they become abstract images with cryptic symbols and letters. The panoramic image is complete when the doors are closed, and layered when open.",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=401",
+        "photourl": null,
+        "yearofinstallation": "2004",
+        "local_area": "Strathcona",
+        "photocredits": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "art_413",
       "geometry": {
         "type": "Point",
@@ -11329,6 +11041,38 @@
         "photourl": null,
         "yearofinstallation": "2008",
         "local_area": "Renfrew-Collingwood",
+        "photocredits": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art_435",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11457,
+          49.26422
+        ]
+      },
+      "properties": {
+        "id": "art_435",
+        "facility_type": "public_art",
+        "name": "The Rise",
+        "registryid": 435,
+        "sitename": "The Rise",
+        "siteaddress": "455 West 8th Avenue",
+        "title_of_work": "walking the line",
+        "type": "Site-integrated work",
+        "status": "In place",
+        "primarymaterial": "Galvanized steel",
+        "ownership": "Privately owned",
+        "locationonsite": "Cambie Street between 7th and 8th Avenues",
+        "artistprojectstatement": "This work was conceived for a pedestrian experience of the landscape and makes reference to the visible landscape of the city: the mountains of the north shore. The imagery was derived from the topography of the coast of British Columbia using geo-positioning computer software. The resulting image of the work was refined by hand drawing, further computer work as well as computer directed plasma cutting and then fabricated-assembled by hand.",
+        "descriptionofwork": "Integrated work — six sculptural grates for fresh air intake vents for underground parking.",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=435",
+        "photourl": null,
+        "yearofinstallation": "2008",
+        "local_area": "Mount Pleasant",
         "photocredits": null
       }
     },
@@ -11490,6 +11234,38 @@
         "yearofinstallation": "2009",
         "local_area": "Downtown",
         "photocredits": "Stan Douglas"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art_512",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0626,
+          49.285612
+        ]
+      },
+      "properties": {
+        "id": "art_512",
+        "facility_type": "public_art",
+        "name": "BC Housing Wall",
+        "registryid": 512,
+        "sitename": "BC Housing Wall",
+        "siteaddress": "2026 Wall Street",
+        "title_of_work": "Young Artist Warriors Mural",
+        "type": "Mural",
+        "status": "In place",
+        "primarymaterial": "Killz primer, acrylic paint, acrylic link, spray paint",
+        "ownership": "BC Housing",
+        "locationonsite": "Just east of Aboriginal Mother's Centre",
+        "artistprojectstatement": "Young Artist Warriors facilitated a number of different artist workshops to youth ages 6 - 24 to complete the mural at 2026 Wall Street. All aspects of the program were free, and included nutritious meals for the youth and volunteers. Britannia Community Centre graciously partnered with Young Artist Warriors on this project, and provided great storage and workspaces for these workshops to take place. 14 sessions were held in which youth were mentored to create their own large-scale works, featured in the mural. Jeska Slater painted portraits of each of the youth artists that were working to complete a large-scale piece. The portraits and the youth's original work are displayed side by side. Thisproject meant to be a celebration- both of the youth themselves, their artisitic accomplishments and their commitment to their community.",
+        "descriptionofwork": null,
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=512",
+        "photourl": null,
+        "yearofinstallation": "2012",
+        "local_area": "Grandview-Woodland",
+        "photocredits": null
       }
     },
     {
@@ -12198,6 +11974,38 @@
     },
     {
       "type": "Feature",
+      "id": "art_622",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.106496,
+          49.270123
+        ]
+      },
+      "properties": {
+        "id": "art_622",
+        "facility_type": "public_art",
+        "name": "Manitoba Plaza",
+        "registryid": 622,
+        "sitename": "Manitoba Plaza",
+        "siteaddress": "1 - 88 West 1st Avenue",
+        "title_of_work": "Refined",
+        "type": "Sculpture",
+        "status": "In place",
+        "primarymaterial": "Shotcrete, tumbled glass, Lighting",
+        "ownership": "Privately owned",
+        "locationonsite": null,
+        "artistprojectstatement": null,
+        "descriptionofwork": "Southeast False Creek, the site of this work, was once a\r\nhub of industry and processing, but has rapidly been\r\nconverted from a quasi-abandoned and contaminated\r\nbrownfield into a highly-designed, dense residential\r\nneighbourhood. The word refined refers to both the\r\nprocess of removing unwanted elements to create an\r\nincreasingly homogeneous and pure substance and also to\r\nthe perception of characteristics such as elegance,\r\nsophistication, and urbanity. The artwork, Refined, draws\r\nspecifically on the forms and processes of salt purification\r\nwhich used to take place in the building immediately\r\nproximal to the site while exploring the overall\r\ntransformation of the neighbourhood itself.\r\nThe artwork is composed of five pure-white, conical\r\nsculptures of varying heights that sit within a recessed pool\r\nof recycled glass. During the day, the pure geometric forms\r\nand angular shapes of the surrounding glass elements\r\ncatch and play with natural sunlight. At night, warm hued\r\nlights, evocative of the colour of salt in its raw unrefined\r\nstate, cast a glow onto the artwork surfaces.",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=622",
+        "photourl": null,
+        "yearofinstallation": "2016",
+        "local_area": "Mount Pleasant",
+        "photocredits": "Michael Elkan Photography"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "art_627",
       "geometry": {
         "type": "Point",
@@ -12290,6 +12098,38 @@
         "yearofinstallation": "2010",
         "local_area": "Hastings-Sunrise",
         "photocredits": "Michael Love"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art_658",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1157,
+          49.210293
+        ]
+      },
+      "properties": {
+        "id": "art_658",
+        "facility_type": "public_art",
+        "name": "Marine Gateway",
+        "registryid": 658,
+        "sitename": "Marine Gateway",
+        "siteaddress": "450 SW Marine Drive",
+        "title_of_work": "Fraser River Stories",
+        "type": "Site-integrated work",
+        "status": "In place",
+        "primarymaterial": "Unfinished steel",
+        "ownership": "Privately owned",
+        "locationonsite": "Marine Drive Station on The Canada Line",
+        "artistprojectstatement": null,
+        "descriptionofwork": "\"Fraser River Stories\" is a written timeline of the Fraser River structured poetically and organized by the river's geography. \"Tools of the Fraser River\" and \"Fraser River Stories\" are complementary pieces by Geoffrey Farmer's Every Letter of the Alphabet Printing Ltd.",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=658",
+        "photourl": null,
+        "yearofinstallation": "2015",
+        "local_area": "Marpole",
+        "photocredits": null
       }
     },
     {
@@ -12422,6 +12262,38 @@
     },
     {
       "type": "Feature",
+      "id": "art_677",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.098153,
+          49.263048
+        ]
+      },
+      "properties": {
+        "id": "art_677",
+        "facility_type": "public_art",
+        "name": "333 East Broadway",
+        "registryid": 677,
+        "sitename": "333 East Broadway",
+        "siteaddress": "333 East Broadway",
+        "title_of_work": "The Harpy and the Medusa",
+        "type": "Mural",
+        "status": "In place",
+        "primarymaterial": null,
+        "ownership": "Privately owned",
+        "locationonsite": "North-eastern side in alley",
+        "artistprojectstatement": null,
+        "descriptionofwork": null,
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=677",
+        "photourl": null,
+        "yearofinstallation": "2016",
+        "local_area": "Mount Pleasant",
+        "photocredits": "Create Vancouver Society"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "art_678",
       "geometry": {
         "type": "Point",
@@ -12478,6 +12350,38 @@
         "artistprojectstatement": null,
         "descriptionofwork": null,
         "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=679",
+        "photourl": null,
+        "yearofinstallation": "2016",
+        "local_area": "Mount Pleasant",
+        "photocredits": "City of Vancouver"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art_688",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0987,
+          49.262196
+        ]
+      },
+      "properties": {
+        "id": "art_688",
+        "facility_type": "public_art",
+        "name": "Rize, Lower Hoarding",
+        "registryid": 688,
+        "sitename": "Rize, Lower Hoarding",
+        "siteaddress": "283 East 10th Avenue",
+        "title_of_work": "Untitled",
+        "type": "Mural",
+        "status": "In place",
+        "primarymaterial": "Paint",
+        "ownership": "Privately owned",
+        "locationonsite": null,
+        "artistprojectstatement": null,
+        "descriptionofwork": null,
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=688",
         "photourl": null,
         "yearofinstallation": "2016",
         "local_area": "Mount Pleasant",
@@ -13506,6 +13410,38 @@
         "yearofinstallation": "2024",
         "local_area": "Downtown",
         "photocredits": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art_975",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11367,
+          49.28003
+        ]
+      },
+      "properties": {
+        "id": "art_975",
+        "facility_type": "public_art",
+        "name": "šx???ex?n Xwtl’a7shn Plaza",
+        "registryid": 975,
+        "sitename": "šx???ex?n Xwtl’a7shn Plaza",
+        "siteaddress": "650 Hamilton Street",
+        "title_of_work": "Sitting Bull in Vancouver",
+        "type": "Two-dimensional artwork",
+        "status": "In place",
+        "primarymaterial": "Vinyl Wrap",
+        "ownership": null,
+        "locationonsite": "At the parking exit structure on the corner of W Georgia and Hamilton",
+        "artistprojectstatement": "As one of the greatest spiritual and political leaders of the Lakota people &ndash; I am forever grateful for Sitting Bull&rsquo;s wisdom and spiritual practice. He was deeply committed to Lakota people living and continuing culture under great duress during his lifetime. He scarified so the people may live. This work situates his nobility, striking appearance and fortitude within an urban setting. I have re-articulated a few sentences from his public speeches to hopefully inspire all to hear and see deeply and in the profundity of seeing and hearing, may we hear and see each other in good ways that inspire each other to walk gently.",
+        "descriptionofwork": "Site-specific vinyl wrap installation on an internally illuminated structure. The work features portraits of Sitting Bull alongside re-articulation of his speeches.\r\n\r\nPlatforms: The Teachers Among Us invited emerging and mid-career artists to nominate senior artists who have mentored, taught, or profoundly influenced their artistic journey. Following a citywide nomination and adjudication process, 20 senior artists were selected to create new works to be showcases across civic art platforms. These pieces reflect the importance of mentorship and the intergenerational relationships that helped shape Vancouver&rsquo;s vibrant art scene.",
+        "url": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=975",
+        "photourl": null,
+        "yearofinstallation": "2025",
+        "local_area": "Downtown",
+        "photocredits": "City of Vancouver"
       }
     }
   ]
